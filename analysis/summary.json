@@ -1,9 +1,9 @@
 {
-  "cutoff_date": "2026-09-08",
+  "cutoff_date": "2026-11-26",
   "method": "Document frequency over controlled case-insensitive regex terms applied to every title and to scenario/problem summaries only when the evidence level is abstract, full-text, or project-page. Each keyword counts at most once per paper; scopes are computed separately.",
   "scopes": {
     "pcb-core": {
-      "paper_count": 315,
+      "paper_count": 335,
       "year_counts": {
         "1964": 1,
         "1967": 1,
@@ -51,35 +51,35 @@
         "2023": 16,
         "2024": 41,
         "2025": 31,
-        "2026": 59
+        "2026": 79
       },
       "topic_counts": {
-        "benchmarks-tools": 36,
-        "dfm-manufacturing": 14,
-        "placement": 37,
-        "routing": 92,
-        "schematic-design": 17,
-        "si-pi-emc": 70,
-        "testing-inspection": 20,
-        "thermal-reliability": 29
+        "benchmarks-tools": 38,
+        "dfm-manufacturing": 16,
+        "placement": 38,
+        "routing": 95,
+        "schematic-design": 22,
+        "si-pi-emc": 72,
+        "testing-inspection": 24,
+        "thermal-reliability": 30
       },
       "keyword_document_frequency": {
-        "routing": 66,
-        "placement": 38,
-        "optimization": 37,
-        "testing-inspection": 34,
-        "manufacturing": 28,
-        "reliability": 25,
-        "thermal": 22,
-        "co-design": 18,
-        "signal-integrity": 18,
-        "llm-agent": 12,
-        "benchmark-dataset": 12,
+        "routing": 75,
+        "placement": 44,
+        "testing-inspection": 42,
+        "optimization": 40,
+        "manufacturing": 34,
+        "reliability": 27,
+        "thermal": 23,
+        "signal-integrity": 20,
+        "co-design": 20,
+        "llm-agent": 18,
+        "open-source": 15,
+        "benchmark-dataset": 14,
         "emc-emi": 10,
-        "open-source": 9,
-        "reinforcement-learning": 7,
-        "machine-learning": 7,
-        "deep-learning": 5,
+        "reinforcement-learning": 8,
+        "machine-learning": 8,
+        "deep-learning": 6,
         "power-integrity": 4,
         "transformer": 3,
         "graph-learning": 2
@@ -120,9 +120,14 @@
         },
         "1987": {
           "placement": 1,
+          "testing-inspection": 1,
           "routing": 2
         },
+        "1988": {
+          "routing": 1
+        },
         "1989": {
+          "placement": 1,
           "manufacturing": 1
         },
         "1991": {
@@ -139,9 +144,11 @@
           "placement": 1
         },
         "1998": {
-          "routing": 1,
+          "routing": 2,
+          "placement": 1,
           "emc-emi": 1,
-          "signal-integrity": 1
+          "signal-integrity": 1,
+          "co-design": 1
         },
         "2000": {
           "placement": 1,
@@ -151,7 +158,8 @@
           "co-design": 1
         },
         "2003": {
-          "routing": 1
+          "routing": 1,
+          "co-design": 1
         },
         "2004": {
           "routing": 1,
@@ -161,13 +169,13 @@
           "optimization": 2
         },
         "2009": {
+          "routing": 2,
           "optimization": 1,
-          "routing": 1,
           "co-design": 1
         },
         "2010": {
+          "routing": 3,
           "manufacturing": 1,
-          "routing": 2,
           "co-design": 1
         },
         "2011": {
@@ -190,10 +198,12 @@
         },
         "2015": {
           "routing": 1,
+          "manufacturing": 1,
           "testing-inspection": 2
         },
         "2016": {
           "optimization": 1,
+          "testing-inspection": 1,
           "thermal": 1,
           "reliability": 1
         },
@@ -224,16 +234,17 @@
           "thermal": 1
         },
         "2021": {
+          "open-source": 1,
           "emc-emi": 2,
           "machine-learning": 1,
           "routing": 3,
-          "reliability": 1,
-          "manufacturing": 1
+          "manufacturing": 2,
+          "reliability": 1
         },
         "2022": {
+          "testing-inspection": 2,
           "routing": 1,
           "placement": 2,
-          "testing-inspection": 1,
           "machine-learning": 1,
           "emc-emi": 1,
           "optimization": 1
@@ -251,7 +262,7 @@
         },
         "2024": {
           "testing-inspection": 7,
-          "deep-learning": 1,
+          "deep-learning": 2,
           "benchmark-dataset": 2,
           "optimization": 7,
           "manufacturing": 7,
@@ -274,12 +285,12 @@
           "optimization": 10,
           "manufacturing": 4,
           "testing-inspection": 5,
-          "placement": 9,
+          "placement": 11,
           "reinforcement-learning": 1,
           "routing": 7,
           "llm-agent": 3,
           "transformer": 1,
-          "signal-integrity": 4,
+          "signal-integrity": 5,
           "emc-emi": 3,
           "reliability": 4,
           "benchmark-dataset": 1,
@@ -287,22 +298,23 @@
           "co-design": 1
         },
         "2026": {
-          "placement": 13,
-          "optimization": 10,
-          "llm-agent": 9,
-          "testing-inspection": 10,
-          "open-source": 7,
-          "thermal": 11,
+          "placement": 15,
+          "manufacturing": 12,
+          "testing-inspection": 15,
+          "open-source": 12,
+          "routing": 18,
+          "reinforcement-learning": 5,
+          "benchmark-dataset": 7,
+          "llm-agent": 15,
+          "optimization": 13,
+          "reliability": 10,
+          "thermal": 12,
+          "signal-integrity": 4,
+          "machine-learning": 1,
           "deep-learning": 3,
-          "manufacturing": 8,
-          "benchmark-dataset": 5,
           "emc-emi": 2,
-          "routing": 13,
           "graph-learning": 2,
-          "reinforcement-learning": 4,
-          "reliability": 8,
           "co-design": 7,
-          "signal-integrity": 3,
           "transformer": 1
         }
       }

@@ -1,5 +1,5 @@
 {
-  "cutoff_date": "2026-09-08",
+  "cutoff_date": "2026-11-26",
   "definition": "Admitted means a DOI-bearing, PCB-specific paper in exactly the seven operational venues; PCB/PWB/board-level routing, placement, layout, SI/PI/EMC, manufacturing, reliability, or testability must be an explicit paper object. Pure IC/VLSI, package-only, chemical/recycling, and board-as-hardware records are excluded. DOI aliases are normalized by canonical DOI and normalized title.",
   "venue_searches": [
     {
@@ -2550,5 +2550,8 @@
     "A 2026-09-08 harvest added the DAC 2026 DOI 10.1145/3770743.3803892 (ModuPlace), expanding the admitted closure to DAC 64, ASP-DAC 11, and ISPD 5 (193 total) while preserving the seven-venue scope.",
     "Metadata-only cards use only evidence-scoped non-reporting or title-inference statuses: code is either not_found or not_reported_in_accessible_source, while dataset, final-test, and baseline fields are not_reported_in_accessible_source; none of these labels claims that an artifact does not exist.",
     "The fixed admitted DOI inventory supports metadata regeneration and row-level falsification, but is not a replayable discovery log or a mathematical claim of global bibliographic completeness."
+  ],
+  "notes": [
+    "A 2026-11-26 refresh checked 2026 proceedings across the seven operational venues without new admitted top-venue PCB DOIs (retaining 193 admitted DOIs) and enriched 35 previously metadata-only top-venue records (7 ICCAD, 2 DATE, 8 ASP-DAC, 18 DAC) to abstract-level evidence via verified OpenAlex abstracts."
   ]
 }

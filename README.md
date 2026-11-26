@@ -2,7 +2,7 @@
 
 > A source-checked, evidence-card catalog for PCB design automation and transferable EDA research.
 
-**Cutoff date:** 2026-09-08 · **PCB core:** 315 papers · **Related EDA:** 16 papers · **Topics:** 8
+**Cutoff date:** 2026-11-26 · **PCB core:** 335 papers · **Related EDA:** 16 papers · **Topics:** 8
 
 The repository follows the familiar Awesome-list layout. Each paper also has fields for code status, datasets or data sources, application scenario, problem addressed, final evaluation, baselines, and the evidence boundary.
 
@@ -20,11 +20,11 @@ Begin with the [open code and data view](docs/open-artifacts.md), then [browse b
 
 Open the [machine-readable catalog](data/papers.json) to read or compare records without installing any linked project. Each record keeps its primary paper URL, scope, topics, code/data status, application scenario, problem, evaluation, baselines, evidence level, and verification date.
 
-Run this from the repository root; the read-only command counts current PCB-core records whose primary topic is routing (observed locally on 2026-09-12):
+Run this from the repository root; the read-only command counts current PCB-core records whose primary topic is routing (observed locally on 2026-11-26):
 
 ```console
 $ python3 -c 'import json; p=json.load(open("data/papers.json")); print(sum(x["scope"] == "pcb-core" and x["primary_topic"] == "routing" for x in p["papers"]))'
-92
+95
 ```
 
 To inspect a linked implementation or dataset, use the [open code and data view](docs/open-artifacts.md) and follow only entries whose status and URL are marked as verified.
@@ -33,19 +33,19 @@ To inspect a linked implementation or dataset, use the [open code and data view]
 
 | Topic | Primary papers | All tagged papers |
 |---|---:|---:|
-| [Placement and legalization](docs/topics/placement.md) | 37 | 45 |
-| [Routing and constraint handling](docs/topics/routing.md) | 92 | 109 |
-| [Schematic and design-chain automation](docs/topics/schematic-design.md) | 17 | 23 |
-| [SI, PI, and EMC](docs/topics/si-pi-emc.md) | 70 | 93 |
-| [Thermal and reliability co-design](docs/topics/thermal-reliability.md) | 29 | 46 |
-| [DFM and assembly optimization](docs/topics/dfm-manufacturing.md) | 14 | 45 |
-| [Testing and inspection](docs/topics/testing-inspection.md) | 20 | 51 |
-| [Benchmarks, datasets, and tools](docs/topics/benchmarks-tools.md) | 36 | 116 |
+| [Placement and legalization](docs/topics/placement.md) | 38 | 46 |
+| [Routing and constraint handling](docs/topics/routing.md) | 95 | 115 |
+| [Schematic and design-chain automation](docs/topics/schematic-design.md) | 22 | 28 |
+| [SI, PI, and EMC](docs/topics/si-pi-emc.md) | 72 | 96 |
+| [Thermal and reliability co-design](docs/topics/thermal-reliability.md) | 30 | 48 |
+| [DFM and assembly optimization](docs/topics/dfm-manufacturing.md) | 16 | 49 |
+| [Testing and inspection](docs/topics/testing-inspection.md) | 24 | 59 |
+| [Benchmarks, datasets, and tools](docs/topics/benchmarks-tools.md) | 38 | 124 |
 | [Related EDA references](docs/related-eda.md) | 16 | 16 |
 
 ## Selected recent PCB-core papers (2024-2026)
 
-The complete 2024-2026 PCB-core corpus contains 131 papers. This selected view applies the rule: from 2024 onward, up to two per primary topic, ranked by year, top-venue, evidence depth, and reusable artifacts.
+The complete 2024-2026 PCB-core corpus contains 151 papers. This selected view applies the rule: from 2024 onward, up to two per primary topic, ranked by year, top-venue, evidence depth, and reusable artifacts.
 
 | Year | Paper | Primary topic | Code | Data | Evidence |
 |---:|---|---|---|---|---|
@@ -56,13 +56,13 @@ The complete 2024-2026 PCB-core corpus contains 131 papers. This selected view a
 | 2026 | [Introduction to High-Speed LVDS Twisted Pair Transmission Across PCB and Chiplet RDL Interfaces](https://doi.org/10.1109/ectc51846.2026.00359) | SI, PI, and EMC | not reported | not reported | metadata-only |
 | 2026 | [Warpage Prediction of PCB in Multi-Laminating Processes Considering Cure Shrinkage and Anisotropic Visco-Elastic Properties of Prepreg Core](https://doi.org/10.1109/ectc51846.2026.00258) | Thermal and reliability co-design | not reported | not reported | metadata-only |
 | 2026 | [A Graph-based Benchmark Dataset for Printed Circuit Netlist Partitioning](https://doi.org/10.1038/s41597-026-06818-y) | Benchmarks, datasets, and tools | [open](https://doi.org/10.6084/m9.figshare.30020125.v2) | [open](https://doi.org/10.6084/m9.figshare.30020125.v2) | project-page |
+| 2026 | [CADET: Construction of PCB Routing Instances with Executable Demonstrations](https://arxiv.org/abs/2611.16913) | Routing and constraint handling | [open](https://github.com/LGAI-Research/CADET) | [open](https://github.com/LGAI-Research/CADET) | project-page |
 | 2026 | [PCB-Bench: Benchmarking LLMs for Printed Circuit Board Placement and Routing](https://openreview.net/forum?id=Q5QLu7XTWx) | Benchmarks, datasets, and tools | [open](https://github.com/digailab/PCB-Bench) | [open](https://github.com/digailab/PCB-Bench) | project-page |
 | 2026 | [Automation of PCB Autorouting via World-Model Reinforcement Learning and FreeRouting Integration](https://doi.org/10.1016/j.eswa.2026.131424) | Routing and constraint handling | [open](https://github.com/yinqimakeitfun/dreamer-Autorouting/tree/main) | reported | project-page |
 | 2026 | [Complete Flow for PCB Design Consideration and Power/Signal Integrity Analysis Based on Broadband Model of Parasitic Elements](https://doi.org/10.1002/cta.70260) | SI, PI, and EMC | not found | measurement testbench | full-text |
 | 2026 | [Thermal Analysis of Component Placement in High-Power Electronics and LED Boards](https://doi.org/10.1016/j.pedc.2026.100148) | Thermal and reliability co-design | not found | simulation cases | full-text |
 | 2026 | [A Lightweight Model for PCB Surface Defect Detection](https://doi.org/10.3390/electronics15163500) | Testing and inspection | not found | reported in abstract | abstract |
 | 2026 | [A multi-cognitive PCB defect detection model integrating Mamba](https://doi.org/10.1038/s41598-026-49734-2) | Testing and inspection | not found | reported in abstract | abstract |
-| 2026 | [A-star Algorithm-Based Automated Routing for Multilayer PCB](https://doi.org/10.1109/apec51134.2026.11516836) | Routing and constraint handling | not found | not reported | abstract |
 | 2026 | [AI-Driven PCB Assembly Defect Detection Using Hybrid Deep Learning Architectures](https://doi.org/10.5220/0013856700004052) | DFM and assembly optimization | not found | reported in abstract | abstract |
 | 2026 | [Intelligent Disassembly System for PCB Components Integrating Multimodal Large Language Model and Multi-Agent Framework](https://doi.org/10.3390/pr14020227) | DFM and assembly optimization | not found | not reported | abstract |
 
@@ -72,10 +72,10 @@ In this repository, complete top-venue coverage means a closed, auditable set: *
 
 | Venue | Included | Metadata-only | Evidence-enriched |
 |---|---:|---:|---:|
-| DAC | 64 | 57 | 7 |
-| ICCAD | 7 | 7 | 0 |
-| DATE | 7 | 3 | 4 |
-| ASP-DAC | 11 | 9 | 2 |
+| DAC | 64 | 39 | 25 |
+| ICCAD | 7 | 0 | 7 |
+| DATE | 7 | 1 | 6 |
+| ASP-DAC | 11 | 1 | 10 |
 | ISPD | 5 | 2 | 3 |
 | ECTC | 46 | 46 | 0 |
 | EPEPS | 53 | 51 | 2 |
@@ -90,7 +90,7 @@ Keyword counts use a controlled regular-expression vocabulary over every title. 
 
 ![PCB topic distribution](assets/pcb_core_topic_distribution.svg)
 
-Top controlled keywords: `routing` (66), `placement` (38), `optimization` (37), `testing-inspection` (34), `manufacturing` (28), `reliability` (25), `thermal` (22), `co-design` (18), `signal-integrity` (18), `llm-agent` (12), `benchmark-dataset` (12), `emc-emi` (10).
+Top controlled keywords: `routing` (75), `placement` (44), `testing-inspection` (42), `optimization` (40), `manufacturing` (34), `reliability` (27), `thermal` (23), `signal-integrity` (20), `co-design` (20), `llm-agent` (18), `open-source` (15), `benchmark-dataset` (14).
 
 ## Data source and refresh
 

@@ -2,7 +2,7 @@
 
 [Back to README](../../README.md) · [Catalog table](#catalog) · [Paper cards](#paper-cards)
 
-36 papers are assigned to this primary topic; 116 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
+38 papers are assigned to this primary topic; 124 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
 
 ## Catalog
 
@@ -10,7 +10,9 @@
 |---:|---|---|---|---|
 | 2026 | [A Graph-based Benchmark Dataset for Printed Circuit Netlist Partitioning](#a-graph-based-benchmark-dataset-for-printed-circuit-netlist-partitioning) | Scientific Data 13 | open | project-page |
 | 2026 | [EMF Inspector: An Open-Source Physics-Based Electromagnetic Interference Estimation Tool for KiCad PCB Layouts](#emf-inspector-an-open-source-physics-based-electromagnetic-interference-estimation-tool-for-kicad-pcb-layouts) | engrXiv | announced/unverified | full-text |
+| 2026 | [kicad-pycbnew: A Python Framework for Automated, High-Precision PCB Design in Particle Detector Instrumentation](#kicad-pycbnew-a-python-framework-for-automated-high-precision-pcb-design-in-particle-detector-instrumentation) | arXiv preprint arXiv:2609.27522 | open | project-page |
 | 2026 | [PCB-Bench: Benchmarking LLMs for Printed Circuit Board Placement and Routing](#pcb-bench-benchmarking-llms-for-printed-circuit-board-placement-and-routing) | ICLR 2026 | open | project-page |
+| 2026 | [PCB-MC: Missing Component Analysis in Printed Circuit Boards](#pcb-mc-missing-component-analysis-in-printed-circuit-boards) | arXiv preprint arXiv:2609.39427 | announced/unverified | abstract |
 | 2026 | [PCBWorld: A Benchmark Environment for Engine-Grounded PCB Design Automation](#pcbworld-a-benchmark-environment-for-engine-grounded-pcb-design-automation) | arXiv / KDD Workshop on Evaluation and Trustworthiness of Agentic AI | announced | full-text |
 | 2025 | [Unified Pre-Processing Steps Reducing the PCB Design Space to Enable ML Applications for Signal and Power Integrity Analysis](#unified-pre-processing-steps-reducing-the-pcb-design-space-to-enable-ml-applications-for-signal-and-power-integrity-analysis) | IEEE SPI 2025 | not found | abstract |
 | 2024 | [A Dataset for Deep Learning Based Detection of Printed Circuit Board Surface Defect](#a-dataset-for-deep-learning-based-detection-of-printed-circuit-board-surface-defect) | Scientific Data 11 | not found | project-page |
@@ -18,8 +20,8 @@
 | 2024 | [Challenges for Automating PCB Layout](#challenges-for-automating-pcb-layout) | ACM International Symposium on Physical Design · **ISPD** | not found | abstract |
 | 2023 | [FPIC: A Novel Semantic Dataset for Optical PCB Assurance](#fpic-a-novel-semantic-dataset-for-optical-pcb-assurance) | ACM JETC 19(2) | partial open | project-page |
 | 2023 | [Goal Driven PCB Synthesis Using Machine Learning and CloudScale Compute](#goal-driven-pcb-synthesis-using-machine-learning-and-cloudscale-compute) | Proceedings of the 2023 International Symposium on Physical Design · **ISPD** | not reported | metadata-only |
-| 2022 | [VIPR-PCB](#vipr-pcb) | Proceedings of the 59th ACM/IEEE Design Automation Conference · **DAC** | not reported | metadata-only |
-| 2021 | [BHDL: A Lucid, Expressive, and Embedded Programming Language and System for PCB Designs](#bhdl-a-lucid-expressive-and-embedded-programming-language-and-system-for-pcb-designs) | 2021 58th ACM/IEEE Design Automation Conference (DAC) · **DAC** | not reported | metadata-only |
+| 2022 | [VIPR-PCB](#vipr-pcb) | Proceedings of the 59th ACM/IEEE Design Automation Conference · **DAC** | not found | abstract |
+| 2021 | [BHDL: A Lucid, Expressive, and Embedded Programming Language and System for PCB Designs](#bhdl-a-lucid-expressive-and-embedded-programming-language-and-system-for-pcb-designs) | 2021 58th ACM/IEEE Design Automation Conference (DAC) · **DAC** | not found | abstract |
 | 2021 | [SI/PI-Database of PCB-Based Interconnects for Machine Learning Applications](#sipi-database-of-pcb-based-interconnects-for-machine-learning-applications) | IEEE Access | not applicable | project-page |
 | 2020 | [FICS-PCB: A Multi-Modal Image Dataset for Automated Printed Circuit Board Visual Inspection](#fics-pcb-a-multi-modal-image-dataset-for-automated-printed-circuit-board-visual-inspection) | IACR Cryptology ePrint Archive | not found | full-text |
 | 2018 | [Efficient and Accurate Multi-Dimensional Layered Media Green's Function Interpolation Algorithm for the Analysis of Printed Circuit Boards](#efficient-and-accurate-multi-dimensional-layered-media-greens-function-interpolation-algorithm-for-the-analysis-of-printed-circuit-boards) | 2018 IEEE 27th Conference on Electrical Performance of Electronic Packaging and Systems (EPEPS) · **EPEPS** | not reported | metadata-only |
@@ -29,10 +31,10 @@
 | 2016 | [Efficient and robust Dyadic Green's Function evaluation algorithm for the analysis of IC packages and printed circuit boards](#efficient-and-robust-dyadic-greens-function-evaluation-algorithm-for-the-analysis-of-ic-packages-and-printed-circuit-boards) | 2016 IEEE 25th Conference on Electrical Performance Of Electronic Packaging And Systems (EPEPS) · **EPEPS** | not reported | metadata-only |
 | 2011 | [System-level exhaustive link simulation needed for PCB Co-design](#system-level-exhaustive-link-simulation-needed-for-pcb-co-design) | 2011 IEEE 61st Electronic Components and Technology Conference (ECTC) · **ECTC** | not reported | metadata-only |
 | 2011 | [Three finite-element time-domain-based numerical algorithms for high-frequency broadband PCB simulations](#three-finite-element-time-domain-based-numerical-algorithms-for-high-frequency-broadband-pcb-simulations) | 2011 IEEE 20th Conference on Electrical Performance of Electronic Packaging and Systems · **EPEPS** | not reported | metadata-only |
-| 2010 | [Recent research development in PCB layout](#recent-research-development-in-pcb-layout) | 2010 IEEE/ACM International Conference on Computer-Aided Design (ICCAD) · **ICCAD** | not found | metadata-only |
-| 2009 | [Automatic bus planner for dense PCBs](#automatic-bus-planner-for-dense-pcbs) | Proceedings of the 46th Annual Design Automation Conference · **DAC** | not reported | metadata-only |
+| 2010 | [Recent research development in PCB layout](#recent-research-development-in-pcb-layout) | 2010 IEEE/ACM International Conference on Computer-Aided Design (ICCAD) · **ICCAD** | not found | abstract |
+| 2009 | [Automatic bus planner for dense PCBs](#automatic-bus-planner-for-dense-pcbs) | Proceedings of the 46th Annual Design Automation Conference · **DAC** | not found | abstract |
 | 1996 | [An AWE technique for fast printed circuit board delays](#an-awe-technique-for-fast-printed-circuit-board-delays) | Proceedings of the 33rd annual conference on Design automation conference  - DAC '96 · **DAC** | not reported | metadata-only |
-| 1990 | [System simulation of printed circuit boards including packages and connectors](#system-simulation-of-printed-circuit-boards-including-packages-and-connectors) | Conference proceedings on 27th ACM/IEEE design automation conference  - DAC '90 · **DAC** | not reported | metadata-only |
+| 1990 | [System simulation of printed circuit boards including packages and connectors](#system-simulation-of-printed-circuit-boards-including-packages-and-connectors) | Conference proceedings on 27th ACM/IEEE design automation conference  - DAC '90 · **DAC** | not found | abstract |
 | 1982 | [A "Non-Restrictive" Artwork Verification Program for Printed Circuit Boards](#a-non-restrictive-artwork-verification-program-for-printed-circuit-boards) | 19th Design Automation Conference · **DAC** | not reported | metadata-only |
 | 1982 | [ICAD/PCB: Integrated Computer Aided Design System for Printed Circuit Boards](#icadpcb-integrated-computer-aided-design-system-for-printed-circuit-boards) | 19th Design Automation Conference · **DAC** | not found | metadata-only |
 | 1981 | [Verification and Optimization for LSI & PCB Layout](#verification-and-optimization-for-lsi--pcb-layout) | Design Automation Conference · **DAC** | not found | metadata-only |
@@ -71,6 +73,18 @@
 - **Baselines:** `descriptive`: Altium EMI Advisor
 - **Evidence boundary:** `full-text`; checked on 2026-08-11.
 
+### kicad-pycbnew: A Python Framework for Automated, High-Precision PCB Design in Particle Detector Instrumentation
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2609.27522 · Vincent Raspal · [paper](https://arxiv.org/abs/2609.27522)
+- **Scope and topics:** `pcb-core` · `benchmarks-tools`, `routing`, `si-pi-emc`
+- **Code:** [open](https://gitlab.com/vinraspa/kicad-pycbnew): Open-source MIT-licensed Python library hosted on GitLab with ReadTheDocs documentation and example layouts.
+- **Dataset or data source:** `reported_in_abstract`: trapezoidal RPC readout board, COMET extension board
+- **Application scenario:** Standalone programmatic Python framework for generating high-precision KiCad PCB layouts with controlled impedance, parallel track arrays, and via grids.
+- **Problem addressed:** `reported_in_abstract`: Enables script-based, CI/CD-reproducible generation of repetitive and tightly constrained KiCad layouts without requiring a GUI or KiCad runtime.
+- **Final evaluation:** `reported_in_abstract`: Validated through trapezoidal RPC readout and COMET extension board examples alongside test suites and documentation. Metrics: not explicitly listed in the accessible sources.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not report quantitative comparisons against named baseline tools.
+- **Evidence boundary:** `project-page`; checked on 2026-11-26.
+
 ### PCB-Bench: Benchmarking LLMs for Printed Circuit Board Placement and Routing
 
 - **Metadata:** 2026 · ICLR 2026 · Jindong Li, Lianrong Chen, Bin Yang, Jiadong Zhu, Ying Wang, Yuzhe Ma, Menglin Yang · [paper](https://openreview.net/forum?id=Q5QLu7XTWx)
@@ -82,6 +96,18 @@
 - **Final evaluation:** `reported`: Covers multiple-choice, free-form question answering, and design-understanding settings. Metrics: top-1 accuracy, BERTScore, SBERT, precision, recall, F1.
 - **Baselines:** `reported`: Qwen2.5-7B-Instruct
 - **Evidence boundary:** `project-page`; checked on 2026-08-11.
+
+### PCB-MC: Missing Component Analysis in Printed Circuit Boards
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2609.39427 · Betsy Villa Brochero, Ian Gibson, Estefania Talavera · [paper](https://arxiv.org/abs/2609.39427)
+- **Scope and topics:** `pcb-core` · `benchmarks-tools`, `testing-inspection`
+- **Code:** announced_or_mentioned_unverified: Abstract states training protocols are released, but no repository URL was found in the accessible arXiv abstract or HTML.
+- **Dataset or data source:** `announced_or_mentioned_unverified`: PCB-MC, RF100
+- **Application scenario:** Leakage-free benchmark dataset and evaluation protocol for missing-component localization on diverse printed circuit board assemblies.
+- **Problem addressed:** `reported_in_abstract`: Addresses structural absence detection on PCBs with footprint-level labels and board-type-aware cross-validation splits that prevent layout leakage between train and test sets.
+- **Final evaluation:** `reported_in_abstract`: Benchmarks supervised object detectors and unsupervised anomaly detectors on PCB-MC, finding high false-negative rates for supervised models on unseen board designs and failure of unaligned unsupervised methods. Metrics: false negative rate.
+- **Baselines:** `reported_but_unnamed_in_abstract`: Evaluates a diverse set of supervised and unsupervised methods without naming individual models in the abstract.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### PCBWorld: A Benchmark Environment for Engine-Grounded PCB Design Automation
 
@@ -171,25 +197,25 @@
 
 - **Metadata:** 2022 · Proceedings of the 59th ACM/IEEE Design Automation Conference · Aritra Bhattacharyay, Prabuddha Chakraborty, Jonathan Cruz, Swarup Bhunia · [paper](https://doi.org/10.1145/3489517.3530545)
 - **Scope and topics:** `pcb-core` · `benchmarks-tools`
-- **Code:** not_reported_in_accessible_source: The accessible DOI and Crossref metadata do not report a verifiable code repository.
-- **Dataset or data source:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report a dataset or data source.
-- **Application scenario:** The title concerns PCB or board-level design, interconnects, package-to-board SI/PI, or manufacturing and testing. This classification is inferred from the title and the DAC DOI record; it is not treated as an experimental finding.
-- **Problem addressed:** `inferred_from_title`: The paper addresses the PCB or board-level task described by its title. The precise problem boundary requires the full paper.
-- **Final evaluation:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report final tests, metrics, or numerical results. Metrics: not explicitly listed in the accessible sources.
-- **Baselines:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not list a baseline.
-- **Evidence boundary:** `metadata-only`; checked on 2026-08-11.
+- **Code:** not_found: No public code repository URL was reported in the verified abstract.
+- **Dataset or data source:** `reported_in_abstract`: Evaluated on 10 open-source PCB designs across diverse hardware Trojan instances.
+- **Application scenario:** Machine-learning framework (VIPR-PCB) for reference-free board-level hardware Trojan detection.
+- **Problem addressed:** `reported_in_abstract`: Learns functional and structural Trojan signatures without requiring a golden reference board, scaling beyond expensive manual optical and electrical inspection.
+- **Final evaluation:** `reported_in_abstract`: Achieves over 98% detection accuracy across 10 open-source PCB designs, including partially recovered PCB layouts. Metrics: accuracy.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not report named baseline Trojan detectors.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### BHDL: A Lucid, Expressive, and Embedded Programming Language and System for PCB Designs
 
 - **Metadata:** 2021 · 2021 58th ACM/IEEE Design Automation Conference (DAC) · Hebi Li, Youbiao He, Qi Xiao, Jin Tian, Forrest Sheng Bao · [paper](https://doi.org/10.1109/dac18074.2021.9586086)
 - **Scope and topics:** `pcb-core` · `benchmarks-tools`
-- **Code:** not_reported_in_accessible_source: The accessible DOI and Crossref metadata do not report a verifiable code repository.
-- **Dataset or data source:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report a dataset or data source.
-- **Application scenario:** The title concerns PCB or board-level design, interconnects, package-to-board SI/PI, or manufacturing and testing. This classification is inferred from the title and the DAC DOI record; it is not treated as an experimental finding.
-- **Problem addressed:** `inferred_from_title`: The paper addresses the PCB or board-level task described by its title. The precise problem boundary requires the full paper.
-- **Final evaluation:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report final tests, metrics, or numerical results. Metrics: not explicitly listed in the accessible sources.
-- **Baselines:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not list a baseline.
-- **Evidence boundary:** `metadata-only`; checked on 2026-08-11.
+- **Code:** not_found: No public code repository URL was reported in the verified abstract.
+- **Dataset or data source:** `not_reported_in_accessible_source`: System/DSL design paper; no benchmark suite is reported in the abstract.
+- **Application scenario:** Embedded domain-specific language (BHDL) and Jupyter REPL system for programmatic hierarchical PCB schematic and auto-placed layout design.
+- **Problem addressed:** `reported_in_abstract`: Addresses the lack of functions, loops, and modular programmatic abstractions in graphical PCB CAD tools like KiCad by modeling circuits declaratively in an eDSL.
+- **Final evaluation:** `not_reported_in_accessible_source`: The abstract describes the language, Jupyter kernel, and auto-placed PCB generation without quantitative benchmark metrics. Metrics: not explicitly listed in the accessible sources.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract contrasts qualitatively with graphical tools such as KiCad without quantitative baseline comparisons.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### SI/PI-Database of PCB-Based Interconnects for Machine Learning Applications
 
@@ -303,25 +329,25 @@
 
 - **Metadata:** 2010 · 2010 IEEE/ACM International Conference on Computer-Aided Design (ICCAD) · Tan Yan, Martin D. F. Wong · [paper](https://doi.org/10.1109/iccad.2010.5654190)
 - **Scope and topics:** `pcb-core` · `benchmarks-tools`
-- **Code:** not_found: No public code repository was found in the sources checked.
-- **Dataset or data source:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report a dataset or data source.
-- **Application scenario:** Benchmarks, datasets, and tools.
-- **Problem addressed:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report the specific problem statement.
-- **Final evaluation:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report final tests, metrics, or numerical results. Metrics: not explicitly listed in the accessible sources.
-- **Baselines:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not list a baseline.
-- **Evidence boundary:** `metadata-only`; checked on 2026-08-11.
+- **Code:** not_found: No public code repository URL was reported in the verified abstract.
+- **Dataset or data source:** `not_reported_in_accessible_source`: Survey overview paper; no single benchmark dataset is reported in the abstract.
+- **Application scenario:** Survey of PCB physical layout automation focused on escape routing and length-matching routing.
+- **Problem addressed:** `reported_in_abstract`: Synthesizes research developments addressing the growing complexity of PCB layout, emphasizing escape routing and length-matching routing.
+- **Final evaluation:** `not_reported_in_accessible_source`: Survey overview paper; no experimental benchmark results are reported in the abstract. Metrics: not explicitly listed in the accessible sources.
+- **Baselines:** `not_reported_in_accessible_source`: Survey overview paper; no baseline comparison table is reported in the abstract.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### Automatic bus planner for dense PCBs
 
 - **Metadata:** 2009 · Proceedings of the 46th Annual Design Automation Conference · Hui Kong, Tan Yan, Martin D. F. Wong · [paper](https://doi.org/10.1145/1629911.1630000)
 - **Scope and topics:** `pcb-core` · `benchmarks-tools`
-- **Code:** not_reported_in_accessible_source: The accessible DOI and Crossref metadata do not report a verifiable code repository.
-- **Dataset or data source:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report a dataset or data source.
-- **Application scenario:** The title concerns PCB or board-level design, interconnects, package-to-board SI/PI, or manufacturing and testing. This classification is inferred from the title and the DAC DOI record; it is not treated as an experimental finding.
-- **Problem addressed:** `inferred_from_title`: The paper addresses the PCB or board-level task described by its title. The precise problem boundary requires the full paper.
-- **Final evaluation:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report final tests, metrics, or numerical results. Metrics: not explicitly listed in the accessible sources.
-- **Baselines:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not list a baseline.
-- **Evidence boundary:** `metadata-only`; checked on 2026-08-11.
+- **Code:** not_found: No public code repository URL was reported in the verified abstract.
+- **Dataset or data source:** `industrial_cases`: Tested on a state-of-the-art industrial PCB with over 7,000 nets and 12 signal layers.
+- **Application scenario:** Automatic multi-layer planar bus planning for dense industrial printed circuit boards.
+- **Problem addressed:** `reported_in_abstract`: Automates manual multi-month PCB bus planning by jointly considering layer assignment, planar bus routing, component congestion, and min-max length bounds.
+- **Final evaluation:** `reported_in_abstract`: On a 7,000+ net, 12-layer industrial board, achieves 100% completion with manual layer assignment and 98.5% completion with simultaneous layer assignment in under 3 hours on a 3 GHz workstation. Metrics: routing completion, runtime.
+- **Baselines:** `named_in_abstract`: manual design
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### An AWE technique for fast printed circuit board delays
 
@@ -339,13 +365,13 @@
 
 - **Metadata:** 1990 · Conference proceedings on 27th ACM/IEEE design automation conference  - DAC '90 · K. Adamiak, R. Allen, J. Poltz, C. Rebizant, A. Wexler · [paper](https://doi.org/10.1145/123186.123321)
 - **Scope and topics:** `pcb-core` · `benchmarks-tools`
-- **Code:** not_reported_in_accessible_source: The accessible DOI and Crossref metadata do not report a verifiable code repository.
-- **Dataset or data source:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report a dataset or data source.
-- **Application scenario:** The title concerns PCB or board-level design, interconnects, package-to-board SI/PI, or manufacturing and testing. This classification is inferred from the title and the DAC DOI record; it is not treated as an experimental finding.
-- **Problem addressed:** `inferred_from_title`: The paper addresses the PCB or board-level task described by its title. The precise problem boundary requires the full paper.
-- **Final evaluation:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report final tests, metrics, or numerical results. Metrics: not explicitly listed in the accessible sources.
-- **Baselines:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not list a baseline.
-- **Evidence boundary:** `metadata-only`; checked on 2026-08-11.
+- **Code:** not_found: No public code repository URL was reported in the verified abstract.
+- **Dataset or data source:** `simulation_testbench`: Evaluated on two circuits incorporating IC package, cable, and connector models.
+- **Application scenario:** Analog system-level transmission-line simulation of PCBs including IC packages, cables, and connectors.
+- **Problem addressed:** `reported_in_abstract`: Derives transmission-line models from 2D cross-sectional electromagnetic field analysis to enable efficient full-system analog PCB simulation.
+- **Final evaluation:** `reported_in_abstract`: Presents simulation results for two circuits with package, cable, and connector models confirming method effectiveness. Metrics: not explicitly listed in the accessible sources.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not report named baseline simulators.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### A "Non-Restrictive" Artwork Verification Program for Printed Circuit Boards
 

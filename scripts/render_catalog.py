@@ -346,7 +346,7 @@ def main() -> int:
         "",
         f"Open the [machine-readable catalog]({relative_link(args.catalog, args.readme)}) to read or compare records without installing any linked project. Each record keeps its primary paper URL, scope, topics, code/data status, application scenario, problem, evaluation, baselines, evidence level, and verification date.",
         "",
-        "Run this from the repository root; the read-only command counts current PCB-core records whose primary topic is routing (observed locally on 2026-09-12):",
+        "Run this from the repository root; the read-only command counts current PCB-core records whose primary topic is routing (observed locally on 2026-11-26):",
         "",
         "```console",
         "$ python3 -c 'import json; p=json.load(open(\"data/papers.json\")); print(sum(x[\"scope\"] == \"pcb-core\" and x[\"primary_topic\"] == \"routing\" for x in p[\"papers\"]))'",

@@ -21,7 +21,7 @@ from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
 
-CUTOFF = "2026-09-08"
+CUTOFF = "2026-11-26"
 TOP_VENUES = ("DAC", "ICCAD", "DATE", "ASP-DAC", "ISPD", "ECTC", "EPEPS")
 EXPECTED_COUNTS = {
     "DAC": 64,

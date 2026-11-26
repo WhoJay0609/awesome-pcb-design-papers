@@ -1,5 +1,5 @@
 {
-  "cutoff_date": "2026-09-08",
+  "cutoff_date": "2026-11-26",
   "policy": "Exclude low-evidence records and near-duplicate detector variants that do not add a distinct PCB-design task, dataset, or evaluation contribution. Exclusion is not a judgment about scientific validity.",
   "records": [
     {
@@ -101,6 +101,26 @@
     {
       "id": "arxiv:2608.02955",
       "reason": "Educational human-AI debugging study on breadboards and PCBs without a reusable design-automation method or benchmark."
+    },
+    {
+      "id": "doi:10.3390/sym18101664",
+      "reason": "Near-duplicate improved-YOLOv8s PCB defect detector variant; no distinct dataset or design-automation contribution."
+    },
+    {
+      "id": "doi:10.1117/12.3126020",
+      "reason": "Near-duplicate improved-YOLOv11s PCB defect detector variant; no distinct dataset or design-automation contribution."
+    },
+    {
+      "id": "doi:10.1109/eiect71327.2026.11772009",
+      "reason": "Near-duplicate YOLO-Mamba PCB defect detector variant; no distinct dataset or design-automation contribution."
+    },
+    {
+      "id": "doi:10.3389/fenvs.2026.1964280",
+      "reason": "Waste PCB smelting slag environmental study; excluded by e-waste/pollution policy."
+    },
+    {
+      "id": "arxiv:2611.20590",
+      "reason": "Electro-optic modulator using a PCB as an experimental hardware carrier rather than PCB design automation."
     }
   ]
 }

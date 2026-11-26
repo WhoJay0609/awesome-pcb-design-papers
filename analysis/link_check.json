@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-09-08T10:10:42Z",
-  "url_count": 361,
-  "acceptable_count": 358,
+  "checked_at": "2026-11-26T05:07:28Z",
+  "url_count": 385,
+  "acceptable_count": 382,
   "results": [
     {
       "url": "https://arxiv.org/abs/1902.06197",
@@ -29,6 +29,13 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://arxiv.org/abs/2604.00270",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.18170",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2605.18170",
       "method": "HEAD"
     },
     {
@@ -81,6 +88,83 @@
       "method": "HEAD"
     },
     {
+      "url": "https://arxiv.org/abs/2609.27522",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2609.27522",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.38363",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2609.38363",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.39427",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2609.39427",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.04186",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2610.04186",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.20935",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2610.20935",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.35601",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2610.35601",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.38201",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2610.38201",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.07040",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.07040",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.08175",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.08175",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.16913",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.16913",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.26503",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.26503",
+      "method": "HEAD"
+    },
+    {
       "url": "https://arxiv.org/html/2607.05915",
       "status": "reachable",
       "http_status": 200,
@@ -116,6 +200,13 @@
       "method": "HEAD"
     },
     {
+      "url": "https://doi.org/10.1016/j.ejor.2026.02.001",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0377221726000974",
+      "method": "HEAD"
+    },
+    {
       "url": "https://doi.org/10.1016/j.engappai.2026.116061",
       "status": "reachable",
       "http_status": 200,
@@ -134,6 +225,20 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0957417426003374",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.eswa.2026.135166",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0957417426040686",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.mfglet.2026.08.057",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S2213846326002178",
       "method": "HEAD"
     },
     {
@@ -1600,6 +1705,13 @@
       "method": "HEAD"
     },
     {
+      "url": "https://doi.org/10.1109/tcpmt.2026.3755873",
+      "status": "reachable",
+      "http_status": 202,
+      "final_url": "https://ieeexplore.ieee.org/document/11806770/",
+      "method": "HEAD"
+    },
+    {
       "url": "https://doi.org/10.1109/therminic62015.2024.10732465",
       "status": "reachable",
       "http_status": 202,
@@ -1908,6 +2020,13 @@
       "method": "HEAD"
     },
     {
+      "url": "https://doi.org/10.1145/3767308.3836634",
+      "status": "access-controlled",
+      "http_status": 403,
+      "final_url": "https://dl.acm.org/doi/10.1145/3767308.3836634",
+      "method": "HEAD"
+    },
+    {
       "url": "https://doi.org/10.1145/37888.38003",
       "status": "access-controlled",
       "http_status": 403,
@@ -1947,6 +2066,13 @@
       "status": "access-controlled",
       "http_status": 403,
       "final_url": "https://dl.acm.org/doi/10.1145/3811922",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://doi.org/10.1145/3831702",
+      "status": "access-controlled",
+      "http_status": 403,
+      "final_url": "https://dl.acm.org/doi/10.1145/3831702",
       "method": "HEAD"
     },
     {
@@ -2216,6 +2342,13 @@
       "method": "HEAD"
     },
     {
+      "url": "https://doi.org/10.3390/electronics15225320",
+      "status": "access-controlled",
+      "http_status": 403,
+      "final_url": "https://www.mdpi.com/2079-9292/15/22/5320",
+      "method": "HEAD"
+    },
+    {
       "url": "https://doi.org/10.3390/jmmp8030117",
       "status": "access-controlled",
       "http_status": 403,
@@ -2248,6 +2381,13 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.ursi.org/proceedings/procAT24/papers/1676.pdf",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://doi.org/10.46793/et26.d13j",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.et.kg.ac.rs/proceedings/et2026-d13/",
       "method": "HEAD"
     },
     {
@@ -2314,6 +2454,13 @@
       "method": "HEAD"
     },
     {
+      "url": "https://github.com/LGAI-Research/CADET",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://github.com/LGAI-Research/CADET",
+      "method": "HEAD"
+    },
+    {
       "url": "https://github.com/NVlabs/Cypress",
       "status": "reachable",
       "http_status": 200,
@@ -2356,6 +2503,13 @@
       "method": "HEAD"
     },
     {
+      "url": "https://github.com/chip-ai-agent/PCBRouteAgent",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://github.com/chip-ai-agent/PCBRouteAgent",
+      "method": "HEAD"
+    },
+    {
       "url": "https://github.com/circuitnet/CircuitNet",
       "status": "reachable",
       "http_status": 200,
@@ -2367,6 +2521,13 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://github.com/digailab/PCB-Bench",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://github.com/drandyhaas/KiCadRoutingTools",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://github.com/drandyhaas/KiCadRoutingTools",
       "method": "HEAD"
     },
     {
@@ -2451,6 +2612,13 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://gitlab.com/s3a/s3a",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://gitlab.com/vinraspa/kicad-pycbnew",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://gitlab.com/vinraspa/kicad-pycbnew",
       "method": "HEAD"
     },
     {

@@ -2,17 +2,19 @@
 
 [Back to README](../../README.md) · [Catalog table](#catalog) · [Paper cards](#paper-cards)
 
-70 papers are assigned to this primary topic; 93 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
+72 papers are assigned to this primary topic; 96 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
 
 ## Catalog
 
 | Year | Paper | Venue | Code | Evidence |
 |---:|---|---|---|---|
+| 2026 | [Buffer-Parameterized Machine Learning Surrogate Models for Cross-Technology Signal Integrity Analysis and Optimization](#buffer-parameterized-machine-learning-surrogate-models-for-cross-technology-signal-integrity-analysis-and-optimization) | arXiv preprint arXiv:2605.18170 | not found | abstract |
 | 2026 | [Complete Flow for PCB Design Consideration and Power/Signal Integrity Analysis Based on Broadband Model of Parasitic Elements](#complete-flow-for-pcb-design-consideration-and-powersignal-integrity-analysis-based-on-broadband-model-of-parasitic-elements) | International Journal of Circuit Theory and Applications 54(2) | not found | full-text |
 | 2026 | [Introduction to High-Speed LVDS Twisted Pair Transmission Across PCB and Chiplet RDL Interfaces](#introduction-to-high-speed-lvds-twisted-pair-transmission-across-pcb-and-chiplet-rdl-interfaces) | 2026 IEEE 76th Electronic Components and Technology Conference (ECTC) · **ECTC** | not reported | metadata-only |
 | 2026 | [Measurement-Calibrated PCB Material Modeling for Millimeter-Wave Signal Integrity](#measurement-calibrated-pcb-material-modeling-for-millimeter-wave-signal-integrity) | IEEE SPI 2026 | not found | metadata-only |
 | 2026 | [ML-Based Surrogate Modeling of Capacitance Matrices in Multiconductor PCB Interconnects](#ml-based-surrogate-modeling-of-capacitance-matrices-in-multiconductor-pcb-interconnects) | IEEE SPI 2026 | not found | metadata-only |
 | 2026 | [Optimization of high-speed link PCB design based on signal integrity simulation](#optimization-of-high-speed-link-pcb-design-based-on-signal-integrity-simulation) | International Conference on Electronic Devices and Intelligent Control | not found | abstract |
+| 2026 | [Simulator-Refined Diffusion for Radio-Frequency Inverse Design](#simulator-refined-diffusion-for-radio-frequency-inverse-design) | arXiv preprint arXiv:2609.38363 | not found | abstract |
 | 2025 | [A Comprehensive Study of Signal Integrity Challenges and Solutions in High-Speed PCB Design](#a-comprehensive-study-of-signal-integrity-challenges-and-solutions-in-high-speed-pcb-design) | TechRxiv | not found | abstract |
 | 2025 | [Design Strategies for Skew Compensation in Highspeed PCB Strip Line Interconnects](#design-strategies-for-skew-compensation-in-highspeed-pcb-strip-line-interconnects) | IEEE EMC+SIPI 2025 | not found | abstract |
 | 2025 | [Manufacturing Challenges and Signal Integrity Considerations in High-Speed Rigid-Flex PCB Design](#manufacturing-challenges-and-signal-integrity-considerations-in-high-speed-rigid-flex-pcb-design) | International Conference on Advances in Cybersecurity | not found | abstract |
@@ -48,7 +50,7 @@
 | 2019 | [PCB Microstrip Line Far-End Crosstalk Mitigation by Surface Mount Capacitors](#pcb-microstrip-line-far-end-crosstalk-mitigation-by-surface-mount-capacitors) | 2019 IEEE 69th Electronic Components and Technology Conference (ECTC) · **ECTC** | not reported | metadata-only |
 | 2019 | [Signal Integrity Considerations of PCB Wiring in Tightly Pitched Module Pin Fields of High Speed Channels](#signal-integrity-considerations-of-pcb-wiring-in-tightly-pitched-module-pin-fields-of-high-speed-channels) | 2019 IEEE 28th Conference on Electrical Performance of Electronic Packaging and Systems (EPEPS) · **EPEPS** | not reported | metadata-only |
 | 2018 | [Experimentally Minimizing the Gap Distance Between Extra Tall Packages and PCB Using the Digital Image Correlation (DIC) Method](#experimentally-minimizing-the-gap-distance-between-extra-tall-packages-and-pcb-using-the-digital-image-correlation-dic-method) | 2018 IEEE 68th Electronic Components and Technology Conference (ECTC) · **ECTC** | not reported | metadata-only |
-| 2018 | [Fast chip-package-PCB coanalysis methodology for power integrity of multi-domain high-speed memory: A case study](#fast-chip-package-pcb-coanalysis-methodology-for-power-integrity-of-multi-domain-high-speed-memory-a-case-study) | Design, Automation and Test in Europe · **DATE** | not found | metadata-only |
+| 2018 | [Fast chip-package-PCB coanalysis methodology for power integrity of multi-domain high-speed memory: A case study](#fast-chip-package-pcb-coanalysis-methodology-for-power-integrity-of-multi-domain-high-speed-memory-a-case-study) | Design, Automation and Test in Europe · **DATE** | not found | abstract |
 | 2018 | [High Power-Density 3D Integrated Power Supply Module Based on Panel-Level PCB Embedded Technology](#high-power-density-3d-integrated-power-supply-module-based-on-panel-level-pcb-embedded-technology) | 2018 IEEE 68th Electronic Components and Technology Conference (ECTC) · **ECTC** | not reported | metadata-only |
 | 2018 | [Vertical and Horizontal Transitions of Substrate Integrated Waveguides Within a Multi-Layered PCB for High Speed Signaling Applications](#vertical-and-horizontal-transitions-of-substrate-integrated-waveguides-within-a-multi-layered-pcb-for-high-speed-signaling-applications) | 2018 IEEE 27th Conference on Electrical Performance of Electronic Packaging and Systems (EPEPS) · **EPEPS** | not reported | metadata-only |
 | 2017 | [Comparison and Consistency of On-PCB Microstrip Line Modeling by 3D Fullwave and 2D Quasi-Static Approaches for High Speed Packaging System Signal Integrity Simulations](#comparison-and-consistency-of-on-pcb-microstrip-line-modeling-by-3d-fullwave-and-2d-quasi-static-approaches-for-high-speed-packaging-system-signal-integrity-simulations) | 2017 IEEE 67th Electronic Components and Technology Conference (ECTC) · **ECTC** | not reported | metadata-only |
@@ -73,13 +75,25 @@
 | 2008 | [Analysis of noise coupling from printed circuit board to shielding enclosure](#analysis-of-noise-coupling-from-printed-circuit-board-to-shielding-enclosure) | 2008 IEEE-EPEP Electrical Performance of Electronic Packaging · **EPEPS** | not reported | metadata-only |
 | 2007 | [Electrical Analysis of Multi-board PCB Systems with Differential Signaling Considering Non-ideal Common Ground Connection](#electrical-analysis-of-multi-board-pcb-systems-with-differential-signaling-considering-non-ideal-common-ground-connection) | 2007 IEEE Electrical Performance of Electronic Packaging · **EPEPS** | not reported | metadata-only |
 | 2007 | [Jitter Amplification Considerations for PCB Clock Channel Design](#jitter-amplification-considerations-for-pcb-clock-channel-design) | 2007 IEEE Electrical Performance of Electronic Packaging · **EPEPS** | not reported | metadata-only |
-| 1998 | [A unified technique for PCB/MCM design by combining electromagnetic field analysis with circuit simulator](#a-unified-technique-for-pcbmcm-design-by-combining-electromagnetic-field-analysis-with-circuit-simulator) | Proceedings Design, Automation and Test in Europe · **DATE** | not found | metadata-only |
-| 1998 | [Development of a support tool for PCB design with EMC constraint. Reflection and crosstalk noise reduction in manual design](#development-of-a-support-tool-for-pcb-design-with-emc-constraint-reflection-and-crosstalk-noise-reduction-in-manual-design) | Proceedings of 1998 Asia and South Pacific Design Automation Conference · **ASP-DAC** | not found | metadata-only |
-| 1998 | [Electromagnetic modeling and signal integrity simulation of power/ground networks in high speed digital packages and printed circuit boards](#electromagnetic-modeling-and-signal-integrity-simulation-of-powerground-networks-in-high-speed-digital-packages-and-printed-circuit-boards) | Proceedings of the 35th annual conference on Design automation conference  - DAC '98 · **DAC** | not reported | metadata-only |
+| 1998 | [A unified technique for PCB/MCM design by combining electromagnetic field analysis with circuit simulator](#a-unified-technique-for-pcbmcm-design-by-combining-electromagnetic-field-analysis-with-circuit-simulator) | Proceedings Design, Automation and Test in Europe · **DATE** | not found | abstract |
+| 1998 | [Development of a support tool for PCB design with EMC constraint. Reflection and crosstalk noise reduction in manual design](#development-of-a-support-tool-for-pcb-design-with-emc-constraint-reflection-and-crosstalk-noise-reduction-in-manual-design) | Proceedings of 1998 Asia and South Pacific Design Automation Conference · **ASP-DAC** | not found | abstract |
+| 1998 | [Electromagnetic modeling and signal integrity simulation of power/ground networks in high speed digital packages and printed circuit boards](#electromagnetic-modeling-and-signal-integrity-simulation-of-powerground-networks-in-high-speed-digital-packages-and-printed-circuit-boards) | Proceedings of the 35th annual conference on Design automation conference  - DAC '98 · **DAC** | not found | abstract |
 | 1996 | [Signal integrity analysis of simultaneous switching noises and decoupling capacitors in digital packages and PCB systems](#signal-integrity-analysis-of-simultaneous-switching-noises-and-decoupling-capacitors-in-digital-packages-and-pcb-systems) | Electrical Performance of Electronic Packaging · **EPEPS** | not found | metadata-only |
 | 1993 | [Evaluation of ground inductance in printed circuit boards](#evaluation-of-ground-inductance-in-printed-circuit-boards) | Proceedings of IEEE Electrical Performance of Electronic Packaging · **EPEPS** | not reported | metadata-only |
 
 ## Paper cards
+
+### Buffer-Parameterized Machine Learning Surrogate Models for Cross-Technology Signal Integrity Analysis and Optimization
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2605.18170 · Julian Withöft, Werner John, Emre Ecik, Ralf Brüning, Jürgen Götze · [paper](https://arxiv.org/abs/2605.18170)
+- **Scope and topics:** `pcb-core` · `si-pi-emc`, `ai-eda`
+- **Code:** not_found: No public code repository URL was found in the arXiv abstract or HTML version.
+- **Dataset or data source:** `simulation`: Validated on a simulated PCB interconnect dataset spanning 44 combined PCB and IC buffer design parameters.
+- **Application scenario:** Buffer-parameterized ML surrogate modeling for cross-technology PCB interconnect signal integrity analysis, eye-mask compliance checking, and design space exploration.
+- **Problem addressed:** `reported_in_abstract`: Avoids retraining SI surrogate models across IC buffer technologies by including buffer clock frequency, supply voltage, rise/fall times, jitter, and parasitics alongside PCB parameters.
+- **Final evaluation:** `reported_in_abstract`: Compares surrogate families over 44 parameters, showing neural networks lead on large datasets while anisotropic GPR excels in low-data regimes, with large speedups over simulation for eye-mask compliance. Metrics: eye height, eye width, inner eye contour, runtime speedup.
+- **Baselines:** `named_in_abstract`: RFR, GBM, SVR, KRR, GPR, neural networks
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### Complete Flow for PCB Design Consideration and Power/Signal Integrity Analysis Based on Broadband Model of Parasitic Elements
 
@@ -140,6 +154,18 @@
 - **Final evaluation:** `reported_in_abstract`: The abstract reports an experiment or evaluation; the metric field lists only items explicitly mentioned in the abstract. Metrics: not explicitly listed in the accessible sources.
 - **Baselines:** `not_reported_in_accessible_source`: The accessible metadata or abstract does not list a baseline.
 - **Evidence boundary:** `abstract`; checked on 2026-08-11.
+
+### Simulator-Refined Diffusion for Radio-Frequency Inverse Design
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2609.38363 · Jinhao Liang, Jacob K. Christopher, Michael Frei, Tommaso Dreossi, Nando Fioretto · [paper](https://arxiv.org/abs/2609.38363)
+- **Scope and topics:** `pcb-core` · `si-pi-emc`, `ai-eda`, `routing`
+- **Code:** not_found: No public code repository URL for Simulator-Refined Diffusion was found in the arXiv abstract or HTML version.
+- **Dataset or data source:** `simulation`: Evaluated on in-distribution and out-of-distribution RF PCB layout inverse-design targets verified with full-wave EM simulation.
+- **Application scenario:** Generative inverse design of RF printed circuit board layouts conditioned on target S-parameters using surrogate-guided diffusion refined by a full-wave EM simulator.
+- **Problem addressed:** `reported_in_abstract`: Improves quantitative S-parameter compliance of diffusion-generated PCB layouts by combining low-fidelity differentiable surrogate gradients with high-fidelity non-differentiable full-wave simulator search during sampling.
+- **Final evaluation:** `reported_in_abstract`: Produces PCB layouts whose simulated S-parameters match target specifications up to 21.2% closer for in-distribution targets and up to 19.8% closer for out-of-distribution targets. Metrics: S-parameter error.
+- **Baselines:** `reported_but_unnamed_in_abstract`: Compares against prior state-of-the-art guided diffusion and zeroth-order optimization methods without naming them in the abstract.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### A Comprehensive Study of Signal Integrity Challenges and Solutions in High-Speed PCB Design
 
@@ -565,13 +591,13 @@
 
 - **Metadata:** 2018 · Design, Automation and Test in Europe · Seungwon Kim, K. Han, Youngmin Kim, Seokhyeong Kang · [paper](https://doi.org/10.23919/date.2018.8342132)
 - **Scope and topics:** `pcb-core` · `si-pi-emc`
-- **Code:** not_found: No public code repository was found in the sources checked.
-- **Dataset or data source:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report a dataset or data source.
-- **Application scenario:** SI, PI, and EMC.
-- **Problem addressed:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report the specific problem statement.
-- **Final evaluation:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report final tests, metrics, or numerical results. Metrics: not explicitly listed in the accessible sources.
-- **Baselines:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not list a baseline.
-- **Evidence boundary:** `metadata-only`; checked on 2026-08-11.
+- **Code:** not_found: No public code repository URL was reported in the verified abstract.
+- **Dataset or data source:** `simulation_testbench`: JEDEC LPDDR4
+- **Application scenario:** Fast parametric chip-package-PCB power integrity co-analysis for multi-domain high-speed mobile memory systems.
+- **Problem addressed:** `reported_in_abstract`: Enables early parametric sweeps and Monte Carlo PI trend analysis across coupled VDD domains without waiting for post-layout full back-annotation.
+- **Final evaluation:** `reported_in_abstract`: Shows significantly reduced simulation runtime compared to a conventional EDA methodology under a JEDEC LPDDR4 environment. Metrics: runtime.
+- **Baselines:** `reported_but_unnamed_in_abstract`: Compares against a conventional industrial EDA methodology without naming the tool in the abstract.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### High Power-Density 3D Integrated Power Supply Module Based on Panel-Level PCB Embedded Technology
 
@@ -865,37 +891,37 @@
 
 - **Metadata:** 1998 · Proceedings Design, Automation and Test in Europe · Hideaki Kimura, Norihito Iyenaga · [paper](https://doi.org/10.1109/date.1998.655984)
 - **Scope and topics:** `pcb-core` · `si-pi-emc`
-- **Code:** not_found: No public code repository was found in the sources checked.
-- **Dataset or data source:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report a dataset or data source.
-- **Application scenario:** SI, PI, and EMC.
-- **Problem addressed:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report the specific problem statement.
-- **Final evaluation:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report final tests, metrics, or numerical results. Metrics: not explicitly listed in the accessible sources.
-- **Baselines:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not list a baseline.
-- **Evidence boundary:** `metadata-only`; checked on 2026-08-11.
+- **Code:** not_found: No public code repository URL was reported in the verified abstract.
+- **Dataset or data source:** `not_reported_in_accessible_source`: The abstract does not report specific test board datasets.
+- **Application scenario:** Coupled electromagnetic field (FDTD) and circuit simulation (HSPICE) analysis for IC, MCM, and PCB design.
+- **Problem addressed:** `reported_in_abstract`: Unifies FDTD electromagnetic field analysis with HSPICE circuit simulation to analyze both small-signal and large-signal behavior including substrate noise.
+- **Final evaluation:** `not_reported_in_accessible_source`: The abstract describes capability for small- and large-signal analysis without reporting quantitative evaluation metrics. Metrics: not explicitly listed in the accessible sources.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not report named baseline methods.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### Development of a support tool for PCB design with EMC constraint. Reflection and crosstalk noise reduction in manual design
 
 - **Metadata:** 1998 · Proceedings of 1998 Asia and South Pacific Design Automation Conference · Y. Tarui, Takehiro Takahashi, N. Schibuya · [paper](https://doi.org/10.1109/aspdac.1998.669507)
 - **Scope and topics:** `pcb-core` · `si-pi-emc`, `benchmarks-tools`
-- **Code:** not_found: No public code repository was found in the sources checked.
-- **Dataset or data source:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report a dataset or data source.
-- **Application scenario:** SI, PI, and EMC.
-- **Problem addressed:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report the specific problem statement.
-- **Final evaluation:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report final tests, metrics, or numerical results. Metrics: not explicitly listed in the accessible sources.
-- **Baselines:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not list a baseline.
-- **Evidence boundary:** `metadata-only`; checked on 2026-08-11.
+- **Code:** not_found: No public code repository URL was reported in the verified abstract.
+- **Dataset or data source:** `not_reported_in_accessible_source`: The abstract mentions demonstrated applications without naming specific board datasets.
+- **Application scenario:** Interactive CAD layout support tool providing visual reflection and crosstalk EMC constraints during manual PCB placement and routing.
+- **Problem addressed:** `reported_in_abstract`: Pre-computes signal reflection and crosstalk noise across parameter combinations and visually indicates line-length and spacing limits to manual PCB layout designers.
+- **Final evaluation:** `reported_in_abstract`: Demonstrates the system configuration and practical application examples in manual layout. Metrics: not explicitly listed in the accessible sources.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not report named baseline CAD tools.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### Electromagnetic modeling and signal integrity simulation of power/ground networks in high speed digital packages and printed circuit boards
 
 - **Metadata:** 1998 · Proceedings of the 35th annual conference on Design automation conference  - DAC '98 · Frank Y. Yuan · [paper](https://doi.org/10.1145/277044.277164)
 - **Scope and topics:** `pcb-core` · `si-pi-emc`, `benchmarks-tools`
-- **Code:** not_reported_in_accessible_source: The accessible DOI and Crossref metadata do not report a verifiable code repository.
-- **Dataset or data source:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report a dataset or data source.
-- **Application scenario:** The title concerns PCB or board-level design, interconnects, package-to-board SI/PI, or manufacturing and testing. This classification is inferred from the title and the DAC DOI record; it is not treated as an experimental finding.
-- **Problem addressed:** `inferred_from_title`: The paper addresses the PCB or board-level task described by its title. The precise problem boundary requires the full paper.
-- **Final evaluation:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report final tests, metrics, or numerical results. Metrics: not explicitly listed in the accessible sources.
-- **Baselines:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not list a baseline.
-- **Evidence boundary:** `metadata-only`; checked on 2026-08-11.
+- **Code:** not_found: No public code repository URL was reported in the verified abstract.
+- **Dataset or data source:** `industrial_cases`: Applied to realistic digital package and PCB power/ground design problems.
+- **Application scenario:** Boundary-element electromagnetic modeling and equivalent-circuit extraction for system-level PCB/package power-ground SI simulation.
+- **Problem addressed:** `reported_in_abstract`: Extracts power/ground equivalent circuits from boundary-element EM solutions and couples them with signal nets and devices to analyze simultaneous switching noise, crosstalk, and ground discontinuity.
+- **Final evaluation:** `reported_in_abstract`: Implemented as software tools and demonstrated on realistic designs analyzing SSN, crosstalk, and ground discontinuity. Metrics: simultaneous switching noise, crosstalk.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not report named baseline simulators.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### Signal integrity analysis of simultaneous switching noises and decoupling capacitors in digital packages and PCB systems
 

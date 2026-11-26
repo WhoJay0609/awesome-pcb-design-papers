@@ -2,13 +2,18 @@
 
 [Back to README](../../README.md) · [Catalog table](#catalog) · [Paper cards](#paper-cards)
 
-17 papers are assigned to this primary topic; 23 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
+22 papers are assigned to this primary topic; 28 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
 
 ## Catalog
 
 | Year | Paper | Venue | Code | Evidence |
 |---:|---|---|---|---|
+| 2026 | [An LLM-Orchestrated Neuro-Symbolic Framework for Verifying Diagnostic Signal Reachability in Electronic Systems](#an-llm-orchestrated-neuro-symbolic-framework-for-verifying-diagnostic-signal-reachability-in-electronic-systems) | arXiv preprint arXiv:2611.07040 | not found | abstract |
+| 2026 | [Domain-adapted open-weight language model for KiCad printed-circuit-board design automation](#domain-adapted-open-weight-language-model-for-kicad-printed-circuit-board-design-automation) | XII International Conference Engineering Today 2026 | not found | abstract |
+| 2026 | [Evaluating LLM-based Workflows for Switched-Mode Power Supply Design](#evaluating-llm-based-workflows-for-switched-mode-power-supply-design) | ACM Transactions on Design Automation of Electronic Systems | not found | abstract |
+| 2026 | [From Natural Language to Real Schematics: An Automated Workflow for Power Electronics Schematic Synthesis](#from-natural-language-to-real-schematics-an-automated-workflow-for-power-electronics-schematic-synthesis) | arXiv preprint arXiv:2610.38201 | not found | abstract |
 | 2026 | [From Prompt to Prototype: Towards a Frontier LLM Driven RF Engineering Workflow](#from-prompt-to-prototype-towards-a-frontier-llm-driven-rf-engineering-workflow) | arXiv | not found | abstract |
+| 2026 | [JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own](#jarvis-an-agent-that-designs-builds-and-tests-circuit-boards-on-its-own) | arXiv preprint arXiv:2611.26503 | not found | abstract |
 | 2026 | [OmniSch: A Multimodal PCB Schematic Benchmark For Structured Diagram Visual Reasoning](#omnisch-a-multimodal-pcb-schematic-benchmark-for-structured-diagram-visual-reasoning) | arXiv | not found | project-page |
 | 2026 | [PCB-Migrator: Automated PCB PnR Migration](#pcb-migrator-automated-pcb-pnr-migration) | Design, Automation and Test in Europe · **DATE** | not found | abstract |
 | 2026 | [PCB-QA: A Task-Specific Question Answering Framework for Text-Centric Chip Datasheet Queries in PCB Design](#pcb-qa-a-task-specific-question-answering-framework-for-text-centric-chip-datasheet-queries-in-pcb-design) | ACM Transactions on Design Automation of Electronic Systems | not found | abstract |
@@ -28,6 +33,54 @@
 
 ## Paper cards
 
+### An LLM-Orchestrated Neuro-Symbolic Framework for Verifying Diagnostic Signal Reachability in Electronic Systems
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2611.07040 · Heba Jaradat, Mohammed-Khalil Ghali, Saurabh Kulkarni, Rohan Kulkarni, Sangwon Yoon · [paper](https://arxiv.org/abs/2611.07040)
+- **Scope and topics:** `pcb-core` · `schematic-design`, `testing-inspection`, `ai-eda`
+- **Code:** not_found: No public code repository URL was found in the arXiv abstract or HTML version.
+- **Dataset or data source:** `industrial_cases`: Evaluated across five production boards from an AI platform covering 421 expert-graded diagnostic signals.
+- **Application scenario:** Board-level schematic and netlist verification of Diagnostic Signal Reachability (DSR) from health signals to BMCs, CPLDs, and management controllers.
+- **Problem addressed:** `reported_in_abstract`: Automates manual multi-sheet schematic tracing across renamed nets and series components while avoiding ungrounded LLM connectivity hallucinations via deterministic netlist graph verification.
+- **Final evaluation:** `reported_in_abstract`: Across five production boards (421 signals), a three-stage ablation improves pooled F1 from 0.578 to 0.944 with 100% precision and specificity across three LLMs. Metrics: F1, precision, specificity, recall.
+- **Baselines:** `reported_but_unnamed_in_abstract`: Reports a three-stage ablation and a cross-model study across three LLMs without naming the models in the abstract.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
+
+### Domain-adapted open-weight language model for KiCad printed-circuit-board design automation
+
+- **Metadata:** 2026 · XII International Conference Engineering Today 2026 · Stefan Jančić, Miloš Jovanović, Emilija Jovanović, Igor Franc · [paper](https://doi.org/10.46793/et26.d13j)
+- **Scope and topics:** `pcb-core` · `schematic-design`, `ai-eda`, `benchmarks-tools`
+- **Code:** not_found: Describes an open-weight model (Electrode 1.0) and in-editor KiCad ReAct agent, but no download URL was found in the Crossref metadata or proceedings landing page.
+- **Dataset or data source:** `reported_in_abstract`: Trained on 33,055 real KiCad projects, two electronics textbooks, and KiCad Library Convention skills, and evaluated on a 100-task KiCad benchmark.
+- **Application scenario:** Domain-adapted 3B open-weight LLM (Electrode 1.0) deployed as an in-editor KiCad ReAct agent executing schematic and PCB operations across 60+ tool calls.
+- **Problem addressed:** `reported_in_abstract`: Brings domain-adapted generative copilot automation to open-source KiCad workflows using DAPT on KiCad S-expressions and SFT on plugin tool-call traces.
+- **Final evaluation:** `reported_in_abstract`: Scores 0.5388 on a 100-task KiCad substring-match benchmark, outperforming baseline Qwen-Coder by 8.4% and an earlier in-house v8 checkpoint by 4% absolute. Metrics: substring-match score.
+- **Baselines:** `named_in_abstract`: Qwen-Coder
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
+
+### Evaluating LLM-based Workflows for Switched-Mode Power Supply Design
+
+- **Metadata:** 2026 · ACM Transactions on Design Automation of Electronic Systems · Simon Nau, Jan Krummenauer, Andre Zimmermann · [paper](https://doi.org/10.1145/3831702)
+- **Scope and topics:** `pcb-core` · `schematic-design`, `ai-eda`, `benchmarks-tools`
+- **Code:** not_found: No public code repository URL was reported in the Crossref metadata or abstract.
+- **Dataset or data source:** `reported_in_abstract`: Evaluated on 269 manually created SMPS benchmark tasks covering parameter tuning, topology adaption, and catalog component selection.
+- **Application scenario:** LLM-assisted switched-mode power supply (SMPS) circuit design for PCBs combining reasoning, RAG, and SPICE simulator feedback.
+- **Problem addressed:** `reported_in_abstract`: Systematically evaluates how reasoning, RAG, and closed-loop SPICE simulation feedback affect LLM accuracy on PCB power-supply sizing, component selection, and multi-objective optimization.
+- **Final evaluation:** `reported_in_abstract`: Across 269 benchmark tasks, adding SPICE feedback and reasoning raises solve rate from 15% to 91%, while highlighting remaining limits on topology adaption and multi-objective optimization. Metrics: solve rate, efficiency, ripple, component loss.
+- **Baselines:** `reported_but_unnamed_in_abstract`: Compares multiple LLM-based workflow configurations without naming specific models in the abstract.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
+
+### From Natural Language to Real Schematics: An Automated Workflow for Power Electronics Schematic Synthesis
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2610.38201 · Bowen Su, Huan Chen, Jiahua Ying, Ran Ou, Weilong Chen, Li Xue, Kai Sun · [paper](https://arxiv.org/abs/2610.38201)
+- **Scope and topics:** `pcb-core` · `schematic-design`, `ai-eda`
+- **Code:** not_found: No public code repository URL was found in the arXiv abstract or HTML version.
+- **Dataset or data source:** `reported_in_abstract`: Evaluated on end-to-end Buck converter (24-36V to 12V, 2A; 29 positions) and isolated Dual-Active Bridge converter (48V to 24V, 0.5A; 87 positions) case studies.
+- **Application scenario:** LLM-assisted board-level power electronics schematic synthesis from natural language specifications to editable KiCad schematics with distributor-grounded component selection and ngspice closed-loop verification.
+- **Problem addressed:** `reported_in_abstract`: Mitigates standalone LLM hallucinations in board-level power converter design, including fabricated part numbers, sizing errors, derating violations, and broken netlist connectivity.
+- **Final evaluation:** `reported_in_abstract`: Improves component verification coverage from 22.2 to 98.6, nominal value consistency from 0 to 97.7, and SPICE simulation pass rates from 0 to 100 compared to a Vanilla LLM baseline. Metrics: component verification coverage, nominal value consistency, SPICE simulation pass rate.
+- **Baselines:** `named_in_abstract`: Vanilla LLM
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
+
 ### From Prompt to Prototype: Towards a Frontier LLM Driven RF Engineering Workflow
 
 - **Metadata:** 2026 · arXiv · Markus Heinrichs, Oscar Moschner, Simon Tewes, Volker Wienstroer, Aydin Sezgin, Rainer Kronberger · [paper](https://arxiv.org/abs/2608.31006)
@@ -39,6 +92,18 @@
 - **Final evaluation:** `preprint_claim`: The preprint reports one completed GNSS L1 antenna PCB workflow; it is a case study, not a controlled benchmark. Metrics: not explicitly listed in the accessible sources.
 - **Baselines:** `descriptive`: Descriptive comparison of the engineer role before and after agentic tool use; no named algorithmic baseline.
 - **Evidence boundary:** `abstract`; checked on 2026-09-08.
+
+### JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2611.26503 · Shibo Zhou, Tianqi Hong, Zheng Yan, He Yang · [paper](https://arxiv.org/abs/2611.26503)
+- **Scope and topics:** `pcb-core` · `schematic-design`, `dfm-manufacturing`, `testing-inspection`, `ai-eda`
+- **Code:** not_found: No public code repository URL was found in the arXiv abstract or HTML version.
+- **Dataset or data source:** `reported_in_abstract`: Evaluated on an autonomous physical 60 Hz notch-filter circuit board demonstration for grid-connected converter sensing.
+- **Application scenario:** Embodied AI agent that closes the physical design-build-test-learn loop for power-electronics PCBs using KiCad, digital-twin rehearsal, desktop PCB printing, pick-and-place, and automated measurement.
+- **Problem addressed:** `reported_in_abstract`: Eliminates manual iteration across circuit design, fabrication, hardware testing, fault diagnosis, and KiCad redesign for power-electronic circuit boards.
+- **Final evaluation:** `reported_in_abstract`: Completed a first-run autonomous 60 Hz notch-filter board experiment in 2 h 39 min achieving 50.6 dB attenuation at 60 Hz while catching five pre-fabrication issues in digital-twin rehearsal. Metrics: runtime, attenuation, fault resolution.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not report named baseline systems.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### OmniSch: A Multimodal PCB Schematic Benchmark For Structured Diagram Visual Reasoning
 

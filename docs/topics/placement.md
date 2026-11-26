@@ -2,7 +2,7 @@
 
 [Back to README](../../README.md) · [Catalog table](#catalog) · [Paper cards](#paper-cards)
 
-37 papers are assigned to this primary topic; 45 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
+38 papers are assigned to this primary topic; 46 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
 
 ## Catalog
 
@@ -19,10 +19,11 @@
 | 2026 | [ModuPlace: LLM-Assisted Modular PCB Placement via Preference-Optimized Constraint Graph Generation](#moduplace-llm-assisted-modular-pcb-placement-via-preference-optimized-constraint-graph-generation) | 2026 63rd ACM/IEEE Design Automation Conference (DAC) · **DAC** | not found | full-text |
 | 2026 | [Multiobjective Hybrid Evolutionary Multitasking Algorithm for PCB Assembly Optimization in Beam-Head Placement Machines](#multiobjective-hybrid-evolutionary-multitasking-algorithm-for-pcb-assembly-optimization-in-beam-head-placement-machines) | IEEE Transactions on Industrial Informatics | not found | abstract |
 | 2026 | [OmniLayout: A Schematic-Coupled Multimodal Benchmark for Constraint-Aware Geometric Reasoning in PCB Layout](#omnilayout-a-schematic-coupled-multimodal-benchmark-for-constraint-aware-geometric-reasoning-in-pcb-layout) | arXiv | partial open | project-page |
+| 2026 | [RAC: A Relational Agent Contract for Constraint-Governed Engineering Tasks](#rac-a-relational-agent-contract-for-constraint-governed-engineering-tasks) | arXiv preprint arXiv:2610.20935 | not found | abstract |
 | 2025 | [A deep reinforcement learning framework for optimized dummy pad placement in PCB electroplating](#a-deep-reinforcement-learning-framework-for-optimized-dummy-pad-placement-in-pcb-electroplating) | Expert systems with applications | not found | metadata-only |
 | 2025 | [An analytical approach and fine-tuning strategy for PCB placement optimization](#an-analytical-approach-and-fine-tuning-strategy-for-pcb-placement-optimization) | Integr. | not found | metadata-only |
 | 2025 | [Clearance-Constrained PCB Global Placement with Heterogeneous Components](#clearance-constrained-pcb-global-placement-with-heterogeneous-components) | Design Automation Conference · **DAC** | not found | abstract |
-| 2025 | [Constraint Graph-based PCB Legalization Considering Dense, Heterogeneous, Irregular-Shaped, and Any-oriented Components](#constraint-graph-based-pcb-legalization-considering-dense-heterogeneous-irregular-shaped-and-any-oriented-components) | 2025 62nd ACM/IEEE Design Automation Conference (DAC) · **DAC** | not reported | metadata-only |
+| 2025 | [Constraint Graph-based PCB Legalization Considering Dense, Heterogeneous, Irregular-Shaped, and Any-oriented Components](#constraint-graph-based-pcb-legalization-considering-dense-heterogeneous-irregular-shaped-and-any-oriented-components) | 2025 62nd ACM/IEEE Design Automation Conference (DAC) · **DAC** | not found | abstract |
 | 2025 | [Cypress: VLSI-Inspired PCB Placement with GPU Acceleration](#cypress-vlsi-inspired-pcb-placement-with-gpu-acceleration) | ISPD 2025 · **ISPD** | open | project-page |
 | 2025 | [Graph-based legalization for PCB placement](#graph-based-legalization-for-pcb-placement) | Journal of Physics, Conference Series | not found | abstract |
 | 2025 | [Late Breaking Results: Advanced PCB Placement with Irregular Components for Efficient Collision Detection and Routability Optimization](#late-breaking-results-advanced-pcb-placement-with-irregular-components-for-efficient-collision-detection-and-routability-optimization) | Design Automation Conference · **DAC** | not found | abstract |
@@ -37,10 +38,10 @@
 | 2024 | [Subgraph Matching-Based Reference Placement for Printed Circuit Board Designs](#subgraph-matching-based-reference-placement-for-printed-circuit-board-designs) | The Journal of Supercomputing | not found | abstract |
 | 2023 | [Substrate Integrated Coaxial Line Millimeterwave Components Manufactured in Standard PCB](#substrate-integrated-coaxial-line-millimeterwave-components-manufactured-in-standard-pcb) | 2023 IEEE 32nd Conference on Electrical Performance of Electronic Packaging and Systems (EPEPS) · **EPEPS** | not reported | metadata-only |
 | 2022 | [Net Separation-Oriented Printed Circuit Board Placement via Margin Maximization](#net-separation-oriented-printed-circuit-board-placement-via-margin-maximization) | ASP-DAC 2022 · **ASP-DAC** | not found | abstract |
-| 2022 | [Subgraph matching based reference placement for PCB designs](#subgraph-matching-based-reference-placement-for-pcb-designs) | Proceedings of the 59th ACM/IEEE Design Automation Conference · **DAC** | not reported | metadata-only |
+| 2022 | [Subgraph matching based reference placement for PCB designs](#subgraph-matching-based-reference-placement-for-pcb-designs) | Proceedings of the 59th ACM/IEEE Design Automation Conference · **DAC** | not found | abstract |
 | 2000 | [An optimization method for placement of decoupling capacitors on printed circuit board](#an-optimization-method-for-placement-of-decoupling-capacitors-on-printed-circuit-board) | IEEE 9th Topical Meeting on Electrical Performance of Electronic Packaging (Cat. No.00TH8524) · **EPEPS** | not found | metadata-only |
 | 1997 | [VLSI/PCB placement with obstacles based on sequence-pair](#vlsipcb-placement-with-obstacles-based-on-sequence-pair) | ACM International Symposium on Physical Design · **ISPD** | not found | metadata-only |
-| 1987 | [A rule-based placement system for printed wiring boards](#a-rule-based-placement-system-for-printed-wiring-boards) | 24th ACM/IEEE conference proceedings on Design automation conference  - DAC '87 · **DAC** | not reported | metadata-only |
+| 1987 | [A rule-based placement system for printed wiring boards](#a-rule-based-placement-system-for-printed-wiring-boards) | 24th ACM/IEEE conference proceedings on Design automation conference  - DAC '87 · **DAC** | not found | abstract |
 | 1985 | [Knowledge-Based Placement Technique for Printed Wiring Boards](#knowledge-based-placement-technique-for-printed-wiring-boards) | 22nd ACM/IEEE Design Automation Conference · **DAC** | not reported | metadata-only |
 | 1979 | [An Interactive Layout System of Analog Printed Wiring Boards](#an-interactive-layout-system-of-analog-printed-wiring-boards) | 16th Design Automation Conference · **DAC** | not reported | metadata-only |
 | 1978 | [An Approach to Gate Assignment and Module Placement for Printed Wiring Boards](#an-approach-to-gate-assignment-and-module-placement-for-printed-wiring-boards) | 15th Design Automation Conference · **DAC** | not reported | metadata-only |
@@ -180,6 +181,18 @@
 - **Baselines:** `named`: GPT-5.5, Qwen3.5, Qwen3.6, LLaMA 4 Maverick, Ministral 14B, Quilter, PCBAgent, SA-PCB, NS-Place, human reference
 - **Evidence boundary:** `project-page`; checked on 2026-08-11.
 
+### RAC: A Relational Agent Contract for Constraint-Governed Engineering Tasks
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2610.20935 · Kaiyuan Zheng, Fengqing Jiang, Yichen Feng, Zubin Aaron Assadian, Yuetai Li, Bhaskar Ramasubramanian, Basel Alomair, Luyao Niu, et al. · [paper](https://arxiv.org/abs/2610.20935)
+- **Scope and topics:** `pcb-core` · `placement`, `routing`, `ai-eda`
+- **Code:** not_found: No public repository URL for RAC itself was found in the arXiv abstract or HTML version.
+- **Dataset or data source:** `reported_in_abstract`: Evaluated on PCB placement, routing, and repair tasks, plus job-shop scheduling and 141 embedded-code tasks across four microcontrollers.
+- **Application scenario:** Harness-agnostic relational action and feedback contract for engineering agents applied to PCB placement, routing, and repair under coupled geometric constraints.
+- **Problem addressed:** `reported_in_abstract`: Separates semantic relational decisions by LLM agents from exact geometric realization and independent verification performed by specialized EDA tools.
+- **Final evaluation:** `reported_in_abstract`: Achieves the highest clean-pass rate across all nine evaluated models on PCB placement, routing, and repair tasks, averaging 90.9% versus 74.0% for requirements-only delegation. Metrics: clean-pass rate.
+- **Baselines:** `named_in_abstract`: requirements-only delegation
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
+
 ### A deep reinforcement learning framework for optimized dummy pad placement in PCB electroplating
 
 - **Metadata:** 2025 · Expert systems with applications · Qiuzhan Zhou, Yinggang Li, Cong Wang, Jingsong Wang · [paper](https://doi.org/10.1016/j.eswa.2025.128639)
@@ -220,13 +233,13 @@
 
 - **Metadata:** 2025 · 2025 62nd ACM/IEEE Design Automation Conference (DAC) · Chiao-Yu Ou, Yan-Jen Chen, Yao-Wen Chang · [paper](https://doi.org/10.1109/dac63849.2025.11133304)
 - **Scope and topics:** `pcb-core` · `placement`
-- **Code:** not_reported_in_accessible_source: The accessible DOI and Crossref metadata do not report a verifiable code repository.
-- **Dataset or data source:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report a dataset or data source.
-- **Application scenario:** The title concerns PCB or board-level design, interconnects, package-to-board SI/PI, or manufacturing and testing. This classification is inferred from the title and the DAC DOI record; it is not treated as an experimental finding.
-- **Problem addressed:** `inferred_from_title`: The paper addresses the PCB or board-level task described by its title. The precise problem boundary requires the full paper.
-- **Final evaluation:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report final tests, metrics, or numerical results. Metrics: not explicitly listed in the accessible sources.
-- **Baselines:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not list a baseline.
-- **Evidence boundary:** `metadata-only`; checked on 2026-08-11.
+- **Code:** not_found: No public code repository URL was reported in the verified abstract.
+- **Dataset or data source:** `not_reported_in_accessible_source`: The abstract mentions high-density PCB experiments without naming specific benchmark suites.
+- **Application scenario:** Constraint-graph and MILP-based PCB placement legalization for double-sided boards with dense, heterogeneous, irregular-shaped, and any-oriented components.
+- **Problem addressed:** `reported_in_abstract`: Replaces naive bounding boxes with rectangle slicing and uses MILP instead of IC macro LP legalization to handle irregular shapes and arbitrary component orientations on double-sided PCBs.
+- **Final evaluation:** `reported_in_abstract`: Experimental results demonstrate effectiveness and robustness on high-density PCB designs. Metrics: not explicitly listed in the accessible sources.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not report named baseline legalizers.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### Cypress: VLSI-Inspired PCB Placement with GPU Acceleration
 
@@ -400,13 +413,13 @@
 
 - **Metadata:** 2022 · Proceedings of the 59th ACM/IEEE Design Automation Conference · Miaodi Su, Yifeng Xiao, Shu Zhang, Haiyuan Su, Jiacen Xu, Huan He, Ziran Zhu, Jianli Chen, et al. · [paper](https://doi.org/10.1145/3489517.3530670)
 - **Scope and topics:** `pcb-core` · `placement`
-- **Code:** not_reported_in_accessible_source: The accessible DOI and Crossref metadata do not report a verifiable code repository.
-- **Dataset or data source:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report a dataset or data source.
-- **Application scenario:** The title concerns PCB or board-level design, interconnects, package-to-board SI/PI, or manufacturing and testing. This classification is inferred from the title and the DAC DOI record; it is not treated as an experimental finding.
-- **Problem addressed:** `inferred_from_title`: The paper addresses the PCB or board-level task described by its title. The precise problem boundary requires the full paper.
-- **Final evaluation:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report final tests, metrics, or numerical results. Metrics: not explicitly listed in the accessible sources.
-- **Baselines:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not list a baseline.
-- **Evidence boundary:** `metadata-only`; checked on 2026-08-11.
+- **Code:** not_found: No public code repository URL was reported in the verified abstract.
+- **Dataset or data source:** `reported_in_abstract`: Evaluated on PCB netlist graph instances for template reference placement.
+- **Application scenario:** Subgraph-matching algorithm (D2BS) for template-based reference placement reuse in PCB designs.
+- **Problem addressed:** `reported_in_abstract`: Speeds up large-scale PCB netlist subgraph isomorphism matching relative to VF3 while supporting inexact matching via candidate-set filtering, diversity tolerance, and hierarchical search.
+- **Final evaluation:** `reported_in_abstract`: Outperforms VF3 in both accuracy and runtime, achieving 100% matching accuracy on tested PCB instances. Metrics: accuracy, runtime.
+- **Baselines:** `named_in_abstract`: VF3
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### An optimization method for placement of decoupling capacitors on printed circuit board
 
@@ -436,13 +449,13 @@
 
 - **Metadata:** 1987 · 24th ACM/IEEE conference proceedings on Design automation conference  - DAC '87 · G. Odawara, T. Hamuro, K. Iijima, T. Yoshino, Y. Dai · [paper](https://doi.org/10.1145/37888.38011)
 - **Scope and topics:** `pcb-core` · `placement`
-- **Code:** not_reported_in_accessible_source: The accessible DOI and Crossref metadata do not report a verifiable code repository.
-- **Dataset or data source:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report a dataset or data source.
-- **Application scenario:** The title concerns PCB or board-level design, interconnects, package-to-board SI/PI, or manufacturing and testing. This classification is inferred from the title and the DAC DOI record; it is not treated as an experimental finding.
-- **Problem addressed:** `inferred_from_title`: The paper addresses the PCB or board-level task described by its title. The precise problem boundary requires the full paper.
-- **Final evaluation:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report final tests, metrics, or numerical results. Metrics: not explicitly listed in the accessible sources.
-- **Baselines:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not list a baseline.
-- **Evidence boundary:** `metadata-only`; checked on 2026-08-11.
+- **Code:** not_found: No public code repository URL was reported in the verified abstract.
+- **Dataset or data source:** `not_reported_in_accessible_source`: The abstract mentions experiments without naming benchmark boards.
+- **Application scenario:** Rule-based automatic component placement system for printed wiring boards.
+- **Problem addressed:** `reported_in_abstract`: Classifies bus structures and functional or structural board features to guide automated PWB placement toward human-designer quality.
+- **Final evaluation:** `reported_in_abstract`: Experiments report superiority over conventional algorithms and placement quality comparable to skilled human designers. Metrics: not explicitly listed in the accessible sources.
+- **Baselines:** `reported_but_unnamed_in_abstract`: Compares against conventional placement algorithms and skilled human designers without naming the algorithms.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### Knowledge-Based Placement Technique for Printed Wiring Boards
 

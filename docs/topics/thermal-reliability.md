@@ -2,7 +2,7 @@
 
 [Back to README](../../README.md) · [Catalog table](#catalog) · [Paper cards](#paper-cards)
 
-29 papers are assigned to this primary topic; 46 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
+30 papers are assigned to this primary topic; 48 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
 
 ## Catalog
 
@@ -15,6 +15,7 @@
 | 2026 | [Design and Thermal Optimization of a PCB-Embedded SiC Half-Bridge Power Module](#design-and-thermal-optimization-of-a-pcb-embedded-sic-half-bridge-power-module) | IEEE International Conference on DC Microgrids | not found | abstract |
 | 2026 | [Humidity-driven corrosion effects on PCB design analysed using a digital twin approach](#humidity-driven-corrosion-effects-on-pcb-design-analysed-using-a-digital-twin-approach) | Corrosion Engineering, Science and Technology | not found | abstract |
 | 2026 | [Integration of a Hybrid POD-CGaNet Model and NSGA-II for Efficient PCB Thermal Analysis and Multiobjective Heatsink Optimization](#integration-of-a-hybrid-pod-cganet-model-and-nsga-ii-for-efficient-pcb-thermal-analysis-and-multiobjective-heatsink-optimization) | IEEE Transactions on Power Electronics | not reported | metadata-only |
+| 2026 | [Multi-Stress Reliability Assessment of High-Temperature Printed Circuit Board Assemblies for Downhole Electronics](#multi-stress-reliability-assessment-of-high-temperature-printed-circuit-board-assemblies-for-downhole-electronics) | IEEE Transactions on Components, Packaging and Manufacturing Technology | not found | abstract |
 | 2026 | [PCB Vibration Co-Design: Sensitivity of Steinberg Fatigue Screening to PCB Component Modeling Fidelity in Base-Excited Vibration](#pcb-vibration-co-design-sensitivity-of-steinberg-fatigue-screening-to-pcb-component-modeling-fidelity-in-base-excited-vibration) | 55th International Conference on Environmental Systems | not found | abstract |
 | 2026 | [Thermal Analysis of Component Placement in High-Power Electronics and LED Boards](#thermal-analysis-of-component-placement-in-high-power-electronics-and-led-boards) | Power Electronic Devices and Components | not found | full-text |
 | 2026 | [Thermal Management and Experimental Validation of a Copper-Inlay PCB for SiC MOSFETs in High-Power EV Fast Chargers](#thermal-management-and-experimental-validation-of-a-copper-inlay-pcb-for-sic-mosfets-in-high-power-ev-fast-chargers) | IEEE Open Journal of Power Electronics | not found | full-text |
@@ -123,6 +124,18 @@
 - **Final evaluation:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not report final tests, metrics, or numerical results. Metrics: not explicitly listed in the accessible sources.
 - **Baselines:** `not_reported_in_accessible_source`: The accessible DOI and Crossref metadata do not list a baseline.
 - **Evidence boundary:** `metadata-only`; checked on 2026-09-08.
+
+### Multi-Stress Reliability Assessment of High-Temperature Printed Circuit Board Assemblies for Downhole Electronics
+
+- **Metadata:** 2026 · IEEE Transactions on Components, Packaging and Manufacturing Technology · Ethan Zhan, Sheng Zhan · [paper](https://doi.org/10.1109/tcpmt.2026.3755873)
+- **Scope and topics:** `pcb-core` · `thermal-reliability`, `testing-inspection`
+- **Code:** not_found: No public code repository URL was reported in the Crossref metadata or abstract.
+- **Dataset or data source:** `measurement_testbench`: Qualification, repeat-sample, teardown, and field-run records from polyimide/ENIG/SN96 high-temperature PCB assemblies (5 powered endurance boards, 18 directional modules, and a 297 h downhole run).
+- **Application scenario:** Multi-stress thermo-mechanical and vibration qualification plus residual-based condition assessment for high-temperature (>165 C) downhole PCBAs.
+- **Problem addressed:** `reported_in_abstract`: Characterizes combined thermal, vibration, shock, and rolling degradation of high-temperature PCBAs and defines a four-state reliability condition-assessment method.
+- **Final evaluation:** `reported_in_abstract`: Reports 700-900 h powered endurance at 200 C with intact solder joints, 18 modules passing sequential 20 G rms vibration, 500 G shock, 1000 h rolling, and 100 thermal cycles at 175 C, plus a 297 h field run. Metrics: endurance lifetime, board resonance, thermal exposure.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not report named baseline methods.
+- **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
 ### PCB Vibration Co-Design: Sensitivity of Steinberg Fatigue Screening to PCB Component Modeling Fidelity in Base-Excited Vibration
 

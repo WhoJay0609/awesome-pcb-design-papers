@@ -3,26 +3,26 @@
 <text x="500.0" y="38" text-anchor="middle" fill="#f0f6fc" font-family="sans-serif" font-size="22">PCB-core primary-topic distribution</text>
 <text x="228" y="90" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">routing</text>
 <rect x="240" y="75" width="710.0" height="20" rx="3" fill="#58a6ff"/>
-<text x="958.0" y="90" fill="#f0f6fc" font-family="sans-serif" font-size="14">92</text>
+<text x="958.0" y="90" fill="#f0f6fc" font-family="sans-serif" font-size="14">95</text>
 <text x="228" y="124" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">si-pi-emc</text>
-<rect x="240" y="109" width="540.2" height="20" rx="3" fill="#58a6ff"/>
-<text x="788.2" y="124" fill="#f0f6fc" font-family="sans-serif" font-size="14">70</text>
-<text x="228" y="158" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">placement</text>
-<rect x="240" y="143" width="285.5" height="20" rx="3" fill="#58a6ff"/>
-<text x="533.5" y="158" fill="#f0f6fc" font-family="sans-serif" font-size="14">37</text>
-<text x="228" y="192" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">benchmarks-tools</text>
-<rect x="240" y="177" width="277.8" height="20" rx="3" fill="#58a6ff"/>
-<text x="525.8" y="192" fill="#f0f6fc" font-family="sans-serif" font-size="14">36</text>
+<rect x="240" y="109" width="538.1" height="20" rx="3" fill="#58a6ff"/>
+<text x="786.1" y="124" fill="#f0f6fc" font-family="sans-serif" font-size="14">72</text>
+<text x="228" y="158" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">benchmarks-tools</text>
+<rect x="240" y="143" width="284.0" height="20" rx="3" fill="#58a6ff"/>
+<text x="532.0" y="158" fill="#f0f6fc" font-family="sans-serif" font-size="14">38</text>
+<text x="228" y="192" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">placement</text>
+<rect x="240" y="177" width="284.0" height="20" rx="3" fill="#58a6ff"/>
+<text x="532.0" y="192" fill="#f0f6fc" font-family="sans-serif" font-size="14">38</text>
 <text x="228" y="226" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">thermal-reliability</text>
-<rect x="240" y="211" width="223.8" height="20" rx="3" fill="#58a6ff"/>
-<text x="471.8" y="226" fill="#f0f6fc" font-family="sans-serif" font-size="14">29</text>
+<rect x="240" y="211" width="224.2" height="20" rx="3" fill="#58a6ff"/>
+<text x="472.2" y="226" fill="#f0f6fc" font-family="sans-serif" font-size="14">30</text>
 <text x="228" y="260" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">testing-inspection</text>
-<rect x="240" y="245" width="154.3" height="20" rx="3" fill="#58a6ff"/>
-<text x="402.3" y="260" fill="#f0f6fc" font-family="sans-serif" font-size="14">20</text>
+<rect x="240" y="245" width="179.4" height="20" rx="3" fill="#58a6ff"/>
+<text x="427.4" y="260" fill="#f0f6fc" font-family="sans-serif" font-size="14">24</text>
 <text x="228" y="294" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">schematic-design</text>
-<rect x="240" y="279" width="131.2" height="20" rx="3" fill="#58a6ff"/>
-<text x="379.2" y="294" fill="#f0f6fc" font-family="sans-serif" font-size="14">17</text>
+<rect x="240" y="279" width="164.4" height="20" rx="3" fill="#58a6ff"/>
+<text x="412.4" y="294" fill="#f0f6fc" font-family="sans-serif" font-size="14">22</text>
 <text x="228" y="328" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">dfm-manufacturing</text>
-<rect x="240" y="313" width="108.0" height="20" rx="3" fill="#58a6ff"/>
-<text x="356.0" y="328" fill="#f0f6fc" font-family="sans-serif" font-size="14">14</text>
+<rect x="240" y="313" width="119.6" height="20" rx="3" fill="#58a6ff"/>
+<text x="367.6" y="328" fill="#f0f6fc" font-family="sans-serif" font-size="14">16</text>
 </svg>
