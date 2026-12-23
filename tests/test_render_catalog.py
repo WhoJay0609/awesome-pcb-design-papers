@@ -127,8 +127,8 @@ class RenderCatalogReaderTests(unittest.TestCase):
             if line.startswith("| ") and line[2:6].isdigit()
         ]
         scopes = Counter(line.split(" | ")[2] for line in rows)
-        self.assertEqual(len(rows), 31)
-        self.assertEqual(scopes, {"PCB core": 17, "Related EDA": 14})
+        self.assertEqual(len(rows), 35)
+        self.assertEqual(scopes, {"PCB core": 21, "Related EDA": 14})
         self.assertIn("both PCB-core and related-EDA catalog records", rendered)
 
     def test_recent_heading_adapts_to_2027_catalog(self) -> None:
@@ -166,7 +166,7 @@ class RenderCatalogReaderTests(unittest.TestCase):
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
             rendered = readme.read_text(encoding="utf-8")
             self.assertIn("## Selected recent PCB-core papers (2024-2027)", rendered)
-            self.assertIn("complete 2024-2027 PCB-core corpus contains 152 papers", rendered)
+            self.assertIn("complete 2024-2027 PCB-core corpus contains 171 papers", rendered)
 
     def test_generated_readme_exposes_reader_tables_and_counts(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
@@ -194,15 +194,15 @@ class RenderCatalogReaderTests(unittest.TestCase):
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
             rendered = readme.read_text(encoding="utf-8")
             self.assertIn("## Selected recent PCB-core papers (2024-2026)", rendered)
-            self.assertIn("complete 2024-2026 PCB-core corpus contains 151 papers", rendered)
+            self.assertIn("complete 2024-2026 PCB-core corpus contains 170 papers", rendered)
             self.assertIn("up to two per primary topic", rendered)
             self.assertIn("| Topic | Primary papers | All tagged papers |", rendered)
-            self.assertIn("| [Placement and legalization](docs/topics/placement.md) | 38 | 46 |", rendered)
+            self.assertIn("| [Placement and legalization](docs/topics/placement.md) | 38 | 49 |", rendered)
             self.assertIn("| Venue | Included | Metadata-only | Evidence-enriched |", rendered)
             self.assertIn("| DAC | 64 | 39 | 25 |", rendered)
             self.assertIn("[open code and data view](docs/open-artifacts.md)", rendered)
             artifact_page = (output / "docs" / "open-artifacts.md").read_text(encoding="utf-8")
-            self.assertEqual(artifact_page.count("| 2026 |"), 11)
+            self.assertEqual(artifact_page.count("| 2026 |"), 15)
 
 
 if __name__ == "__main__":

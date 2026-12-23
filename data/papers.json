@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "title": "Awesome PCB Design Papers",
-  "cutoff_date": "2026-11-26",
+  "cutoff_date": "2026-12-23",
   "scope_note": "PCB-core papers are the catalog authority. Non-PCB automated EDA papers, when admitted, use scope=related-eda and are analyzed separately.",
   "topics": [
     {
@@ -42,6 +42,1876 @@
     }
   ],
   "papers": [
+    {
+      "id": "arxiv:2612.32981",
+      "title": "A Fast Multiport Parasitic Extraction Method for Printed Circuit Boards in Power Converters",
+      "authors": [
+        "Ran Ou",
+        "Huan Chen",
+        "Bowen Su",
+        "Zengyang Liu",
+        "Jiahua Ying",
+        "Kai Sun"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.32981",
+      "publication_state": "preprint",
+      "primary_url": "https://arxiv.org/abs/2612.32981",
+      "urls": {
+        "doi": "",
+        "arxiv": "https://arxiv.org/abs/2612.32981",
+        "open_access_pdf": "https://arxiv.org/pdf/2612.32981",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "si-pi-emc"
+      ],
+      "primary_topic": "si-pi-emc",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.32981",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "reported_in_abstract",
+        "summary": "Nine board configurations, including two held out, and 136 capacitor busbar layouts.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.32981",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Parasitic extraction for power converter board layouts.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.32981",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Accelerates multiport resistance and inductance sweeps using a shared reduced basis and residual-guided refinement.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.32981",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "Eight of nine board sweeps took under a second. Peak discrepancies against FastHenry were 2.19% for resistance and 3.94% for inductance.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.32981",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "runtime",
+          "speedup",
+          "relative Frobenius discrepancy"
+        ]
+      },
+      "baselines": {
+        "status": "named_in_abstract",
+        "summary": "Compares PCB extraction with FastHenry Arnoldi and busbar extraction with full-order PEEC.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.32981",
+          "locator": "abstract"
+        },
+        "names": [
+          "FastHenry Arnoldi",
+          "full-order PEEC"
+        ]
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.32981",
+          "https://arxiv.org/html/2612.32981v1"
+        ],
+        "requested_id": "arxiv:2612.32981",
+        "note": "arXiv submission 2026-12-20."
+      }
+    },
+    {
+      "id": "arxiv:2612.31575",
+      "title": "A Foundation Model for Time-Harmonic Electromagnetic Behavior",
+      "authors": [
+        "Christopher M. Bryant",
+        "Hao Liu",
+        "Nathan Mirman",
+        "Tommaso Dreossi",
+        "Roberto Riganti",
+        "Noah Kessler",
+        "Ruichen Zhao",
+        "Michael Frei"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.31575",
+      "publication_state": "preprint",
+      "primary_url": "https://arxiv.org/abs/2612.31575",
+      "urls": {
+        "doi": "",
+        "arxiv": "https://arxiv.org/abs/2612.31575",
+        "open_access_pdf": "https://arxiv.org/pdf/2612.31575",
+        "code": "",
+        "data": "https://huggingface.co/datasets/ArenaPhysica/EMVal"
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "si-pi-emc",
+        "benchmarks-tools",
+        "ai-eda"
+      ],
+      "primary_topic": "si-pi-emc",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.31575",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "open",
+        "summary": "EMVal supplies evaluation geometries and reference solutions for field and scattering predictions.",
+        "evidence": {
+          "source_url": "https://huggingface.co/datasets/ArenaPhysica/EMVal",
+          "locator": "dataset card"
+        },
+        "names": [
+          "EMVal"
+        ]
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Electromagnetic simulation of PCB and package geometries.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.31575",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Predicts vector fields and scattering parameters together across previously unseen geometries.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.31575",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "The corpus spans 25 geometry families and about 250,000 simulations. Joint supervision reduced error on unfamiliar geometries while preserving similar scattering accuracy on familiar ones.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.31575",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "field error",
+          "S-parameter error"
+        ]
+      },
+      "baselines": {
+        "status": "named_in_abstract",
+        "summary": "Compares joint training with S-parameter-only supervision.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.31575",
+          "locator": "abstract"
+        },
+        "names": [
+          "S-parameter-only supervision"
+        ]
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.31575",
+          "https://arxiv.org/html/2612.31575v1",
+          "https://huggingface.co/datasets/ArenaPhysica/EMVal"
+        ],
+        "requested_id": "arxiv:2612.31575",
+        "note": "arXiv submission 2026-12-18."
+      }
+    },
+    {
+      "id": "arxiv:2612.31262",
+      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+      "authors": [
+        "Shangxu Ren",
+        "Qiguang Chen",
+        "Yao Lai",
+        "Jinhao Liu",
+        "Liangbo Lei",
+        "Ethan Qin",
+        "Carl Che",
+        "Fanqing Meng",
+        "Mengkang Hu"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.31262",
+      "publication_state": "preprint",
+      "primary_url": "https://arxiv.org/abs/2612.31262",
+      "urls": {
+        "doi": "",
+        "arxiv": "https://arxiv.org/abs/2612.31262",
+        "open_access_pdf": "https://arxiv.org/pdf/2612.31262",
+        "code": "https://github.com/evolvent-ai/PrimePCB",
+        "data": "https://huggingface.co/datasets/EvolventAI/PrimePCB"
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "benchmarks-tools",
+        "placement",
+        "routing",
+        "ai-eda"
+      ],
+      "primary_topic": "benchmarks-tools",
+      "top_venue": null,
+      "code": {
+        "status": "open",
+        "summary": "The authors provide the implementation and evaluation tools in their public repository.",
+        "evidence": {
+          "source_url": "https://github.com/evolvent-ai/PrimePCB",
+          "locator": "repository README"
+        },
+        "url": "https://github.com/evolvent-ai/PrimePCB",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "open",
+        "summary": "PrimePCB provides 50 tasks derived from open hardware designs.",
+        "evidence": {
+          "source_url": "https://huggingface.co/datasets/EvolventAI/PrimePCB",
+          "locator": "dataset card"
+        },
+        "names": [
+          "PrimePCB"
+        ]
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "End-to-end placement and routing of open hardware boards by autonomous agents.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.31262",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Tests whether a single layout satisfies manufacturing, electrical, enclosure and workmanship requirements together.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.31262",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "Across 16 systems, 17.2% of trials passed all checks. Among layouts passing manufacturing DRC, 44.1% failed physical checks.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.31262",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "trial success rate",
+          "task coverage",
+          "repeatable closure rate"
+        ]
+      },
+      "baselines": {
+        "status": "reported_but_unnamed_in_abstract",
+        "summary": "The abstract compares 16 systems without listing their names.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.31262",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.31262",
+          "https://arxiv.org/html/2612.31262v1",
+          "https://github.com/evolvent-ai/PrimePCB",
+          "https://huggingface.co/datasets/EvolventAI/PrimePCB"
+        ],
+        "requested_id": "arxiv:2612.31262",
+        "note": "arXiv submission 2026-12-18."
+      }
+    },
+    {
+      "id": "arxiv:2612.27211",
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "authors": [
+        "Ruirong Huang",
+        "Zhe Ou",
+        "Jienan Chen",
+        "Zihan Wang",
+        "Renjie Zhao"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.27211",
+      "publication_state": "preprint",
+      "primary_url": "https://arxiv.org/abs/2612.27211",
+      "urls": {
+        "doi": "",
+        "arxiv": "https://arxiv.org/abs/2612.27211",
+        "open_access_pdf": "https://arxiv.org/pdf/2612.27211",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "testing-inspection",
+        "schematic-design",
+        "ai-eda"
+      ],
+      "primary_topic": "testing-inspection",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.27211",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "reported_in_abstract",
+        "summary": "The authors test 15 open-source boards.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.27211",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Automated verification of circuit board edits against component specifications.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.27211",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "PCBUnit grades simulation results against cited limits and measurement uncertainty, then proposes bench checks for unresolved risks.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.27211",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "PCBUnit covered 2.8 times as many parts as the unassisted agent and obtained 25 times as many verdicts from validated simulators. The residual risk estimates concern proposed bench plans.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.27211",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "parts covered",
+          "validated verdicts",
+          "estimated residual risk"
+        ]
+      },
+      "baselines": {
+        "status": "named_in_abstract",
+        "summary": "Compares with a bare agent using the same simulators and datasheets.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.27211",
+          "locator": "abstract"
+        },
+        "names": [
+          "bare agent"
+        ]
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.27211",
+          "https://arxiv.org/html/2612.27211v1"
+        ],
+        "requested_id": "arxiv:2612.27211",
+        "note": "arXiv submission 2026-12-16. The linked lab page did not expose a verifiable PCBUnit release."
+      }
+    },
+    {
+      "id": "arxiv:2612.22897",
+      "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+      "authors": [
+        "Loren Ashfield",
+        "Daniel Rupawalla"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.22897",
+      "publication_state": "preprint",
+      "primary_url": "https://arxiv.org/abs/2612.22897",
+      "urls": {
+        "doi": "",
+        "arxiv": "https://arxiv.org/abs/2612.22897",
+        "open_access_pdf": "https://arxiv.org/pdf/2612.22897",
+        "code": "https://github.com/arx-lab/deeppcb",
+        "data": "https://github.com/arx-lab/deeppcb"
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "benchmarks-tools",
+        "placement",
+        "routing",
+        "ai-eda"
+      ],
+      "primary_topic": "benchmarks-tools",
+      "top_venue": null,
+      "code": {
+        "status": "open",
+        "summary": "The authors provide the implementation and evaluation tools in their public repository.",
+        "evidence": {
+          "source_url": "https://github.com/arx-lab/deeppcb",
+          "locator": "repository README"
+        },
+        "url": "https://github.com/arx-lab/deeppcb",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "open",
+        "summary": "DeepPCB includes 14 tasks from 11 hardware designs and 107 engineering criteria.",
+        "evidence": {
+          "source_url": "https://github.com/arx-lab/deeppcb",
+          "locator": "repository README"
+        },
+        "names": [
+          "DeepPCB"
+        ]
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Evaluation of AI-generated layouts against electrical and thermal engineering requirements.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.22897",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Measures placement and routing errors that can survive KiCad design-rule checks.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.22897",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "Six models generated 672 layouts. Of these, 652 passed connectivity and DRC checks, while 206 satisfied every applicable engineering criterion.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.22897",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "DRC pass rate",
+          "engineering pass rate"
+        ]
+      },
+      "baselines": {
+        "status": "reported_but_unnamed_in_abstract",
+        "summary": "The abstract compares six models without naming them.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.22897",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.22897",
+          "https://github.com/arx-lab/deeppcb"
+        ],
+        "requested_id": "arxiv:2612.22897",
+        "note": "arXiv submission 2026-12-14."
+      }
+    },
+    {
+      "id": "arxiv:2612.19037",
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "authors": [
+        "Qinpei Luo",
+        "Ruichun Ma",
+        "Xinyu Zhang",
+        "Lili Qiu"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.19037",
+      "publication_state": "preprint",
+      "primary_url": "https://arxiv.org/abs/2612.19037",
+      "urls": {
+        "doi": "",
+        "arxiv": "https://arxiv.org/abs/2612.19037",
+        "open_access_pdf": "https://arxiv.org/pdf/2612.19037",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "benchmarks-tools",
+        "schematic-design",
+        "ai-eda"
+      ],
+      "primary_topic": "benchmarks-tools",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.19037",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "reported_in_abstract",
+        "summary": "SCHetch comprises 2,171 samples from real hardware projects.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.19037",
+          "locator": "abstract"
+        },
+        "names": [
+          "SCHetch"
+        ]
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Reconstruction of editable KiCad schematics from images.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.19037",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Tests whether vision-language models can recover symbols, layout and electrical connectivity through executable Python.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.19037",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "The best of 13 models reached 51.9% mean netlist Jaccard in retrieval mode. The study also tests symbol retrieval, electrical rules and overlap.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.19037",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "netlist Jaccard",
+          "symbol retrieval",
+          "electrical rule compliance",
+          "layout overlap"
+        ]
+      },
+      "baselines": {
+        "status": "named_in_abstract",
+        "summary": "The abstract identifies GPT-6-Astra as the strongest model.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.19037",
+          "locator": "abstract"
+        },
+        "names": [
+          "GPT-6-Astra"
+        ]
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.19037",
+          "https://arxiv.org/html/2612.19037v1"
+        ],
+        "requested_id": "arxiv:2612.19037",
+        "note": "arXiv submission 2026-12-11."
+      }
+    },
+    {
+      "id": "arxiv:2612.15566",
+      "title": "Efficient Panelization of Non-convex PCB Modules Based on a Nested Bi-level Optimization Method",
+      "authors": [
+        "Yuhang Liu",
+        "Ning Xu",
+        "Yu Chen"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.15566",
+      "publication_state": "preprint",
+      "primary_url": "https://arxiv.org/abs/2612.15566",
+      "urls": {
+        "doi": "",
+        "arxiv": "https://arxiv.org/abs/2612.15566",
+        "open_access_pdf": "https://arxiv.org/pdf/2612.15566",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "dfm-manufacturing",
+        "placement"
+      ],
+      "primary_topic": "dfm-manufacturing",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.15566",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "reported_in_abstract",
+        "summary": "Industrial cases supply the irregular packing benchmarks.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.15566",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Panelization of irregular PCB outlines for fabrication.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.15566",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "DE-DCILS searches board orientations and packing patterns to increase panel utilization.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.15566",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "The authors compare utilization and runtime across panel settings and report improved packing on the selected benchmarks.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.15566",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "panel utilization",
+          "runtime"
+        ]
+      },
+      "baselines": {
+        "status": "named",
+        "summary": "The study compares five irregular packing algorithms.",
+        "evidence": {
+          "source_url": "https://arxiv.org/html/2612.15566v1",
+          "locator": "comparison with five irregular packing algorithms"
+        },
+        "names": [
+          "DTM",
+          "NDTM",
+          "NFP-SADE",
+          "Jaguars",
+          "Sparrow"
+        ]
+      },
+      "evidence_level": "full-text",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.15566",
+          "https://arxiv.org/search/?query=%22printed+circuit+board%22&searchtype=all&order=-announced_date_first&size=50",
+          "https://arxiv.org/html/2612.15566v1"
+        ],
+        "requested_id": "arxiv:2612.15566",
+        "note": "arXiv submission 2026-09-07. First announced in December 2026 per the arXiv search record."
+      }
+    },
+    {
+      "id": "arxiv:2612.15553",
+      "title": "A Data-Efficient Physics-Informed Reduced Order Thermal Model for an Electronic Control Unit of an Electromechanical Brake System",
+      "authors": [
+        "Neelakantan Padmanabhan",
+        "John Neely"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.15553",
+      "publication_state": "preprint",
+      "primary_url": "https://arxiv.org/abs/2612.15553",
+      "urls": {
+        "doi": "",
+        "arxiv": "https://arxiv.org/abs/2612.15553",
+        "open_access_pdf": "https://arxiv.org/pdf/2612.15553",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "thermal-reliability"
+      ],
+      "primary_topic": "thermal-reliability",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.15553",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "reported_in_abstract",
+        "summary": "The study uses transient measurements from a brake electronic control unit.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.15553",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Transient thermal analysis of the board assembly and inverter in an electromechanical brake controller.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.15553",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Fits a reduced thermal model to noisy measured inputs and temperature traces.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.15553",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "Mean absolute percentage errors were below 6.1% on measured test data. Predictions for new operating profiles took on the order of seconds.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.15553",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "mean absolute percentage error",
+          "prediction time"
+        ]
+      },
+      "baselines": {
+        "status": "not_reported_in_accessible_source",
+        "summary": "The abstract does not identify a baseline.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.15553",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.15553",
+          "https://arxiv.org/search/?query=%22printed+circuit+board%22&searchtype=all&order=-announced_date_first&size=50",
+          "https://arxiv.org/html/2612.15553v1"
+        ],
+        "requested_id": "arxiv:2612.15553",
+        "note": "arXiv submission 2026-09-02. First announced in December 2026 per the arXiv search record."
+      }
+    },
+    {
+      "id": "arxiv:2612.23405",
+      "title": "High-Voltage Endurance Tests for PCB-Based Capacitor Burn-Through Monitors",
+      "authors": [
+        "Willem Langeveld",
+        "Alyssa Prinz",
+        "Rebecca Armenta",
+        "John Dusatko",
+        "Eliazar Ortiz"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.23405",
+      "publication_state": "preprint",
+      "primary_url": "https://arxiv.org/abs/2612.23405",
+      "urls": {
+        "doi": "",
+        "arxiv": "https://arxiv.org/abs/2612.23405",
+        "open_access_pdf": "https://arxiv.org/pdf/2612.23405",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "thermal-reliability",
+        "testing-inspection"
+      ],
+      "primary_topic": "thermal-reliability",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.23405",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "reported_in_abstract",
+        "summary": "Accelerated life tests cover 32 boards from four manufacturers.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.23405",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Dielectric reliability of ten-layer PCB capacitors used in high-voltage beam monitors.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.23405",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Distinguishes early dielectric failures from wear-out to determine a burn-in screen.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.23405",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "Three units failed early. The authors estimate a 30.5-year time to 0.1% failure conditional on screening the early-failure population.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.23405",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "time to failure",
+          "B0.1 life",
+          "B1 life"
+        ]
+      },
+      "baselines": {
+        "status": "not_reported_in_accessible_source",
+        "summary": "The abstract does not identify a baseline.",
+        "evidence": {
+          "source_url": "https://arxiv.org/abs/2612.23405",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.23405"
+        ],
+        "requested_id": "arxiv:2612.23405",
+        "note": "arXiv submission 2026-12-14."
+      }
+    },
+    {
+      "id": "openreview:et1Tk9D1jg",
+      "title": "TopoScope: A Graph-Scoped LLM Agent for Printed Circuit Board Schematic Design",
+      "authors": [
+        "Jiale Guo",
+        "Shiji Tong",
+        "Weihao Li",
+        "Yu Wu",
+        "Boxian Lin",
+        "Mengji Shi"
+      ],
+      "year": 2026,
+      "venue": "NeurIPS 2026",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://neurips.cc/virtual/2026/poster/150854",
+      "urls": {
+        "doi": "",
+        "arxiv": "",
+        "open_access_pdf": "",
+        "code": "https://github.com/idokira/TopoScope",
+        "data": "https://github.com/idokira/TopoScope"
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "schematic-design",
+        "ai-eda",
+        "benchmarks-tools"
+      ],
+      "primary_topic": "schematic-design",
+      "top_venue": null,
+      "code": {
+        "status": "open",
+        "summary": "The authors provide the implementation and evaluation tools in their public repository.",
+        "evidence": {
+          "source_url": "https://github.com/idokira/TopoScope",
+          "locator": "repository README"
+        },
+        "url": "https://github.com/idokira/TopoScope",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "open",
+        "summary": "The repository includes 20 design cases across three difficulty levels and six domains.",
+        "evidence": {
+          "source_url": "https://github.com/idokira/TopoScope",
+          "locator": "repository README"
+        },
+        "names": [
+          "TopoScope"
+        ]
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "LLM generation of PCB schematics containing multiple integrated circuits.",
+        "evidence": {
+          "source_url": "https://neurips.cc/virtual/2026/poster/150854",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "TopoScope limits each wiring decision to relevant graph context and checks datasheet constraints during generation.",
+        "evidence": {
+          "source_url": "https://neurips.cc/virtual/2026/poster/150854",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "Across seven language models, the authors report improved functional correctness and fewer invalid graph references on schematic generation tasks.",
+        "evidence": {
+          "source_url": "https://neurips.cc/virtual/2026/poster/150854",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "functional correctness",
+          "invalid graph references"
+        ]
+      },
+      "baselines": {
+        "status": "reported_but_unnamed_in_abstract",
+        "summary": "The abstract describes knowledge-provided baselines without naming individual systems.",
+        "evidence": {
+          "source_url": "https://neurips.cc/virtual/2026/poster/150854",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://neurips.cc/virtual/2026/poster/150854",
+          "https://openreview.net/forum?id=et1Tk9D1jg",
+          "https://github.com/idokira/TopoScope"
+        ],
+        "requested_id": "openreview:et1Tk9D1jg",
+        "note": "NeurIPS 2026 poster on December 10 per the conference program."
+      }
+    },
+    {
+      "id": "openreview:owSXOGoqx5",
+      "title": "PCBInnoBench: Benchmarking LLM Agents on Real-World PCB Design",
+      "authors": [
+        "Fuyuan Xia",
+        "Jiaxin Hu",
+        "Kewei Yu",
+        "Zihan Zhang",
+        "Zheng wei",
+        "Hehan Liang",
+        "Xianyue Chen",
+        "Tongze Zhang",
+        "Xingbo Feng",
+        "Shixiong Kai",
+        "Zhentao Tang",
+        "Yuqi Cui",
+        "Mingxuan Yuan",
+        "Linfeng Zhang",
+        "Qibing Ren",
+        "Junchi Yan"
+      ],
+      "year": 2026,
+      "venue": "NeurIPS 2026",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://neurips.cc/virtual/2026/poster/139034",
+      "urls": {
+        "doi": "",
+        "arxiv": "",
+        "open_access_pdf": "",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "benchmarks-tools",
+        "schematic-design",
+        "ai-eda"
+      ],
+      "primary_topic": "benchmarks-tools",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://neurips.cc/virtual/2026/poster/139034",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "reported_in_abstract",
+        "summary": "PCBInnoBench pairs 372 expert-designed tasks with hidden reference designs and validators.",
+        "evidence": {
+          "source_url": "https://neurips.cc/virtual/2026/poster/139034",
+          "locator": "abstract"
+        },
+        "names": [
+          "PCBInnoBench"
+        ]
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Agent evaluation on KiCad board design and upgrade tasks.",
+        "evidence": {
+          "source_url": "https://neurips.cc/virtual/2026/poster/139034",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Distinguishes the ability to discover engineering steps from the ability to execute edits across project files.",
+        "evidence": {
+          "source_url": "https://neurips.cc/virtual/2026/poster/139034",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "The strongest configuration passed 22.0% of tasks on the first attempt with an expert trajectory and 7.3% with only the task objective.",
+        "evidence": {
+          "source_url": "https://neurips.cc/virtual/2026/poster/139034",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "Pass@1"
+        ]
+      },
+      "baselines": {
+        "status": "named_in_abstract",
+        "summary": "The study compares guided and objective-only prompts.",
+        "evidence": {
+          "source_url": "https://neurips.cc/virtual/2026/poster/139034",
+          "locator": "abstract"
+        },
+        "names": [
+          "objective-only prompt"
+        ]
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://neurips.cc/virtual/2026/poster/139034",
+          "https://openreview.net/forum?id=owSXOGoqx5"
+        ],
+        "requested_id": "openreview:owSXOGoqx5",
+        "note": "NeurIPS 2026 poster on December 9 per the conference program. The anonymous repository status page did not yield a retrievable artifact."
+      }
+    },
+    {
+      "id": "doi:10.3390/mi17121419",
+      "title": "Thermal Design and Multi-Parameter Optimization of a Compact Radio-Frequency Printed Circuit Board",
+      "authors": [
+        "Yurui Pu",
+        "Wenqiang Dang",
+        "Huan Yang",
+        "Limin Zhao",
+        "Pengjian Wang",
+        "Jianqiang Zhang",
+        "Xiangbin Li",
+        "Yuxiang Zhao",
+        "Jianyuan Xin",
+        "Yu Xin"
+      ],
+      "year": 2026,
+      "venue": "Micromachines",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://doi.org/10.3390/mi17121419",
+      "urls": {
+        "doi": "https://doi.org/10.3390/mi17121419",
+        "arxiv": "",
+        "open_access_pdf": "",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "thermal-reliability"
+      ],
+      "primary_topic": "thermal-reliability",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.3390/mi17121419",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "reported_in_abstract",
+        "summary": "Infrared measurements and Icepak simulations of a 33 dBm transmitter PCB.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.3390/mi17121419",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Heat spreading on compact RF transmitter boards.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.3390/mi17121419",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Optimizes copper thickness and thermal-via geometry jointly using a calibrated response surface.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.3390/mi17121419",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "The baseline simulation differed from the measured peak temperature by 2.86%. A separate simulation of the optimized board predicted an 18.84 °C reduction from baseline.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.3390/mi17121419",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "peak temperature",
+          "relative error"
+        ]
+      },
+      "baselines": {
+        "status": "named_in_abstract",
+        "summary": "The reference is the original Icepak board configuration.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.3390/mi17121419",
+          "locator": "abstract"
+        },
+        "names": [
+          "baseline Icepak simulation"
+        ]
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://doi.org/10.3390/mi17121419",
+          "https://api.crossref.org/works/10.3390/mi17121419"
+        ],
+        "requested_id": "doi:10.3390/mi17121419",
+        "note": "Publisher metadata and abstract deposited with Crossref. Published 2026-12-06."
+      }
+    },
+    {
+      "id": "doi:10.1002/jmse.70017",
+      "title": "Manufacturing‐Aware Defect–Component Representation for Automated Printed Circuit Board Inspection and Intelligent Quality Assurance",
+      "authors": [
+        "Paul Li",
+        "Elise Murugasu",
+        "Armin Moghadam",
+        "Fatemeh Davoudi Kakhki"
+      ],
+      "year": 2026,
+      "venue": "Journal of Manufacturing Science and Engineering",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://doi.org/10.1002/jmse.70017",
+      "urls": {
+        "doi": "https://doi.org/10.1002/jmse.70017",
+        "arxiv": "",
+        "open_access_pdf": "",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "testing-inspection",
+        "dfm-manufacturing",
+        "ai-eda"
+      ],
+      "primary_topic": "testing-inspection",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1002/jmse.70017",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "reported_in_abstract",
+        "summary": "Laboratory boards contain excess solder, lifted or missing components and scratches.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1002/jmse.70017",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Automated inspection and sorting of assembled boards in a robotic workcell.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1002/jmse.70017",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Labels defects by component context so that inspection results can support process diagnosis.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1002/jmse.70017",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "Three-seed mean mAP@0.5:0.95 was 0.654 for five classes and 0.647 for thirteen. The workcell averaged 16.01 seconds per inspection across 30 trials.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1002/jmse.70017",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "mAP@0.5:0.95",
+          "inspection cycle time"
+        ]
+      },
+      "baselines": {
+        "status": "named_in_abstract",
+        "summary": "Matched YOLOv8m runs compare the original five labels with thirteen component-aware labels.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1002/jmse.70017",
+          "locator": "abstract"
+        },
+        "names": [
+          "five-class YOLOv8m"
+        ]
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://doi.org/10.1002/jmse.70017",
+          "https://api.crossref.org/works/10.1002/jmse.70017"
+        ],
+        "requested_id": "doi:10.1002/jmse.70017",
+        "note": "Publisher metadata and abstract deposited with Crossref. Published 2026-12-15."
+      }
+    },
+    {
+      "id": "doi:10.54365/adyumbd.2043975",
+      "title": "YOLO11s-Based Detection of Missing and Misaligned SMD Diodes in SMT-Assembled Printed Circuit Boards",
+      "authors": [
+        "Nurdoğan Ceylan",
+        "Elif İnan"
+      ],
+      "year": 2026,
+      "venue": "Adıyaman Üniversitesi Mühendislik Bilimleri Dergisi",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://doi.org/10.54365/adyumbd.2043975",
+      "urls": {
+        "doi": "https://doi.org/10.54365/adyumbd.2043975",
+        "arxiv": "",
+        "open_access_pdf": "",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "testing-inspection",
+        "dfm-manufacturing",
+        "ai-eda"
+      ],
+      "primary_topic": "testing-inspection",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.54365/adyumbd.2043975",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "reported_in_abstract",
+        "summary": "A dedicated set of 642 board images includes 114 defective boards.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.54365/adyumbd.2043975",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Inspection of diode placement after surface-mount assembly.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.54365/adyumbd.2043975",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Detects both missing diodes and positional shifts on boards with four diode sites.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.54365/adyumbd.2043975",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "On the independent test split, the model identified all 17 defective boards and accepted all 79 good boards. Generalization to other manufacturing conditions remains untested.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.54365/adyumbd.2043975",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "precision",
+          "recall",
+          "specificity",
+          "F1",
+          "mAP"
+        ]
+      },
+      "baselines": {
+        "status": "not_reported_in_accessible_source",
+        "summary": "The abstract does not identify a baseline.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.54365/adyumbd.2043975",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://doi.org/10.54365/adyumbd.2043975",
+          "https://api.crossref.org/works/10.54365/adyumbd.2043975"
+        ],
+        "requested_id": "doi:10.54365/adyumbd.2043975",
+        "note": "Publisher metadata and abstract deposited with Crossref. Published 2026-12-07."
+      }
+    },
+    {
+      "id": "doi:10.1117/12.3134370",
+      "title": "Nondestructive detection of counterfeit printed circuit boards: the role of the substrate’s thickness and dielectric permittivity",
+      "authors": [
+        "G. Mura",
+        "E. Mattana",
+        "F. Brodu",
+        "G. A. Casula",
+        "P. Ortu",
+        "P. Andronico",
+        "G. Montisci"
+      ],
+      "year": 2026,
+      "venue": "Small Satellites Systems and Services Symposium (4S 2026)",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://doi.org/10.1117/12.3134370",
+      "urls": {
+        "doi": "https://doi.org/10.1117/12.3134370",
+        "arxiv": "",
+        "open_access_pdf": "",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "testing-inspection",
+        "si-pi-emc"
+      ],
+      "primary_topic": "testing-inspection",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1117/12.3134370",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "not_reported_in_accessible_source",
+        "summary": "The abstract does not identify a dataset or board count.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1117/12.3134370",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Nondestructive inspection of boards for possible substrate substitution.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1117/12.3134370",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Uses near-field emissions to distinguish variations in substrate thickness and dielectric permittivity.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1117/12.3134370",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "The study examines the effect of substrate changes on near-field emissions. The abstract gives no detection accuracy.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1117/12.3134370",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "near-field emissions"
+        ]
+      },
+      "baselines": {
+        "status": "not_reported_in_accessible_source",
+        "summary": "The abstract does not identify a baseline.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1117/12.3134370",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://doi.org/10.1117/12.3134370",
+          "https://api.crossref.org/works/10.1117/12.3134370"
+        ],
+        "requested_id": "doi:10.1117/12.3134370",
+        "note": "Publisher metadata and abstract deposited with Crossref. Published 2026-12-16."
+      }
+    },
+    {
+      "id": "doi:10.1117/12.3135465",
+      "title": "Uncertainty-aware selective prediction and hierarchical cooperation for ambiguous PCB defect detection",
+      "authors": [
+        "Lulu Wang"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Automation and Intelligent Technology (ICAIT 2026)",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://doi.org/10.1117/12.3135465",
+      "urls": {
+        "doi": "https://doi.org/10.1117/12.3135465",
+        "arxiv": "",
+        "open_access_pdf": "",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "testing-inspection",
+        "ai-eda"
+      ],
+      "primary_topic": "testing-inspection",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1117/12.3135465",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "reported_in_abstract",
+        "summary": "The authors evaluate on synthetic PCB defect data.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1117/12.3135465",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Triage of uncertain PCB defect predictions on inspection lines.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1117/12.3135465",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Uses prediction uncertainty to allocate cases among automated inspection, ensemble analysis and expert review.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1117/12.3135465",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "The reported manual review rate was 23.5%, with 98.7% recall and an F1 score of 0.977.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1117/12.3135465",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "manual review rate",
+          "recall",
+          "F1"
+        ]
+      },
+      "baselines": {
+        "status": "not_reported_in_accessible_source",
+        "summary": "The abstract does not identify a baseline.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.1117/12.3135465",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://doi.org/10.1117/12.3135465",
+          "https://api.crossref.org/works/10.1117/12.3135465"
+        ],
+        "requested_id": "doi:10.1117/12.3135465",
+        "note": "Publisher metadata and abstract deposited with Crossref. Published 2026-12-10."
+      }
+    },
+    {
+      "id": "doi:10.3390/met16121348",
+      "title": "Intelligent Visual Inspection of Copper-Conductor and Solder-Joint Defects in PCB and PCBA Manufacturing: A Review",
+      "authors": [
+        "Chunxia Zhou",
+        "Liuyang Zhang",
+        "Cunzhan Fu",
+        "Xin Wang",
+        "Peter K. Liaw"
+      ],
+      "year": 2026,
+      "venue": "Metals",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://doi.org/10.3390/met16121348",
+      "urls": {
+        "doi": "https://doi.org/10.3390/met16121348",
+        "arxiv": "",
+        "open_access_pdf": "",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "testing-inspection",
+        "dfm-manufacturing"
+      ],
+      "primary_topic": "testing-inspection",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.3390/met16121348",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "reported_in_abstract",
+        "summary": "A structured narrative review draws on screened studies and targeted source checks.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.3390/met16121348",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Inspection of copper conductors and solder joints during board production.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.3390/met16121348",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Maps visible defect evidence to manufacturing decisions and identifies when independent electrical or mechanical tests are needed.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.3390/met16121348",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "The reviewed factory trials measured printing outcomes. The authors identify gaps in verification of final joint quality and sustained production feedback.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.3390/met16121348",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "inspection time",
+          "false calls",
+          "escapes",
+          "review workload"
+        ]
+      },
+      "baselines": {
+        "status": "not_applicable",
+        "summary": "The paper reviews inspection evidence across studies.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.3390/met16121348",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://doi.org/10.3390/met16121348",
+          "https://api.crossref.org/works/10.3390/met16121348"
+        ],
+        "requested_id": "doi:10.3390/met16121348",
+        "note": "Publisher metadata and abstract deposited with Crossref. Published 2026-12-04."
+      }
+    },
+    {
+      "id": "doi:10.54287/gujsa.1953596",
+      "title": "AI-Assisted Thermal Response Classification of PCB Materials for Energy-Efficient Femtosecond Laser Processing: A Simulation-Based Study",
+      "authors": [
+        "Yusuf Özel",
+        "Mohamedou Mohamedhen Vall",
+        "Muhammed Ali Yıldırım",
+        "Hümeyra Şevval Balcı",
+        "Furkan Balcı",
+        "Hakki Alparslan Ilgın"
+      ],
+      "year": 2026,
+      "venue": "Gazi University Journal of Science Part A: Engineering and Innovation",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://doi.org/10.54287/gujsa.1953596",
+      "urls": {
+        "doi": "https://doi.org/10.54287/gujsa.1953596",
+        "arxiv": "",
+        "open_access_pdf": "",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "dfm-manufacturing",
+        "thermal-reliability",
+        "ai-eda"
+      ],
+      "primary_topic": "dfm-manufacturing",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.54287/gujsa.1953596",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "reported_in_abstract",
+        "summary": "ANSYS simulations produce thermal images for six materials including copper and FR-4.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.54287/gujsa.1953596",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Selection of laser fluence for machining different PCB materials.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.54287/gujsa.1953596",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Classifies simulated thermal responses to adjust femtosecond laser energy by material.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.54287/gujsa.1953596",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "reported_in_abstract",
+        "summary": "Three-fold validation yielded 95.24% accuracy on the original images. The estimated 47.48% fluence reduction is a simulation result.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.54287/gujsa.1953596",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": [
+          "accuracy",
+          "F1",
+          "estimated fluence reduction"
+        ]
+      },
+      "baselines": {
+        "status": "named_in_abstract",
+        "summary": "Compares predicted settings with a fixed reference fluence.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.54287/gujsa.1953596",
+          "locator": "abstract"
+        },
+        "names": [
+          "fixed fluence of 0.40 J/cm²"
+        ]
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://doi.org/10.54287/gujsa.1953596",
+          "https://api.crossref.org/works/10.54287/gujsa.1953596"
+        ],
+        "requested_id": "doi:10.54287/gujsa.1953596",
+        "note": "Publisher metadata and abstract deposited with Crossref. Published 2026-12-12."
+      }
+    },
+    {
+      "id": "doi:10.58168/msp2026_423-426",
+      "title": "PRACTICAL ASPECTS OF APPLYING DESIGN RULE CHECK (DRC) IN MODERN CAD SYSTEMS TO ENHANCE THE NOISE IMMUNITY OF MULTILAYER PRINTED CIRCUIT BOARDS",
+      "authors": [
+        "S. Dudnik",
+        "D. Sedykh"
+      ],
+      "year": 2026,
+      "venue": "PROBLEM ISSUES AND PROSPECTS OF MODELING SYSTEMS AND PROCESSES : Materials of the All-Russian Scientific and Practical Conference, Voronezh, October 1, 2026",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://doi.org/10.58168/msp2026_423-426",
+      "urls": {
+        "doi": "https://doi.org/10.58168/msp2026_423-426",
+        "arxiv": "",
+        "open_access_pdf": "",
+        "code": "",
+        "data": ""
+      },
+      "scope": "pcb-core",
+      "topics": [
+        "si-pi-emc",
+        "routing"
+      ],
+      "primary_topic": "si-pi-emc",
+      "top_venue": null,
+      "code": {
+        "status": "not_found",
+        "summary": "No public implementation was verified from the cited sources.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.58168/msp2026_423-426",
+          "locator": "abstract"
+        },
+        "url": "",
+        "checked_on": "2026-12-23"
+      },
+      "dataset": {
+        "status": "not_reported_in_accessible_source",
+        "summary": "The abstract does not identify test boards or a dataset.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.58168/msp2026_423-426",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "application_scenario": {
+        "status": "classified_from_title_and_abstract",
+        "summary": "Rule configuration for multilayer board routing.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.58168/msp2026_423-426",
+          "locator": "abstract"
+        }
+      },
+      "problem_solved": {
+        "status": "reported_in_abstract",
+        "summary": "Organizes design-rule settings by board complexity to limit crosstalk and control trace impedance.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.58168/msp2026_423-426",
+          "locator": "abstract"
+        }
+      },
+      "evaluation": {
+        "status": "not_reported_in_accessible_source",
+        "summary": "The abstract describes a rule matrix without quantitative validation.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.58168/msp2026_423-426",
+          "locator": "abstract"
+        },
+        "metrics_mentioned": []
+      },
+      "baselines": {
+        "status": "not_reported_in_accessible_source",
+        "summary": "The abstract does not identify a baseline.",
+        "evidence": {
+          "source_url": "https://api.crossref.org/works/10.58168/msp2026_423-426",
+          "locator": "abstract"
+        },
+        "names": []
+      },
+      "evidence_level": "abstract",
+      "verification": {
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://doi.org/10.58168/msp2026_423-426",
+          "https://api.crossref.org/works/10.58168/msp2026_423-426"
+        ],
+        "requested_id": "doi:10.58168/msp2026_423-426",
+        "note": "Publisher metadata and abstract deposited with Crossref. Published 2026-12-10."
+      }
+    },
     {
       "id": "arxiv:2611.26503",
       "title": "JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own",
@@ -151,7 +2021,7 @@
         "Soonyoung Lee"
       ],
       "year": 2026,
-      "venue": "arXiv preprint arXiv:2611.16913",
+      "venue": "arXiv preprint arXiv:2611.16913 (authors report ICLR 2027 acceptance)",
       "publication_state": "preprint",
       "primary_url": "https://arxiv.org/abs/2611.16913",
       "urls": {
@@ -231,13 +2101,15 @@
       },
       "evidence_level": "project-page",
       "verification": {
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-23",
         "sources": [
           "https://arxiv.org/abs/2611.16913",
-          "https://github.com/LGAI-Research/CADET"
+          "https://github.com/LGAI-Research/CADET",
+          "https://arxiv.org/abs/2611.16913v2",
+          "https://openreview.net/forum?id=QEhZcAybc4"
         ],
         "requested_id": "arxiv:2611.16913",
-        "note": "Verified from arXiv abstract and live HTTP 200 GitHub repository on 2026-11-26; no abstract text is stored."
+        "note": "The authors report ICLR 2027 acceptance in arXiv v2 (2026-12-20) and the repository citation. OpenReview still labels the record as a submission. The preprint remains primary pending conference confirmation."
       }
     },
     {
@@ -2749,7 +4621,7 @@
       }
     },
     {
-      "id": "arxiv:2608.22937",
+      "id": "doi:10.1109/paine71115.2026.11819973",
       "title": "Quality Inspection of Printed Circuit Board Pin Insertion via Semantic Segmentation and Board-Level Feature Extraction",
       "authors": [
         "Nils Rabeneck",
@@ -2758,11 +4630,11 @@
         "Wolfgang Mauerer"
       ],
       "year": 2026,
-      "venue": "arXiv",
-      "publication_state": "preprint",
-      "primary_url": "https://arxiv.org/abs/2608.22937",
+      "venue": "2026 IEEE Physical Assurance and Inspection of Electronics (PAINE)",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://doi.org/10.1109/paine71115.2026.11819973",
       "urls": {
-        "doi": "https://doi.org/10.48550/arXiv.2608.22937",
+        "doi": "https://doi.org/10.1109/paine71115.2026.11819973",
         "arxiv": "https://arxiv.org/abs/2608.22937",
         "open_access_pdf": "https://arxiv.org/pdf/2608.22937",
         "code": "",
@@ -2831,13 +4703,15 @@
       },
       "evidence_level": "abstract",
       "verification": {
-        "checked_on": "2026-09-08",
+        "checked_on": "2026-12-23",
         "sources": [
           "https://arxiv.org/abs/2608.22937",
-          "https://doi.org/10.48550/arXiv.2608.22937"
+          "https://doi.org/10.48550/arXiv.2608.22937",
+          "https://doi.org/10.1109/paine71115.2026.11819973",
+          "https://api.crossref.org/works/10.1109/paine71115.2026.11819973"
         ],
-        "requested_id": "arxiv:2608.22937",
-        "note": "Curated from the arXiv abstract. No abstract text is stored."
+        "requested_id": "doi:10.1109/paine71115.2026.11819973",
+        "note": "Conference title, full author list and year follow the proceedings DOI. The linked preprint and project evidence retain their original scope."
       }
     },
     {
@@ -3733,17 +5607,17 @@
       }
     },
     {
-      "id": "arxiv:2602.23540",
+      "id": "doi:10.1109/aicas69579.2026.11761687",
       "title": "Component Centric Placement Using Deep Reinforcement Learning",
       "authors": [
         "Kart Leong Lim"
       ],
       "year": 2026,
-      "venue": "arXiv",
-      "publication_state": "preprint",
-      "primary_url": "https://arxiv.org/abs/2602.23540",
+      "venue": "2026 IEEE 8th International Conference on Artificial Intelligence Circuits and Systems (AICAS)",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://doi.org/10.1109/aicas69579.2026.11761687",
       "urls": {
-        "doi": "",
+        "doi": "https://doi.org/10.1109/aicas69579.2026.11761687",
         "arxiv": "https://arxiv.org/abs/2602.23540",
         "open_access_pdf": "",
         "code": "",
@@ -3822,12 +5696,14 @@
       },
       "evidence_level": "full-text",
       "verification": {
-        "checked_on": "2026-08-11",
+        "checked_on": "2026-12-23",
         "sources": [
-          "https://arxiv.org/abs/2602.23540"
+          "https://arxiv.org/abs/2602.23540",
+          "https://doi.org/10.1109/aicas69579.2026.11761687",
+          "https://api.crossref.org/works/10.1109/aicas69579.2026.11761687"
         ],
-        "requested_id": "arxiv:2602.23540",
-        "note": "Curated from primary paper/project evidence."
+        "requested_id": "doi:10.1109/aicas69579.2026.11761687",
+        "note": "Conference title, full author list and year follow the proceedings DOI. The linked preprint and project evidence retain their original scope."
       }
     },
     {
@@ -4400,22 +6276,31 @@
       }
     },
     {
-      "id": "arxiv:2607.03261",
-      "title": "OmniLayout: A Schematic-Coupled Multimodal Benchmark for Constraint-Aware Geometric Reasoning in PCB Layout",
+      "id": "doi:10.18653/2026.findings-emnlp.1370",
+      "title": "OmniLayout: A Schematic-Coupled Multimodal Benchmark for Geometric Reasoning in PCB Layout",
       "authors": [
         "Taiting Lu",
         "Kaiyuan Lin",
         "Mingjia Wang",
         "Haolin Ye",
         "Runze Liu",
+        "Yuxin Tian",
+        "Vahe Melkonyan",
+        "Haoyu Wang",
+        "Muchuan Wang",
+        "Chufan Hong",
+        "Yifan Yang",
+        "Sung-Liang Chen",
+        "Yi-Chao Chen",
+        "Yincheng Jin",
         "Mahanth Gowda"
       ],
       "year": 2026,
-      "venue": "arXiv",
-      "publication_state": "preprint",
-      "primary_url": "https://arxiv.org/abs/2607.03261",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://doi.org/10.18653/2026.findings-emnlp.1370",
       "urls": {
-        "doi": "",
+        "doi": "https://doi.org/10.18653/2026.findings-emnlp.1370",
         "arxiv": "https://arxiv.org/abs/2607.03261",
         "open_access_pdf": "",
         "code": "https://www.omnieda.com/",
@@ -4507,13 +6392,16 @@
       },
       "evidence_level": "project-page",
       "verification": {
-        "checked_on": "2026-08-11",
+        "checked_on": "2026-12-23",
         "sources": [
           "https://arxiv.org/abs/2607.03261",
-          "https://www.omnieda.com/"
+          "https://www.omnieda.com/",
+          "https://doi.org/10.18653/2026.findings-emnlp.1370",
+          "https://api.crossref.org/works/10.18653/2026.findings-emnlp.1370",
+          "https://aclanthology.org/2026.findings-emnlp.1370/"
         ],
-        "requested_id": "arxiv:2607.03261",
-        "note": "Curated from primary paper/project evidence."
+        "requested_id": "doi:10.18653/2026.findings-emnlp.1370",
+        "note": "Conference title, full author list and year follow the proceedings DOI. The linked preprint and project evidence retain their original scope."
       }
     },
     {
@@ -5271,22 +7159,30 @@
       }
     },
     {
-      "id": "arxiv:2604.00270",
-      "title": "OmniSch: A Multimodal PCB Schematic Benchmark For Structured Diagram Visual Reasoning",
+      "id": "doi:10.1007/978-3-032-37044-0_38",
+      "title": "OmniSch: A Multimodal PCB Schematic Benchmark for Structured Diagram Visual Reasoning",
       "authors": [
         "Taiting Lu",
         "Kaiyuan Lin",
         "Yuxin Tian",
         "Yubo Wang",
         "Muchuan Wang",
+        "Sharique Khatri",
+        "Akshit Kartik",
+        "Yixi Wang",
+        "Amey Santosh Rane",
+        "Yida Wang",
+        "Yifan Yang",
+        "Yi-Chao Chen",
+        "Yincheng Jin",
         "Mahanth Gowda"
       ],
       "year": 2026,
-      "venue": "arXiv",
-      "publication_state": "preprint",
-      "primary_url": "https://arxiv.org/abs/2604.00270",
+      "venue": "Computer Vision – ECCV 2026",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://doi.org/10.1007/978-3-032-37044-0_38",
       "urls": {
-        "doi": "",
+        "doi": "https://doi.org/10.1007/978-3-032-37044-0_38",
         "arxiv": "https://arxiv.org/abs/2604.00270",
         "open_access_pdf": "",
         "code": "",
@@ -5372,13 +7268,16 @@
       },
       "evidence_level": "project-page",
       "verification": {
-        "checked_on": "2026-08-11",
+        "checked_on": "2026-12-23",
         "sources": [
           "https://arxiv.org/abs/2604.00270",
-          "https://omnisch.com/"
+          "https://omnisch.com/",
+          "https://doi.org/10.1007/978-3-032-37044-0_38",
+          "https://api.crossref.org/works/10.1007/978-3-032-37044-0_38",
+          "https://eccv.ecva.net/Conferences/2026/AcceptedPapers"
         ],
-        "requested_id": "arxiv:2604.00270",
-        "note": "Curated from primary paper/project evidence."
+        "requested_id": "doi:10.1007/978-3-032-37044-0_38",
+        "note": "ECCV lists OmniSch as an accepted conference paper. The Springer proceedings DOI supplies the published title and full author list. The preprint has a different author list."
       }
     },
     {
@@ -5671,7 +7570,7 @@
       }
     },
     {
-      "id": "arxiv:2602.00510",
+      "id": "openreview:tSDSSdj4mC",
       "title": "PCBSchemaGen: Reward-Guided LLM Code Synthesis for Printed Circuit Boards (PCB) Schematic Design with Structured Verification",
       "authors": [
         "Huanghaohe Zou",
@@ -5679,18 +7578,18 @@
         "Emad Nazerian",
         "Mafu Zhang",
         "Zhicheng Guo",
-        "Alex Q. Huang"
+        "Alex Huang"
       ],
       "year": 2026,
-      "venue": "arXiv",
-      "publication_state": "preprint",
-      "primary_url": "https://arxiv.org/abs/2602.00510",
+      "venue": "NeurIPS 2026",
+      "publication_state": "peer-reviewed",
+      "primary_url": "https://neurips.cc/virtual/2026/poster/149018",
       "urls": {
         "doi": "",
         "arxiv": "https://arxiv.org/abs/2602.00510",
         "open_access_pdf": "",
         "code": "https://github.com/HZou9/PCBSchemaGen_v2",
-        "data": "https://github.com/HZou9/PCBSchemaGen_v2"
+        "data": "https://huggingface.co/datasets/Hzou9/PCBSchemaGen-Benchmarks"
       },
       "scope": "pcb-core",
       "topics": [
@@ -5708,14 +7607,14 @@
           "locator": "abstract or full text"
         },
         "url": "https://github.com/HZou9/PCBSchemaGen_v2",
-        "checked_on": "2026-08-11"
+        "checked_on": "2026-12-23"
       },
       "dataset": {
         "status": "open",
-        "summary": "227 tasks, 22 circuit domains, and 480 commercial real-IC references.",
+        "summary": "PCBBench includes 62 hand-authored tasks and Open-Schematics-Eval includes 165 tasks derived from public schematics.",
         "evidence": {
-          "source_url": "https://arxiv.org/abs/2602.00510",
-          "locator": "abstract or full text"
+          "source_url": "https://neurips.cc/virtual/2026/poster/149018",
+          "locator": "poster abstract"
         },
         "names": [
           "PCBBench",
@@ -5739,36 +7638,41 @@
         }
       },
       "evaluation": {
-        "status": "reported",
-        "summary": "Five-layer structural validation; Gemma-4-31B passes 81.3% on average and is tested on held-out public schematics.",
+        "status": "reported_in_abstract",
+        "summary": "Gemma-4-31B passed 81.3% of PCBBench tasks. Removing the schema reduced the pass rate to 26.8%, and binary feedback reduced it to 57.7%.",
         "evidence": {
-          "source_url": "https://arxiv.org/abs/2602.00510",
-          "locator": "abstract or full text"
+          "source_url": "https://neurips.cc/virtual/2026/poster/149018",
+          "locator": "poster abstract"
         },
         "metrics_mentioned": [
-          "pass rate"
+          "PCBBench pass rate"
         ]
       },
       "baselines": {
-        "status": "named",
-        "summary": "Compares prompting on the same backbone with Circuitron-style inference-time prompting.",
+        "status": "named_in_abstract",
+        "summary": "Compares schema removal, binary verifier feedback and Circuitron-style prompting on Gemma-4-31B.",
         "evidence": {
-          "source_url": "https://arxiv.org/abs/2602.00510",
-          "locator": "abstract or full text"
+          "source_url": "https://neurips.cc/virtual/2026/poster/149018",
+          "locator": "poster abstract"
         },
         "names": [
+          "schema removal",
+          "binary feedback",
           "Circuitron-style prompting"
         ]
       },
       "evidence_level": "project-page",
       "verification": {
-        "checked_on": "2026-08-11",
+        "checked_on": "2026-12-23",
         "sources": [
           "https://arxiv.org/abs/2602.00510",
-          "https://github.com/HZou9/PCBSchemaGen_v2"
+          "https://github.com/HZou9/PCBSchemaGen_v2",
+          "https://neurips.cc/virtual/2026/poster/149018",
+          "https://openreview.net/forum?id=tSDSSdj4mC",
+          "https://huggingface.co/datasets/Hzou9/PCBSchemaGen-Benchmarks"
         ],
-        "requested_id": "arxiv:2602.00510",
-        "note": "Curated from primary paper/project evidence."
+        "requested_id": "openreview:tSDSSdj4mC",
+        "note": "NeurIPS 2026 poster verified in the December 10 program. The authors and title follow the conference record. Code and benchmark releases checked separately."
       }
     },
     {

@@ -5,24 +5,24 @@
 <rect x="240" y="75" width="710.0" height="20" rx="3" fill="#58a6ff"/>
 <text x="958.0" y="90" fill="#f0f6fc" font-family="sans-serif" font-size="14">95</text>
 <text x="228" y="124" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">si-pi-emc</text>
-<rect x="240" y="109" width="538.1" height="20" rx="3" fill="#58a6ff"/>
-<text x="786.1" y="124" fill="#f0f6fc" font-family="sans-serif" font-size="14">72</text>
+<rect x="240" y="109" width="560.5" height="20" rx="3" fill="#58a6ff"/>
+<text x="808.5" y="124" fill="#f0f6fc" font-family="sans-serif" font-size="14">75</text>
 <text x="228" y="158" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">benchmarks-tools</text>
-<rect x="240" y="143" width="284.0" height="20" rx="3" fill="#58a6ff"/>
-<text x="532.0" y="158" fill="#f0f6fc" font-family="sans-serif" font-size="14">38</text>
+<rect x="240" y="143" width="313.9" height="20" rx="3" fill="#58a6ff"/>
+<text x="561.9" y="158" fill="#f0f6fc" font-family="sans-serif" font-size="14">42</text>
 <text x="228" y="192" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">placement</text>
 <rect x="240" y="177" width="284.0" height="20" rx="3" fill="#58a6ff"/>
 <text x="532.0" y="192" fill="#f0f6fc" font-family="sans-serif" font-size="14">38</text>
 <text x="228" y="226" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">thermal-reliability</text>
-<rect x="240" y="211" width="224.2" height="20" rx="3" fill="#58a6ff"/>
-<text x="472.2" y="226" fill="#f0f6fc" font-family="sans-serif" font-size="14">30</text>
+<rect x="240" y="211" width="246.6" height="20" rx="3" fill="#58a6ff"/>
+<text x="494.6" y="226" fill="#f0f6fc" font-family="sans-serif" font-size="14">33</text>
 <text x="228" y="260" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">testing-inspection</text>
-<rect x="240" y="245" width="179.4" height="20" rx="3" fill="#58a6ff"/>
-<text x="427.4" y="260" fill="#f0f6fc" font-family="sans-serif" font-size="14">24</text>
+<rect x="240" y="245" width="224.2" height="20" rx="3" fill="#58a6ff"/>
+<text x="472.2" y="260" fill="#f0f6fc" font-family="sans-serif" font-size="14">30</text>
 <text x="228" y="294" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">schematic-design</text>
-<rect x="240" y="279" width="164.4" height="20" rx="3" fill="#58a6ff"/>
-<text x="412.4" y="294" fill="#f0f6fc" font-family="sans-serif" font-size="14">22</text>
+<rect x="240" y="279" width="171.9" height="20" rx="3" fill="#58a6ff"/>
+<text x="419.9" y="294" fill="#f0f6fc" font-family="sans-serif" font-size="14">23</text>
 <text x="228" y="328" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">dfm-manufacturing</text>
-<rect x="240" y="313" width="119.6" height="20" rx="3" fill="#58a6ff"/>
-<text x="367.6" y="328" fill="#f0f6fc" font-family="sans-serif" font-size="14">16</text>
+<rect x="240" y="313" width="134.5" height="20" rx="3" fill="#58a6ff"/>
+<text x="382.5" y="328" fill="#f0f6fc" font-family="sans-serif" font-size="14">18</text>
 </svg>

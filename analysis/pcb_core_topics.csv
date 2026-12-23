@@ -1,9 +1,9 @@
 topic,paper_count
-benchmarks-tools,38
-dfm-manufacturing,16
+benchmarks-tools,42
+dfm-manufacturing,18
 placement,38
 routing,95
-schematic-design,22
-si-pi-emc,72
-testing-inspection,24
-thermal-reliability,30
+schematic-design,23
+si-pi-emc,75
+testing-inspection,30
+thermal-reliability,33

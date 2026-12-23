@@ -2,7 +2,7 @@
 
 [Back to README](../../README.md) · [Catalog table](#catalog) · [Paper cards](#paper-cards)
 
-24 papers are assigned to this primary topic; 59 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
+30 papers are assigned to this primary topic; 66 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
 
 ## Catalog
 
@@ -13,11 +13,17 @@
 | 2026 | [ARC-Det: Adaptive Range-Aware Context Modeling for Printed Circuit Board Defect Detection](#arc-det-adaptive-range-aware-context-modeling-for-printed-circuit-board-defect-detection) | Journal of Electronic Testing | not reported | metadata-only |
 | 2026 | [Beyond Exact Match: Task-Aware GRPO for Cross-Domain PCBA Visual Question Answering](#beyond-exact-match-task-aware-grpo-for-cross-domain-pcba-visual-question-answering) | Proceedings of the 34th ACM International Conference on Multimedia | not found | abstract |
 | 2026 | [Evaluating Correspondence Failures and Displacement Retention in Design-Referenced PCB Registration](#evaluating-correspondence-failures-and-displacement-retention-in-design-referenced-pcb-registration) | Electronics | not found | abstract |
+| 2026 | [Intelligent Visual Inspection of Copper-Conductor and Solder-Joint Defects in PCB and PCBA Manufacturing: A Review](#intelligent-visual-inspection-of-copper-conductor-and-solder-joint-defects-in-pcb-and-pcba-manufacturing-a-review) | Metals | not found | abstract |
+| 2026 | [Manufacturing‐Aware Defect–Component Representation for Automated Printed Circuit Board Inspection and Intelligent Quality Assurance](#manufacturingaware-defectcomponent-representation-for-automated-printed-circuit-board-inspection-and-intelligent-quality-assurance) | Journal of Manufacturing Science and Engineering | not found | abstract |
 | 2026 | [MEE-DETR: Multi-Scale Edge-Aware Enhanced Transformer for PCB Defect Detection](#mee-detr-multi-scale-edge-aware-enhanced-transformer-for-pcb-defect-detection) | Electronics | not found | abstract |
 | 2026 | [MSAD-Net: A PCB Small-Defect Detection Framework Based on Mask-Driven and Spatially Adaptive Downsampling](#msad-net-a-pcb-small-defect-detection-framework-based-on-mask-driven-and-spatially-adaptive-downsampling) | IEEE Transactions on Components, Packaging, and Manufacturing Technology | not found | abstract |
-| 2026 | [Quality Inspection of Printed Circuit Board Pin Insertion via Semantic Segmentation and Board-Level Feature Extraction](#quality-inspection-of-printed-circuit-board-pin-insertion-via-semantic-segmentation-and-board-level-feature-extraction) | arXiv | not found | abstract |
+| 2026 | [Nondestructive detection of counterfeit printed circuit boards: the role of the substrate’s thickness and dielectric permittivity](#nondestructive-detection-of-counterfeit-printed-circuit-boards-the-role-of-the-substrates-thickness-and-dielectric-permittivity) | Small Satellites Systems and Services Symposium (4S 2026) | not found | abstract |
+| 2026 | [Quality Inspection of Printed Circuit Board Pin Insertion via Semantic Segmentation and Board-Level Feature Extraction](#quality-inspection-of-printed-circuit-board-pin-insertion-via-semantic-segmentation-and-board-level-feature-extraction) | 2026 IEEE Physical Assurance and Inspection of Electronics (PAINE) | not found | abstract |
 | 2026 | [Semantic-Aware Deep X-ray Image Restoration For Printed Circuit Board Layout Extraction](#semantic-aware-deep-x-ray-image-restoration-for-printed-circuit-board-layout-extraction) | Expert Systems with Applications | not reported | metadata-only |
 | 2026 | [Towards autonomous PCB manufacturing: an AI-powered automatic optical inspection framework](#towards-autonomous-pcb-manufacturing-an-ai-powered-automatic-optical-inspection-framework) | Manufacturing Letters | not found | abstract |
+| 2026 | [Uncertainty-aware selective prediction and hierarchical cooperation for ambiguous PCB defect detection](#uncertainty-aware-selective-prediction-and-hierarchical-cooperation-for-ambiguous-pcb-defect-detection) | International Conference on Automation and Intelligent Technology (ICAIT 2026) | not found | abstract |
+| 2026 | [Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](#unit-tests-for-circuit-boards-closing-the-feedback-loop-for-ai-hardware-design) | arXiv preprint arXiv:2612.27211 | not found | abstract |
+| 2026 | [YOLO11s-Based Detection of Missing and Misaligned SMD Diodes in SMT-Assembled Printed Circuit Boards](#yolo11s-based-detection-of-missing-and-misaligned-smd-diodes-in-smt-assembled-printed-circuit-boards) | Adıyaman Üniversitesi Mühendislik Bilimleri Dergisi | not found | abstract |
 | 2025 | [Automated 3D Semantic Segmentation of PCB X-ray CT Images and Netlist Extraction](#automated-3d-semantic-segmentation-of-pcb-x-ray-ct-images-and-netlist-extraction) | Scientific Reports 15 | not found | full-text |
 | 2025 | [Flying-Probe Testing: A Trajectory Planner and a Benchmark Suite](#flying-probe-testing-a-trajectory-planner-and-a-benchmark-suite) | IEEE TCAD 44(12) | not found | abstract |
 | 2024 | [Applying Machine Learning to Construct a Printed Circuit Board Gold Finger Defect Detection System](#applying-machine-learning-to-construct-a-printed-circuit-board-gold-finger-defect-detection-system) | Electronics | not found | abstract |
@@ -95,6 +101,30 @@
 - **Baselines:** `named_in_abstract`: dense inverse search
 - **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
+### Intelligent Visual Inspection of Copper-Conductor and Solder-Joint Defects in PCB and PCBA Manufacturing: A Review
+
+- **Metadata:** 2026 · Metals · Chunxia Zhou, Liuyang Zhang, Cunzhan Fu, Xin Wang, Peter K. Liaw · [paper](https://doi.org/10.3390/met16121348)
+- **Scope and topics:** `pcb-core` · `testing-inspection`, `dfm-manufacturing`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `reported_in_abstract`: A structured narrative review draws on screened studies and targeted source checks.
+- **Application scenario:** Inspection of copper conductors and solder joints during board production.
+- **Problem addressed:** `reported_in_abstract`: Maps visible defect evidence to manufacturing decisions and identifies when independent electrical or mechanical tests are needed.
+- **Final evaluation:** `reported_in_abstract`: The reviewed factory trials measured printing outcomes. The authors identify gaps in verification of final joint quality and sustained production feedback. Metrics: inspection time, false calls, escapes, review workload.
+- **Baselines:** `not_applicable`: The paper reviews inspection evidence across studies.
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
+
+### Manufacturing‐Aware Defect–Component Representation for Automated Printed Circuit Board Inspection and Intelligent Quality Assurance
+
+- **Metadata:** 2026 · Journal of Manufacturing Science and Engineering · Paul Li, Elise Murugasu, Armin Moghadam, Fatemeh Davoudi Kakhki · [paper](https://doi.org/10.1002/jmse.70017)
+- **Scope and topics:** `pcb-core` · `testing-inspection`, `dfm-manufacturing`, `ai-eda`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `reported_in_abstract`: Laboratory boards contain excess solder, lifted or missing components and scratches.
+- **Application scenario:** Automated inspection and sorting of assembled boards in a robotic workcell.
+- **Problem addressed:** `reported_in_abstract`: Labels defects by component context so that inspection results can support process diagnosis.
+- **Final evaluation:** `reported_in_abstract`: Three-seed mean mAP@0.5:0.95 was 0.654 for five classes and 0.647 for thirteen. The workcell averaged 16.01 seconds per inspection across 30 trials. Metrics: mAP@0.5:0.95, inspection cycle time.
+- **Baselines:** `named_in_abstract`: five-class YOLOv8m
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
+
 ### MEE-DETR: Multi-Scale Edge-Aware Enhanced Transformer for PCB Defect Detection
 
 - **Metadata:** 2026 · Electronics · Xiaoyu Ma, Xiaolan Xie, Yuhui Song · [paper](https://doi.org/10.3390/electronics15030504)
@@ -119,9 +149,21 @@
 - **Baselines:** `reported_but_unnamed_in_abstract`: The abstract mentions a comparison but does not name the baseline.
 - **Evidence boundary:** `abstract`; checked on 2026-08-11.
 
+### Nondestructive detection of counterfeit printed circuit boards: the role of the substrate’s thickness and dielectric permittivity
+
+- **Metadata:** 2026 · Small Satellites Systems and Services Symposium (4S 2026) · G. Mura, E. Mattana, F. Brodu, G. A. Casula, P. Ortu, P. Andronico, G. Montisci · [paper](https://doi.org/10.1117/12.3134370)
+- **Scope and topics:** `pcb-core` · `testing-inspection`, `si-pi-emc`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `not_reported_in_accessible_source`: The abstract does not identify a dataset or board count.
+- **Application scenario:** Nondestructive inspection of boards for possible substrate substitution.
+- **Problem addressed:** `reported_in_abstract`: Uses near-field emissions to distinguish variations in substrate thickness and dielectric permittivity.
+- **Final evaluation:** `reported_in_abstract`: The study examines the effect of substrate changes on near-field emissions. The abstract gives no detection accuracy. Metrics: near-field emissions.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not identify a baseline.
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
+
 ### Quality Inspection of Printed Circuit Board Pin Insertion via Semantic Segmentation and Board-Level Feature Extraction
 
-- **Metadata:** 2026 · arXiv · Nils Rabeneck, André Kiunke, Nicole Hoess, Wolfgang Mauerer · [paper](https://arxiv.org/abs/2608.22937)
+- **Metadata:** 2026 · 2026 IEEE Physical Assurance and Inspection of Electronics (PAINE) · Nils Rabeneck, André Kiunke, Nicole Hoess, Wolfgang Mauerer · [paper](https://doi.org/10.1109/paine71115.2026.11819973)
 - **Scope and topics:** `pcb-core` · `testing-inspection`, `dfm-manufacturing`, `ai-eda`
 - **Code:** not_found: No verified public code repository was found.
 - **Dataset or data source:** `not_reported_in_accessible_source`: The abstract describes pin-insertion images and board-level contour features but does not name a public dataset.
@@ -129,7 +171,7 @@
 - **Problem addressed:** `reported_in_abstract`: Misaligned pin insertion is hard to inspect automatically during or after PCB assembly.
 - **Final evaluation:** `reported_in_abstract`: The abstract reports a board-level pass/fail classifier trained on contour features derived from segmentation masks. Metrics: not explicitly listed in the accessible sources.
 - **Baselines:** `not_reported_in_accessible_source`: The accessible metadata or abstract does not list a baseline.
-- **Evidence boundary:** `abstract`; checked on 2026-09-08.
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
 
 ### Semantic-Aware Deep X-ray Image Restoration For Printed Circuit Board Layout Extraction
 
@@ -154,6 +196,42 @@
 - **Final evaluation:** `reported_in_abstract`: On a 2TB SMT production dataset, the integrated ViT and GPT-4o pipeline achieves 91.7% accuracy for missing-component false-call filtering. Metrics: accuracy, false call rate.
 - **Baselines:** `not_reported_in_accessible_source`: The abstract contrasts with traditional rule-based AOI but does not name quantitative baseline models.
 - **Evidence boundary:** `abstract`; checked on 2026-11-26.
+
+### Uncertainty-aware selective prediction and hierarchical cooperation for ambiguous PCB defect detection
+
+- **Metadata:** 2026 · International Conference on Automation and Intelligent Technology (ICAIT 2026) · Lulu Wang · [paper](https://doi.org/10.1117/12.3135465)
+- **Scope and topics:** `pcb-core` · `testing-inspection`, `ai-eda`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `reported_in_abstract`: The authors evaluate on synthetic PCB defect data.
+- **Application scenario:** Triage of uncertain PCB defect predictions on inspection lines.
+- **Problem addressed:** `reported_in_abstract`: Uses prediction uncertainty to allocate cases among automated inspection, ensemble analysis and expert review.
+- **Final evaluation:** `reported_in_abstract`: The reported manual review rate was 23.5%, with 98.7% recall and an F1 score of 0.977. Metrics: manual review rate, recall, F1.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not identify a baseline.
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
+
+### Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2612.27211 · Ruirong Huang, Zhe Ou, Jienan Chen, Zihan Wang, Renjie Zhao · [paper](https://arxiv.org/abs/2612.27211)
+- **Scope and topics:** `pcb-core` · `testing-inspection`, `schematic-design`, `ai-eda`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `reported_in_abstract`: The authors test 15 open-source boards.
+- **Application scenario:** Automated verification of circuit board edits against component specifications.
+- **Problem addressed:** `reported_in_abstract`: PCBUnit grades simulation results against cited limits and measurement uncertainty, then proposes bench checks for unresolved risks.
+- **Final evaluation:** `reported_in_abstract`: PCBUnit covered 2.8 times as many parts as the unassisted agent and obtained 25 times as many verdicts from validated simulators. The residual risk estimates concern proposed bench plans. Metrics: parts covered, validated verdicts, estimated residual risk.
+- **Baselines:** `named_in_abstract`: bare agent
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
+
+### YOLO11s-Based Detection of Missing and Misaligned SMD Diodes in SMT-Assembled Printed Circuit Boards
+
+- **Metadata:** 2026 · Adıyaman Üniversitesi Mühendislik Bilimleri Dergisi · Nurdoğan Ceylan, Elif İnan · [paper](https://doi.org/10.54365/adyumbd.2043975)
+- **Scope and topics:** `pcb-core` · `testing-inspection`, `dfm-manufacturing`, `ai-eda`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `reported_in_abstract`: A dedicated set of 642 board images includes 114 defective boards.
+- **Application scenario:** Inspection of diode placement after surface-mount assembly.
+- **Problem addressed:** `reported_in_abstract`: Detects both missing diodes and positional shifts on boards with four diode sites.
+- **Final evaluation:** `reported_in_abstract`: On the independent test split, the model identified all 17 defective boards and accepted all 79 good boards. Generalization to other manufacturing conditions remains untested. Metrics: precision, recall, specificity, F1, mAP.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not identify a baseline.
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
 
 ### Automated 3D Semantic Segmentation of PCB X-ray CT Images and Netlist Extraction
 

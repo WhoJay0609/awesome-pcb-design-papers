@@ -2,7 +2,7 @@
 
 [Back to README](../../README.md) · [Catalog table](#catalog) · [Paper cards](#paper-cards)
 
-95 papers are assigned to this primary topic; 115 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
+95 papers are assigned to this primary topic; 118 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
 
 ## Catalog
 
@@ -10,7 +10,7 @@
 |---:|---|---|---|---|
 | 2026 | [A-star Algorithm-Based Automated Routing for Multilayer PCB](#a-star-algorithm-based-automated-routing-for-multilayer-pcb) | Applied Power Electronics Conference | not found | abstract |
 | 2026 | [Automation of PCB Autorouting via World-Model Reinforcement Learning and FreeRouting Integration](#automation-of-pcb-autorouting-via-world-model-reinforcement-learning-and-freerouting-integration) | Expert Systems with Applications | open | project-page |
-| 2026 | [CADET: Construction of PCB Routing Instances with Executable Demonstrations](#cadet-construction-of-pcb-routing-instances-with-executable-demonstrations) | arXiv preprint arXiv:2611.16913 | open | project-page |
+| 2026 | [CADET: Construction of PCB Routing Instances with Executable Demonstrations](#cadet-construction-of-pcb-routing-instances-with-executable-demonstrations) | arXiv preprint arXiv:2611.16913 (authors report ICLR 2027 acceptance) | open | project-page |
 | 2026 | [LP-Based Area Assignment for Length-Matching Routing of Complex Multilayer PCBs with Any-Direction Wires](#lp-based-area-assignment-for-length-matching-routing-of-complex-multilayer-pcbs-with-any-direction-wires) | ACM Trans. Design Autom. Electr. Syst. | not found | abstract |
 | 2026 | [MCMC-Escape: Multi-Capacity Ordered Escape Routing Based on Monte-Carlo Tree Search](#mcmc-escape-multi-capacity-ordered-escape-routing-based-on-monte-carlo-tree-search) | ACM Trans. Design Autom. Electr. Syst. | not found | abstract |
 | 2026 | [OmniRouting: A Semantic-Coupled Multimodal Benchmark for Constraint-Aware Spatial Reasoning in PCB Routing](#omnirouting-a-semantic-coupled-multimodal-benchmark-for-constraint-aware-spatial-reasoning-in-pcb-routing) | arXiv | announced | abstract |
@@ -132,7 +132,7 @@
 
 ### CADET: Construction of PCB Routing Instances with Executable Demonstrations
 
-- **Metadata:** 2026 · arXiv preprint arXiv:2611.16913 · Hyungseok Song, Won-Seok Choi, Seohui Bae, Han-Seul Jeong, Junseok Park, Youngjoon Park, Soonyoung Lee · [paper](https://arxiv.org/abs/2611.16913)
+- **Metadata:** 2026 · arXiv preprint arXiv:2611.16913 (authors report ICLR 2027 acceptance) · Hyungseok Song, Won-Seok Choi, Seohui Bae, Han-Seul Jeong, Junseok Park, Youngjoon Park, Soonyoung Lee · [paper](https://arxiv.org/abs/2611.16913)
 - **Scope and topics:** `pcb-core` · `routing`, `benchmarks-tools`, `ai-eda`
 - **Code:** [open](https://github.com/LGAI-Research/CADET): Open-source generation code and training pipeline published at LGAI-Research/CADET.
 - **Dataset or data source:** [open](https://github.com/LGAI-Research/CADET): [RouteDemos](https://github.com/LGAI-Research/CADET)
@@ -140,7 +140,7 @@
 - **Problem addressed:** `reported_in_abstract`: Closes the scarcity of public PCB routing datasets that include step-by-step executable EDA engine action demonstrations rather than only final routed board states.
 - **Final evaluation:** `reported_in_abstract`: Evaluated on real test boards, raising complete DRV-free routing rate from 38.0% to 67.2% over an RL-only baseline and matching FreeRouting. Metrics: DRV-free routing completion rate.
 - **Baselines:** `named_in_abstract`: FreeRouting, GPT-6 Astra
-- **Evidence boundary:** `project-page`; checked on 2026-11-26.
+- **Evidence boundary:** `project-page`; checked on 2026-12-23.
 
 ### LP-Based Area Assignment for Length-Matching Routing of Complex Multilayer PCBs with Any-Direction Wires
 

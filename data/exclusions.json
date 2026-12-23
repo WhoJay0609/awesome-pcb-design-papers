@@ -1,5 +1,5 @@
 {
-  "cutoff_date": "2026-11-26",
+  "cutoff_date": "2026-12-23",
   "policy": "Exclude low-evidence records and near-duplicate detector variants that do not add a distinct PCB-design task, dataset, or evaluation contribution. Exclusion is not a judgment about scientific validity.",
   "records": [
     {
@@ -121,6 +121,18 @@
     {
       "id": "arxiv:2611.20590",
       "reason": "Electro-optic modulator using a PCB as an experimental hardware carrier rather than PCB design automation."
+    },
+    {
+      "id": "arxiv:2612.08277",
+      "reason": "Runaway Rectangle Escape cites PCB routing as motivation but studies the abstract parameterized problem without a board-specific method or evaluation."
+    },
+    {
+      "id": "arxiv:2612.16526",
+      "reason": "The study evaluates bonding materials for silicon tracker modules. The PCB appears as a component that the bonding layer could partly replace."
+    },
+    {
+      "id": "doi:10.21203/rs.3.rs-10654024/v1",
+      "reason": "KimiFusion-YOLO modifies the detector on the existing PKU-PCB benchmark without a distinct board inspection task or dataset in the abstract."
     }
   ]
 }

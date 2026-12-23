@@ -2,7 +2,7 @@
 
 [Back to README](../../README.md) · [Catalog table](#catalog) · [Paper cards](#paper-cards)
 
-22 papers are assigned to this primary topic; 28 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
+23 papers are assigned to this primary topic; 32 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
 
 ## Catalog
 
@@ -14,15 +14,16 @@
 | 2026 | [From Natural Language to Real Schematics: An Automated Workflow for Power Electronics Schematic Synthesis](#from-natural-language-to-real-schematics-an-automated-workflow-for-power-electronics-schematic-synthesis) | arXiv preprint arXiv:2610.38201 | not found | abstract |
 | 2026 | [From Prompt to Prototype: Towards a Frontier LLM Driven RF Engineering Workflow](#from-prompt-to-prototype-towards-a-frontier-llm-driven-rf-engineering-workflow) | arXiv | not found | abstract |
 | 2026 | [JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own](#jarvis-an-agent-that-designs-builds-and-tests-circuit-boards-on-its-own) | arXiv preprint arXiv:2611.26503 | not found | abstract |
-| 2026 | [OmniSch: A Multimodal PCB Schematic Benchmark For Structured Diagram Visual Reasoning](#omnisch-a-multimodal-pcb-schematic-benchmark-for-structured-diagram-visual-reasoning) | arXiv | not found | project-page |
+| 2026 | [OmniSch: A Multimodal PCB Schematic Benchmark for Structured Diagram Visual Reasoning](#omnisch-a-multimodal-pcb-schematic-benchmark-for-structured-diagram-visual-reasoning) | Computer Vision – ECCV 2026 | not found | project-page |
 | 2026 | [PCB-Migrator: Automated PCB PnR Migration](#pcb-migrator-automated-pcb-pnr-migration) | Design, Automation and Test in Europe · **DATE** | not found | abstract |
 | 2026 | [PCB-QA: A Task-Specific Question Answering Framework for Text-Centric Chip Datasheet Queries in PCB Design](#pcb-qa-a-task-specific-question-answering-framework-for-text-centric-chip-datasheet-queries-in-pcb-design) | ACM Transactions on Design Automation of Electronic Systems | not found | abstract |
 | 2026 | [pcbGPT: Automatic PCB Schematic Synthesis from Natural Language Requirements](#pcbgpt-automatic-pcb-schematic-synthesis-from-natural-language-requirements) | arXiv | not found | full-text |
-| 2026 | [PCBSchemaGen: Reward-Guided LLM Code Synthesis for Printed Circuit Boards (PCB) Schematic Design with Structured Verification](#pcbschemagen-reward-guided-llm-code-synthesis-for-printed-circuit-boards-pcb-schematic-design-with-structured-verification) | arXiv | open | project-page |
+| 2026 | [PCBSchemaGen: Reward-Guided LLM Code Synthesis for Printed Circuit Boards (PCB) Schematic Design with Structured Verification](#pcbschemagen-reward-guided-llm-code-synthesis-for-printed-circuit-boards-pcb-schematic-design-with-structured-verification) | NeurIPS 2026 | open | project-page |
 | 2026 | [PRISM: An open-source desktop workflow for semi-automatic PCB connectivity and schematic reconstruction from double-sided board images](#prism-an-open-source-desktop-workflow-for-semi-automatic-pcb-connectivity-and-schematic-reconstruction-from-double-sided-board-images) | SoftwareX | not reported | metadata-only |
 | 2026 | [SchGen: PCB Schematic Generation with Semantic-Grounded Code Representations](#schgen-pcb-schematic-generation-with-semantic-grounded-code-representations) | arXiv | open | project-page |
 | 2026 | [Smart-PCLib: A LLM-based Multi-Agent Framework for Automated PCB Component Library Generation](#smart-pclib-a-llm-based-multi-agent-framework-for-automated-pcb-component-library-generation) | Design, Automation and Test in Europe · **DATE** | not found | abstract |
 | 2026 | [Symbol and Footprint Database for Electronic Components by Agentic Recognition and Generation](#symbol-and-footprint-database-for-electronic-components-by-agentic-recognition-and-generation) | arXiv | not found | abstract |
+| 2026 | [TopoScope: A Graph-Scoped LLM Agent for Printed Circuit Board Schematic Design](#toposcope-a-graph-scoped-llm-agent-for-printed-circuit-board-schematic-design) | NeurIPS 2026 | open | abstract |
 | 2025 | [PCBSmith: An Effective Schematic Generator for Testing PCB Design Tool Chain](#pcbsmith-an-effective-schematic-generator-for-testing-pcb-design-tool-chain) | IEEE Transactions on Reliability | not found | abstract |
 | 2024 | [AEM-PCB Reverser: Circuit Schematic Generation in PCB Reverse Engineering Using Reinforcement Learning Based on Aesthetic Evaluation Metric](#aem-pcb-reverser-circuit-schematic-generation-in-pcb-reverse-engineering-using-reinforcement-learning-based-on-aesthetic-evaluation-metric) | IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems | not found | abstract |
 | 2024 | [Impact of Line Length and Component Selection on RF Performance for a PCB-based Ferromagnetic Nonlinear Transmission Line](#impact-of-line-length-and-component-selection-on-rf-performance-for-a-pcb-based-ferromagnetic-nonlinear-transmission-line) | IEEE International Power Modulator and High Voltage Conference | not found | metadata-only |
@@ -105,9 +106,9 @@
 - **Baselines:** `not_reported_in_accessible_source`: The abstract does not report named baseline systems.
 - **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
-### OmniSch: A Multimodal PCB Schematic Benchmark For Structured Diagram Visual Reasoning
+### OmniSch: A Multimodal PCB Schematic Benchmark for Structured Diagram Visual Reasoning
 
-- **Metadata:** 2026 · arXiv · Taiting Lu, Kaiyuan Lin, Yuxin Tian, Yubo Wang, Muchuan Wang, Mahanth Gowda · [paper](https://arxiv.org/abs/2604.00270)
+- **Metadata:** 2026 · Computer Vision – ECCV 2026 · Taiting Lu, Kaiyuan Lin, Yuxin Tian, Yubo Wang, Muchuan Wang, Sharique Khatri, Akshit Kartik, Yixi Wang, et al. · [paper](https://doi.org/10.1007/978-3-032-37044-0_38)
 - **Scope and topics:** `pcb-core` · `schematic-design`, `benchmarks-tools`, `ai-eda`
 - **Code:** not_found: The project page publishes a data download, but no complete code repository was verified.
 - **Dataset or data source:** [open](https://omnisch.com/): [OmniSch](https://omnisch.com/)
@@ -115,7 +116,7 @@
 - **Problem addressed:** `reported`: Establishes unified tasks and an annotated benchmark for structured visual reasoning over real PCB schematics.
 - **Final evaluation:** `reported`: Tests symbol, pin, and text recognition, net graphs, and agent tasks separately, using an 80/10/10 split to evaluate classical pipelines. Metrics: F1, IoU, graph edit distance, Kendall tau, pass rate.
 - **Baselines:** `named`: YOLO11, PaddleOCR, GPT-5.2, GPT-5-mini, Claude Sonnet 4.6, Gemini, Qwen, human engineers
-- **Evidence boundary:** `project-page`; checked on 2026-08-11.
+- **Evidence boundary:** `project-page`; checked on 2026-12-23.
 
 ### PCB-Migrator: Automated PCB PnR Migration
 
@@ -155,15 +156,15 @@
 
 ### PCBSchemaGen: Reward-Guided LLM Code Synthesis for Printed Circuit Boards (PCB) Schematic Design with Structured Verification
 
-- **Metadata:** 2026 · arXiv · Huanghaohe Zou, Peng Han, Emad Nazerian, Mafu Zhang, Zhicheng Guo, Alex Q. Huang · [paper](https://arxiv.org/abs/2602.00510)
+- **Metadata:** 2026 · NeurIPS 2026 · Huanghaohe Zou, Peng Han, Emad Nazerian, Mafu Zhang, Zhicheng Guo, Alex Huang · [paper](https://neurips.cc/virtual/2026/poster/149018)
 - **Scope and topics:** `pcb-core` · `schematic-design`, `benchmarks-tools`, `ai-eda`
 - **Code:** [open](https://github.com/HZou9/PCBSchemaGen_v2): The MIT repository contains benchmarks, a knowledge graph, validators, and configuration.
-- **Dataset or data source:** [open](https://github.com/HZou9/PCBSchemaGen_v2): [PCBBench](https://github.com/HZou9/PCBSchemaGen_v2), [Open-Schematics-Eval](https://github.com/HZou9/PCBSchemaGen_v2)
+- **Dataset or data source:** [open](https://huggingface.co/datasets/Hzou9/PCBSchemaGen-Benchmarks): [PCBBench](https://huggingface.co/datasets/Hzou9/PCBSchemaGen-Benchmarks), [Open-Schematics-Eval](https://huggingface.co/datasets/Hzou9/PCBSchemaGen-Benchmarks)
 - **Application scenario:** Generates PCB schematics from natural-language requirements and repairs them with a datasheet knowledge graph and deterministic validators.
 - **Problem addressed:** `reported`: Generates verifiable, editable PCB schematics without training a dedicated large model.
-- **Final evaluation:** `reported`: Five-layer structural validation; Gemma-4-31B passes 81.3% on average and is tested on held-out public schematics. Metrics: pass rate.
-- **Baselines:** `named`: Circuitron-style prompting
-- **Evidence boundary:** `project-page`; checked on 2026-08-11.
+- **Final evaluation:** `reported_in_abstract`: Gemma-4-31B passed 81.3% of PCBBench tasks. Removing the schema reduced the pass rate to 26.8%, and binary feedback reduced it to 57.7%. Metrics: PCBBench pass rate.
+- **Baselines:** `named_in_abstract`: schema removal, binary feedback, Circuitron-style prompting
+- **Evidence boundary:** `project-page`; checked on 2026-12-23.
 
 ### PRISM: An open-source desktop workflow for semi-automatic PCB connectivity and schematic reconstruction from double-sided board images
 
@@ -212,6 +213,18 @@
 - **Final evaluation:** `reported_in_abstract`: The abstract reports 86% symbol-generation accuracy and 80% footprint-generation accuracy. Metrics: accuracy.
 - **Baselines:** `not_reported_in_accessible_source`: The accessible metadata or abstract does not list a baseline.
 - **Evidence boundary:** `abstract`; checked on 2026-09-08.
+
+### TopoScope: A Graph-Scoped LLM Agent for Printed Circuit Board Schematic Design
+
+- **Metadata:** 2026 · NeurIPS 2026 · Jiale Guo, Shiji Tong, Weihao Li, Yu Wu, Boxian Lin, Mengji Shi · [paper](https://neurips.cc/virtual/2026/poster/150854)
+- **Scope and topics:** `pcb-core` · `schematic-design`, `ai-eda`, `benchmarks-tools`
+- **Code:** [open](https://github.com/idokira/TopoScope): The authors provide the implementation and evaluation tools in their public repository.
+- **Dataset or data source:** [open](https://github.com/idokira/TopoScope): [TopoScope](https://github.com/idokira/TopoScope)
+- **Application scenario:** LLM generation of PCB schematics containing multiple integrated circuits.
+- **Problem addressed:** `reported_in_abstract`: TopoScope limits each wiring decision to relevant graph context and checks datasheet constraints during generation.
+- **Final evaluation:** `reported_in_abstract`: Across seven language models, the authors report improved functional correctness and fewer invalid graph references on schematic generation tasks. Metrics: functional correctness, invalid graph references.
+- **Baselines:** `reported_but_unnamed_in_abstract`: The abstract describes knowledge-provided baselines without naming individual systems.
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
 
 ### PCBSmith: An Effective Schematic Generator for Testing PCB Design Tool Chain
 

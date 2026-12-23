@@ -3,59 +3,59 @@
 <text x="500.0" y="38" text-anchor="middle" fill="#f0f6fc" font-family="sans-serif" font-size="22">pcb-core: keyword document frequency</text>
 <text x="228" y="90" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">routing</text>
 <rect x="240" y="75" width="710.0" height="20" rx="3" fill="#58a6ff"/>
-<text x="958.0" y="90" fill="#f0f6fc" font-family="sans-serif" font-size="14">75</text>
+<text x="958.0" y="90" fill="#f0f6fc" font-family="sans-serif" font-size="14">78</text>
 <text x="228" y="124" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">placement</text>
-<rect x="240" y="109" width="416.5" height="20" rx="3" fill="#58a6ff"/>
-<text x="664.5" y="124" fill="#f0f6fc" font-family="sans-serif" font-size="14">44</text>
+<rect x="240" y="109" width="427.8" height="20" rx="3" fill="#58a6ff"/>
+<text x="675.8" y="124" fill="#f0f6fc" font-family="sans-serif" font-size="14">47</text>
 <text x="228" y="158" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">testing-inspection</text>
-<rect x="240" y="143" width="397.6" height="20" rx="3" fill="#58a6ff"/>
-<text x="645.6" y="158" fill="#f0f6fc" font-family="sans-serif" font-size="14">42</text>
+<rect x="240" y="143" width="427.8" height="20" rx="3" fill="#58a6ff"/>
+<text x="675.8" y="158" fill="#f0f6fc" font-family="sans-serif" font-size="14">47</text>
 <text x="228" y="192" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">optimization</text>
-<rect x="240" y="177" width="378.7" height="20" rx="3" fill="#58a6ff"/>
-<text x="626.7" y="192" fill="#f0f6fc" font-family="sans-serif" font-size="14">40</text>
+<rect x="240" y="177" width="382.3" height="20" rx="3" fill="#58a6ff"/>
+<text x="630.3" y="192" fill="#f0f6fc" font-family="sans-serif" font-size="14">42</text>
 <text x="228" y="226" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">manufacturing</text>
-<rect x="240" y="211" width="321.9" height="20" rx="3" fill="#58a6ff"/>
-<text x="569.9" y="226" fill="#f0f6fc" font-family="sans-serif" font-size="14">34</text>
+<rect x="240" y="211" width="364.1" height="20" rx="3" fill="#58a6ff"/>
+<text x="612.1" y="226" fill="#f0f6fc" font-family="sans-serif" font-size="14">40</text>
 <text x="228" y="260" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">reliability</text>
-<rect x="240" y="245" width="255.6" height="20" rx="3" fill="#58a6ff"/>
-<text x="503.6" y="260" fill="#f0f6fc" font-family="sans-serif" font-size="14">27</text>
+<rect x="240" y="245" width="254.9" height="20" rx="3" fill="#58a6ff"/>
+<text x="502.9" y="260" fill="#f0f6fc" font-family="sans-serif" font-size="14">28</text>
 <text x="228" y="294" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">thermal</text>
-<rect x="240" y="279" width="217.7" height="20" rx="3" fill="#58a6ff"/>
-<text x="465.7" y="294" fill="#f0f6fc" font-family="sans-serif" font-size="14">23</text>
-<text x="228" y="328" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">signal-integrity</text>
-<rect x="240" y="313" width="189.3" height="20" rx="3" fill="#58a6ff"/>
-<text x="437.3" y="328" fill="#f0f6fc" font-family="sans-serif" font-size="14">20</text>
-<text x="228" y="362" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">co-design</text>
-<rect x="240" y="347" width="189.3" height="20" rx="3" fill="#58a6ff"/>
-<text x="437.3" y="362" fill="#f0f6fc" font-family="sans-serif" font-size="14">20</text>
-<text x="228" y="396" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">llm-agent</text>
-<rect x="240" y="381" width="170.4" height="20" rx="3" fill="#58a6ff"/>
-<text x="418.4" y="396" fill="#f0f6fc" font-family="sans-serif" font-size="14">18</text>
+<rect x="240" y="279" width="245.8" height="20" rx="3" fill="#58a6ff"/>
+<text x="493.8" y="294" fill="#f0f6fc" font-family="sans-serif" font-size="14">27</text>
+<text x="228" y="328" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">co-design</text>
+<rect x="240" y="313" width="191.2" height="20" rx="3" fill="#58a6ff"/>
+<text x="439.2" y="328" fill="#f0f6fc" font-family="sans-serif" font-size="14">21</text>
+<text x="228" y="362" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">llm-agent</text>
+<rect x="240" y="347" width="182.1" height="20" rx="3" fill="#58a6ff"/>
+<text x="430.1" y="362" fill="#f0f6fc" font-family="sans-serif" font-size="14">20</text>
+<text x="228" y="396" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">signal-integrity</text>
+<rect x="240" y="381" width="182.1" height="20" rx="3" fill="#58a6ff"/>
+<text x="430.1" y="396" fill="#f0f6fc" font-family="sans-serif" font-size="14">20</text>
 <text x="228" y="430" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">open-source</text>
-<rect x="240" y="415" width="142.0" height="20" rx="3" fill="#58a6ff"/>
-<text x="390.0" y="430" fill="#f0f6fc" font-family="sans-serif" font-size="14">15</text>
+<rect x="240" y="415" width="163.8" height="20" rx="3" fill="#58a6ff"/>
+<text x="411.8" y="430" fill="#f0f6fc" font-family="sans-serif" font-size="14">18</text>
 <text x="228" y="464" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">benchmark-dataset</text>
-<rect x="240" y="449" width="132.5" height="20" rx="3" fill="#58a6ff"/>
-<text x="380.5" y="464" fill="#f0f6fc" font-family="sans-serif" font-size="14">14</text>
+<rect x="240" y="449" width="127.4" height="20" rx="3" fill="#58a6ff"/>
+<text x="375.4" y="464" fill="#f0f6fc" font-family="sans-serif" font-size="14">14</text>
 <text x="228" y="498" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">emc-emi</text>
-<rect x="240" y="483" width="94.7" height="20" rx="3" fill="#58a6ff"/>
-<text x="342.7" y="498" fill="#f0f6fc" font-family="sans-serif" font-size="14">10</text>
+<rect x="240" y="483" width="91.0" height="20" rx="3" fill="#58a6ff"/>
+<text x="339.0" y="498" fill="#f0f6fc" font-family="sans-serif" font-size="14">10</text>
 <text x="228" y="532" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">reinforcement-learning</text>
-<rect x="240" y="517" width="75.7" height="20" rx="3" fill="#58a6ff"/>
-<text x="323.7" y="532" fill="#f0f6fc" font-family="sans-serif" font-size="14">8</text>
+<rect x="240" y="517" width="72.8" height="20" rx="3" fill="#58a6ff"/>
+<text x="320.8" y="532" fill="#f0f6fc" font-family="sans-serif" font-size="14">8</text>
 <text x="228" y="566" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">machine-learning</text>
-<rect x="240" y="551" width="75.7" height="20" rx="3" fill="#58a6ff"/>
-<text x="323.7" y="566" fill="#f0f6fc" font-family="sans-serif" font-size="14">8</text>
+<rect x="240" y="551" width="72.8" height="20" rx="3" fill="#58a6ff"/>
+<text x="320.8" y="566" fill="#f0f6fc" font-family="sans-serif" font-size="14">8</text>
 <text x="228" y="600" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">deep-learning</text>
-<rect x="240" y="585" width="56.8" height="20" rx="3" fill="#58a6ff"/>
-<text x="304.8" y="600" fill="#f0f6fc" font-family="sans-serif" font-size="14">6</text>
+<rect x="240" y="585" width="54.6" height="20" rx="3" fill="#58a6ff"/>
+<text x="302.6" y="600" fill="#f0f6fc" font-family="sans-serif" font-size="14">6</text>
 <text x="228" y="634" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">power-integrity</text>
-<rect x="240" y="619" width="37.9" height="20" rx="3" fill="#58a6ff"/>
-<text x="285.9" y="634" fill="#f0f6fc" font-family="sans-serif" font-size="14">4</text>
+<rect x="240" y="619" width="36.4" height="20" rx="3" fill="#58a6ff"/>
+<text x="284.4" y="634" fill="#f0f6fc" font-family="sans-serif" font-size="14">4</text>
 <text x="228" y="668" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">transformer</text>
-<rect x="240" y="653" width="28.4" height="20" rx="3" fill="#58a6ff"/>
-<text x="276.4" y="668" fill="#f0f6fc" font-family="sans-serif" font-size="14">3</text>
+<rect x="240" y="653" width="27.3" height="20" rx="3" fill="#58a6ff"/>
+<text x="275.3" y="668" fill="#f0f6fc" font-family="sans-serif" font-size="14">3</text>
 <text x="228" y="702" text-anchor="end" fill="#c9d1d9" font-family="sans-serif" font-size="14">graph-learning</text>
-<rect x="240" y="687" width="18.9" height="20" rx="3" fill="#58a6ff"/>
-<text x="266.9" y="702" fill="#f0f6fc" font-family="sans-serif" font-size="14">2</text>
+<rect x="240" y="687" width="18.2" height="20" rx="3" fill="#58a6ff"/>
+<text x="266.2" y="702" fill="#f0f6fc" font-family="sans-serif" font-size="14">2</text>
 </svg>

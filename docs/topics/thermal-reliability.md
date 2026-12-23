@@ -2,22 +2,25 @@
 
 [Back to README](../../README.md) · [Catalog table](#catalog) · [Paper cards](#paper-cards)
 
-30 papers are assigned to this primary topic; 48 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
+33 papers are assigned to this primary topic; 52 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
 
 ## Catalog
 
 | Year | Paper | Venue | Code | Evidence |
 |---:|---|---|---|---|
+| 2026 | [A Data-Efficient Physics-Informed Reduced Order Thermal Model for an Electronic Control Unit of an Electromechanical Brake System](#a-data-efficient-physics-informed-reduced-order-thermal-model-for-an-electronic-control-unit-of-an-electromechanical-brake-system) | arXiv preprint arXiv:2612.15553 | not found | abstract |
 | 2026 | [Analytical Thermal Modeling and Arrangement Optimization Design Method for Hybrid Capacitor Banks Considering Thermal Transient and PCB Mounting Modes](#analytical-thermal-modeling-and-arrangement-optimization-design-method-for-hybrid-capacitor-banks-considering-thermal-transient-and-pcb-mounting-modes) | IEEE transactions on power electronics | not found | abstract |
 | 2026 | [CNN-Based Prediction of Thermo-Mechanical Properties of PCB and Interposer Conductive Layers with WGAN-Augmented Data](#cnn-based-prediction-of-thermo-mechanical-properties-of-pcb-and-interposer-conductive-layers-with-wgan-augmented-data) | International Conference on Thermal, Mechanical and Multi-Physics Simulation and Experiments in Micro-Electronics and Micro-Systems | not found | abstract |
 | 2026 | [Deep learning for predicting partition-level homogenized properties for printed circuit board thermo-mechanical simulation: Edge-density-guided training-set design and cyclic training](#deep-learning-for-predicting-partition-level-homogenized-properties-for-printed-circuit-board-thermo-mechanical-simulation-edge-density-guided-training-set-design-and-cyclic-training) | Engineering Applications of Artificial Intelligence | not reported | metadata-only |
 | 2026 | [Design and Simulation-Based Validation of an Embedded Acquisition Architecture for In Situ PCB Integrity Monitoring in Biomedical Devices](#design-and-simulation-based-validation-of-an-embedded-acquisition-architecture-for-in-situ-pcb-integrity-monitoring-in-biomedical-devices) | Electronics | not found | abstract |
 | 2026 | [Design and Thermal Optimization of a PCB-Embedded SiC Half-Bridge Power Module](#design-and-thermal-optimization-of-a-pcb-embedded-sic-half-bridge-power-module) | IEEE International Conference on DC Microgrids | not found | abstract |
+| 2026 | [High-Voltage Endurance Tests for PCB-Based Capacitor Burn-Through Monitors](#high-voltage-endurance-tests-for-pcb-based-capacitor-burn-through-monitors) | arXiv preprint arXiv:2612.23405 | not found | abstract |
 | 2026 | [Humidity-driven corrosion effects on PCB design analysed using a digital twin approach](#humidity-driven-corrosion-effects-on-pcb-design-analysed-using-a-digital-twin-approach) | Corrosion Engineering, Science and Technology | not found | abstract |
 | 2026 | [Integration of a Hybrid POD-CGaNet Model and NSGA-II for Efficient PCB Thermal Analysis and Multiobjective Heatsink Optimization](#integration-of-a-hybrid-pod-cganet-model-and-nsga-ii-for-efficient-pcb-thermal-analysis-and-multiobjective-heatsink-optimization) | IEEE Transactions on Power Electronics | not reported | metadata-only |
 | 2026 | [Multi-Stress Reliability Assessment of High-Temperature Printed Circuit Board Assemblies for Downhole Electronics](#multi-stress-reliability-assessment-of-high-temperature-printed-circuit-board-assemblies-for-downhole-electronics) | IEEE Transactions on Components, Packaging and Manufacturing Technology | not found | abstract |
 | 2026 | [PCB Vibration Co-Design: Sensitivity of Steinberg Fatigue Screening to PCB Component Modeling Fidelity in Base-Excited Vibration](#pcb-vibration-co-design-sensitivity-of-steinberg-fatigue-screening-to-pcb-component-modeling-fidelity-in-base-excited-vibration) | 55th International Conference on Environmental Systems | not found | abstract |
 | 2026 | [Thermal Analysis of Component Placement in High-Power Electronics and LED Boards](#thermal-analysis-of-component-placement-in-high-power-electronics-and-led-boards) | Power Electronic Devices and Components | not found | full-text |
+| 2026 | [Thermal Design and Multi-Parameter Optimization of a Compact Radio-Frequency Printed Circuit Board](#thermal-design-and-multi-parameter-optimization-of-a-compact-radio-frequency-printed-circuit-board) | Micromachines | not found | abstract |
 | 2026 | [Thermal Management and Experimental Validation of a Copper-Inlay PCB for SiC MOSFETs in High-Power EV Fast Chargers](#thermal-management-and-experimental-validation-of-a-copper-inlay-pcb-for-sic-mosfets-in-high-power-ev-fast-chargers) | IEEE Open Journal of Power Electronics | not found | full-text |
 | 2026 | [Trace-Based Thermo-Mechanical Warpage Analysis of Multilayer PCB Substrates and Sensitivity Study on Support Conditions](#trace-based-thermo-mechanical-warpage-analysis-of-multilayer-pcb-substrates-and-sensitivity-study-on-support-conditions) | Korean Journal of Computational Design and Engineering | not found | metadata-only |
 | 2026 | [Warpage Prediction of PCB in Multi-Laminating Processes Considering Cure Shrinkage and Anisotropic Visco-Elastic Properties of Prepreg Core](#warpage-prediction-of-pcb-in-multi-laminating-processes-considering-cure-shrinkage-and-anisotropic-visco-elastic-properties-of-prepreg-core) | 2026 IEEE 76th Electronic Components and Technology Conference (ECTC) · **ECTC** | not reported | metadata-only |
@@ -40,6 +43,18 @@
 | 2000 | [Predicted Fundamental Vibration Frequency of a Heavy Electronic Component Mounted on a Printed Circuit Board](#predicted-fundamental-vibration-frequency-of-a-heavy-electronic-component-mounted-on-a-printed-circuit-board) | Journal of Electronic Packaging | not found | abstract |
 
 ## Paper cards
+
+### A Data-Efficient Physics-Informed Reduced Order Thermal Model for an Electronic Control Unit of an Electromechanical Brake System
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2612.15553 · Neelakantan Padmanabhan, John Neely · [paper](https://arxiv.org/abs/2612.15553)
+- **Scope and topics:** `pcb-core` · `thermal-reliability`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `reported_in_abstract`: The study uses transient measurements from a brake electronic control unit.
+- **Application scenario:** Transient thermal analysis of the board assembly and inverter in an electromechanical brake controller.
+- **Problem addressed:** `reported_in_abstract`: Fits a reduced thermal model to noisy measured inputs and temperature traces.
+- **Final evaluation:** `reported_in_abstract`: Mean absolute percentage errors were below 6.1% on measured test data. Predictions for new operating profiles took on the order of seconds. Metrics: mean absolute percentage error, prediction time.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not identify a baseline.
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
 
 ### Analytical Thermal Modeling and Arrangement Optimization Design Method for Hybrid Capacitor Banks Considering Thermal Transient and PCB Mounting Modes
 
@@ -101,6 +116,18 @@
 - **Baselines:** `not_reported_in_accessible_source`: The accessible metadata or abstract does not list a baseline.
 - **Evidence boundary:** `abstract`; checked on 2026-08-11.
 
+### High-Voltage Endurance Tests for PCB-Based Capacitor Burn-Through Monitors
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2612.23405 · Willem Langeveld, Alyssa Prinz, Rebecca Armenta, John Dusatko, Eliazar Ortiz · [paper](https://arxiv.org/abs/2612.23405)
+- **Scope and topics:** `pcb-core` · `thermal-reliability`, `testing-inspection`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `reported_in_abstract`: Accelerated life tests cover 32 boards from four manufacturers.
+- **Application scenario:** Dielectric reliability of ten-layer PCB capacitors used in high-voltage beam monitors.
+- **Problem addressed:** `reported_in_abstract`: Distinguishes early dielectric failures from wear-out to determine a burn-in screen.
+- **Final evaluation:** `reported_in_abstract`: Three units failed early. The authors estimate a 30.5-year time to 0.1% failure conditional on screening the early-failure population. Metrics: time to failure, B0.1 life, B1 life.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not identify a baseline.
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
+
 ### Humidity-driven corrosion effects on PCB design analysed using a digital twin approach
 
 - **Metadata:** 2026 · Corrosion Engineering, Science and Technology · Anish Rao Lakkaraju, Sajjad Bahrebar, Rajan Ambat · [paper](https://doi.org/10.1177/1478422x261484058)
@@ -160,6 +187,18 @@
 - **Final evaluation:** `reported`: Compares temperature fields for three placements; the optimized placement has a peak temperature of about 121 C. Metrics: maximum temperature, temperature distribution.
 - **Baselines:** `named`: two alternative component layouts
 - **Evidence boundary:** `full-text`; checked on 2026-08-11.
+
+### Thermal Design and Multi-Parameter Optimization of a Compact Radio-Frequency Printed Circuit Board
+
+- **Metadata:** 2026 · Micromachines · Yurui Pu, Wenqiang Dang, Huan Yang, Limin Zhao, Pengjian Wang, Jianqiang Zhang, Xiangbin Li, Yuxiang Zhao, et al. · [paper](https://doi.org/10.3390/mi17121419)
+- **Scope and topics:** `pcb-core` · `thermal-reliability`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `reported_in_abstract`: Infrared measurements and Icepak simulations of a 33 dBm transmitter PCB.
+- **Application scenario:** Heat spreading on compact RF transmitter boards.
+- **Problem addressed:** `reported_in_abstract`: Optimizes copper thickness and thermal-via geometry jointly using a calibrated response surface.
+- **Final evaluation:** `reported_in_abstract`: The baseline simulation differed from the measured peak temperature by 2.86%. A separate simulation of the optimized board predicted an 18.84 °C reduction from baseline. Metrics: peak temperature, relative error.
+- **Baselines:** `named_in_abstract`: baseline Icepak simulation
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
 
 ### Thermal Management and Experimental Validation of a Copper-Inlay PCB for SiC MOSFETs in High-Power EV Fast Chargers
 

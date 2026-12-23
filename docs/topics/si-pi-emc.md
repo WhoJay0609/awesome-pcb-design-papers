@@ -2,18 +2,21 @@
 
 [Back to README](../../README.md) · [Catalog table](#catalog) · [Paper cards](#paper-cards)
 
-72 papers are assigned to this primary topic; 96 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
+75 papers are assigned to this primary topic; 100 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
 
 ## Catalog
 
 | Year | Paper | Venue | Code | Evidence |
 |---:|---|---|---|---|
+| 2026 | [A Fast Multiport Parasitic Extraction Method for Printed Circuit Boards in Power Converters](#a-fast-multiport-parasitic-extraction-method-for-printed-circuit-boards-in-power-converters) | arXiv preprint arXiv:2612.32981 | not found | abstract |
+| 2026 | [A Foundation Model for Time-Harmonic Electromagnetic Behavior](#a-foundation-model-for-time-harmonic-electromagnetic-behavior) | arXiv preprint arXiv:2612.31575 | not found | abstract |
 | 2026 | [Buffer-Parameterized Machine Learning Surrogate Models for Cross-Technology Signal Integrity Analysis and Optimization](#buffer-parameterized-machine-learning-surrogate-models-for-cross-technology-signal-integrity-analysis-and-optimization) | arXiv preprint arXiv:2605.18170 | not found | abstract |
 | 2026 | [Complete Flow for PCB Design Consideration and Power/Signal Integrity Analysis Based on Broadband Model of Parasitic Elements](#complete-flow-for-pcb-design-consideration-and-powersignal-integrity-analysis-based-on-broadband-model-of-parasitic-elements) | International Journal of Circuit Theory and Applications 54(2) | not found | full-text |
 | 2026 | [Introduction to High-Speed LVDS Twisted Pair Transmission Across PCB and Chiplet RDL Interfaces](#introduction-to-high-speed-lvds-twisted-pair-transmission-across-pcb-and-chiplet-rdl-interfaces) | 2026 IEEE 76th Electronic Components and Technology Conference (ECTC) · **ECTC** | not reported | metadata-only |
 | 2026 | [Measurement-Calibrated PCB Material Modeling for Millimeter-Wave Signal Integrity](#measurement-calibrated-pcb-material-modeling-for-millimeter-wave-signal-integrity) | IEEE SPI 2026 | not found | metadata-only |
 | 2026 | [ML-Based Surrogate Modeling of Capacitance Matrices in Multiconductor PCB Interconnects](#ml-based-surrogate-modeling-of-capacitance-matrices-in-multiconductor-pcb-interconnects) | IEEE SPI 2026 | not found | metadata-only |
 | 2026 | [Optimization of high-speed link PCB design based on signal integrity simulation](#optimization-of-high-speed-link-pcb-design-based-on-signal-integrity-simulation) | International Conference on Electronic Devices and Intelligent Control | not found | abstract |
+| 2026 | [PRACTICAL ASPECTS OF APPLYING DESIGN RULE CHECK (DRC) IN MODERN CAD SYSTEMS TO ENHANCE THE NOISE IMMUNITY OF MULTILAYER PRINTED CIRCUIT BOARDS](#practical-aspects-of-applying-design-rule-check-drc-in-modern-cad-systems-to-enhance-the-noise-immunity-of-multilayer-printed-circuit-boards) | PROBLEM ISSUES AND PROSPECTS OF MODELING SYSTEMS AND PROCESSES : Materials of the All-Russian Scientific and Practical Conference, Voronezh, October 1, 2026 | not found | abstract |
 | 2026 | [Simulator-Refined Diffusion for Radio-Frequency Inverse Design](#simulator-refined-diffusion-for-radio-frequency-inverse-design) | arXiv preprint arXiv:2609.38363 | not found | abstract |
 | 2025 | [A Comprehensive Study of Signal Integrity Challenges and Solutions in High-Speed PCB Design](#a-comprehensive-study-of-signal-integrity-challenges-and-solutions-in-high-speed-pcb-design) | TechRxiv | not found | abstract |
 | 2025 | [Design Strategies for Skew Compensation in Highspeed PCB Strip Line Interconnects](#design-strategies-for-skew-compensation-in-highspeed-pcb-strip-line-interconnects) | IEEE EMC+SIPI 2025 | not found | abstract |
@@ -82,6 +85,30 @@
 | 1993 | [Evaluation of ground inductance in printed circuit boards](#evaluation-of-ground-inductance-in-printed-circuit-boards) | Proceedings of IEEE Electrical Performance of Electronic Packaging · **EPEPS** | not reported | metadata-only |
 
 ## Paper cards
+
+### A Fast Multiport Parasitic Extraction Method for Printed Circuit Boards in Power Converters
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2612.32981 · Ran Ou, Huan Chen, Bowen Su, Zengyang Liu, Jiahua Ying, Kai Sun · [paper](https://arxiv.org/abs/2612.32981)
+- **Scope and topics:** `pcb-core` · `si-pi-emc`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `reported_in_abstract`: Nine board configurations, including two held out, and 136 capacitor busbar layouts.
+- **Application scenario:** Parasitic extraction for power converter board layouts.
+- **Problem addressed:** `reported_in_abstract`: Accelerates multiport resistance and inductance sweeps using a shared reduced basis and residual-guided refinement.
+- **Final evaluation:** `reported_in_abstract`: Eight of nine board sweeps took under a second. Peak discrepancies against FastHenry were 2.19% for resistance and 3.94% for inductance. Metrics: runtime, speedup, relative Frobenius discrepancy.
+- **Baselines:** `named_in_abstract`: FastHenry Arnoldi, full-order PEEC
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
+
+### A Foundation Model for Time-Harmonic Electromagnetic Behavior
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2612.31575 · Christopher M. Bryant, Hao Liu, Nathan Mirman, Tommaso Dreossi, Roberto Riganti, Noah Kessler, Ruichen Zhao, Michael Frei · [paper](https://arxiv.org/abs/2612.31575)
+- **Scope and topics:** `pcb-core` · `si-pi-emc`, `benchmarks-tools`, `ai-eda`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** [open](https://huggingface.co/datasets/ArenaPhysica/EMVal): [EMVal](https://huggingface.co/datasets/ArenaPhysica/EMVal)
+- **Application scenario:** Electromagnetic simulation of PCB and package geometries.
+- **Problem addressed:** `reported_in_abstract`: Predicts vector fields and scattering parameters together across previously unseen geometries.
+- **Final evaluation:** `reported_in_abstract`: The corpus spans 25 geometry families and about 250,000 simulations. Joint supervision reduced error on unfamiliar geometries while preserving similar scattering accuracy on familiar ones. Metrics: field error, S-parameter error.
+- **Baselines:** `named_in_abstract`: S-parameter-only supervision
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
 
 ### Buffer-Parameterized Machine Learning Surrogate Models for Cross-Technology Signal Integrity Analysis and Optimization
 
@@ -154,6 +181,18 @@
 - **Final evaluation:** `reported_in_abstract`: The abstract reports an experiment or evaluation; the metric field lists only items explicitly mentioned in the abstract. Metrics: not explicitly listed in the accessible sources.
 - **Baselines:** `not_reported_in_accessible_source`: The accessible metadata or abstract does not list a baseline.
 - **Evidence boundary:** `abstract`; checked on 2026-08-11.
+
+### PRACTICAL ASPECTS OF APPLYING DESIGN RULE CHECK (DRC) IN MODERN CAD SYSTEMS TO ENHANCE THE NOISE IMMUNITY OF MULTILAYER PRINTED CIRCUIT BOARDS
+
+- **Metadata:** 2026 · PROBLEM ISSUES AND PROSPECTS OF MODELING SYSTEMS AND PROCESSES : Materials of the All-Russian Scientific and Practical Conference, Voronezh, October 1, 2026 · S. Dudnik, D. Sedykh · [paper](https://doi.org/10.58168/msp2026_423-426)
+- **Scope and topics:** `pcb-core` · `si-pi-emc`, `routing`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `not_reported_in_accessible_source`: The abstract does not identify test boards or a dataset.
+- **Application scenario:** Rule configuration for multilayer board routing.
+- **Problem addressed:** `reported_in_abstract`: Organizes design-rule settings by board complexity to limit crosstalk and control trace impedance.
+- **Final evaluation:** `not_reported_in_accessible_source`: The abstract describes a rule matrix without quantitative validation. Metrics: not explicitly listed in the accessible sources.
+- **Baselines:** `not_reported_in_accessible_source`: The abstract does not identify a baseline.
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
 
 ### Simulator-Refined Diffusion for Radio-Frequency Inverse Design
 

@@ -2,13 +2,15 @@
 
 [Back to README](../../README.md) · [Catalog table](#catalog) · [Paper cards](#paper-cards)
 
-16 papers are assigned to this primary topic; 49 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
+18 papers are assigned to this primary topic; 54 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
 
 ## Catalog
 
 | Year | Paper | Venue | Code | Evidence |
 |---:|---|---|---|---|
+| 2026 | [AI-Assisted Thermal Response Classification of PCB Materials for Energy-Efficient Femtosecond Laser Processing: A Simulation-Based Study](#ai-assisted-thermal-response-classification-of-pcb-materials-for-energy-efficient-femtosecond-laser-processing-a-simulation-based-study) | Gazi University Journal of Science Part A: Engineering and Innovation | not found | abstract |
 | 2026 | [AI-Driven PCB Assembly Defect Detection Using Hybrid Deep Learning Architectures](#ai-driven-pcb-assembly-defect-detection-using-hybrid-deep-learning-architectures) | International Conference on Agents and Artificial Intelligence | not found | abstract |
+| 2026 | [Efficient Panelization of Non-convex PCB Modules Based on a Nested Bi-level Optimization Method](#efficient-panelization-of-non-convex-pcb-modules-based-on-a-nested-bi-level-optimization-method) | arXiv preprint arXiv:2612.15566 | not found | full-text |
 | 2026 | [Feature-driven robust stochastic scheduling for printed circuit board assembly](#feature-driven-robust-stochastic-scheduling-for-printed-circuit-board-assembly) | European Journal of Operational Research | not reported | metadata-only |
 | 2026 | [Improved Deep Learning-Driven PCB Defect Detection for Enhanced Manufacturing Quality](#improved-deep-learning-driven-pcb-defect-detection-for-enhanced-manufacturing-quality) | Journal of Engineering Science and Technology Review | not found | metadata-only |
 | 2026 | [Intelligent Disassembly System for PCB Components Integrating Multimodal Large Language Model and Multi-Agent Framework](#intelligent-disassembly-system-for-pcb-components-integrating-multimodal-large-language-model-and-multi-agent-framework) | Processes | not found | abstract |
@@ -27,6 +29,18 @@
 
 ## Paper cards
 
+### AI-Assisted Thermal Response Classification of PCB Materials for Energy-Efficient Femtosecond Laser Processing: A Simulation-Based Study
+
+- **Metadata:** 2026 · Gazi University Journal of Science Part A: Engineering and Innovation · Yusuf Özel, Mohamedou Mohamedhen Vall, Muhammed Ali Yıldırım, Hümeyra Şevval Balcı, Furkan Balcı, Hakki Alparslan Ilgın · [paper](https://doi.org/10.54287/gujsa.1953596)
+- **Scope and topics:** `pcb-core` · `dfm-manufacturing`, `thermal-reliability`, `ai-eda`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `reported_in_abstract`: ANSYS simulations produce thermal images for six materials including copper and FR-4.
+- **Application scenario:** Selection of laser fluence for machining different PCB materials.
+- **Problem addressed:** `reported_in_abstract`: Classifies simulated thermal responses to adjust femtosecond laser energy by material.
+- **Final evaluation:** `reported_in_abstract`: Three-fold validation yielded 95.24% accuracy on the original images. The estimated 47.48% fluence reduction is a simulation result. Metrics: accuracy, F1, estimated fluence reduction.
+- **Baselines:** `named_in_abstract`: fixed fluence of 0.40 J/cm²
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
+
 ### AI-Driven PCB Assembly Defect Detection Using Hybrid Deep Learning Architectures
 
 - **Metadata:** 2026 · International Conference on Agents and Artificial Intelligence · Mustafa Yasin Erten · [paper](https://doi.org/10.5220/0013856700004052)
@@ -38,6 +52,18 @@
 - **Final evaluation:** `reported_in_abstract`: The abstract reports an experiment or evaluation; the metric field lists only items explicitly mentioned in the abstract. Metrics: accuracy.
 - **Baselines:** `not_reported_in_accessible_source`: The accessible metadata or abstract does not list a baseline.
 - **Evidence boundary:** `abstract`; checked on 2026-08-11.
+
+### Efficient Panelization of Non-convex PCB Modules Based on a Nested Bi-level Optimization Method
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2612.15566 · Yuhang Liu, Ning Xu, Yu Chen · [paper](https://arxiv.org/abs/2612.15566)
+- **Scope and topics:** `pcb-core` · `dfm-manufacturing`, `placement`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `reported_in_abstract`: Industrial cases supply the irregular packing benchmarks.
+- **Application scenario:** Panelization of irregular PCB outlines for fabrication.
+- **Problem addressed:** `reported_in_abstract`: DE-DCILS searches board orientations and packing patterns to increase panel utilization.
+- **Final evaluation:** `reported_in_abstract`: The authors compare utilization and runtime across panel settings and report improved packing on the selected benchmarks. Metrics: panel utilization, runtime.
+- **Baselines:** `named`: DTM, NDTM, NFP-SADE, Jaguars, Sparrow
+- **Evidence boundary:** `full-text`; checked on 2026-12-23.
 
 ### Feature-driven robust stochastic scheduling for printed circuit board assembly
 

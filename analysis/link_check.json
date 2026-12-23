@@ -1,34 +1,13 @@
 {
-  "checked_at": "2026-11-26T05:07:28Z",
-  "url_count": 385,
-  "acceptable_count": 382,
+  "checked_at": "2026-12-23T02:16:38Z",
+  "url_count": 410,
+  "acceptable_count": 407,
   "results": [
     {
       "url": "https://arxiv.org/abs/1902.06197",
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://arxiv.org/abs/1902.06197",
-      "method": "HEAD"
-    },
-    {
-      "url": "https://arxiv.org/abs/2602.00510",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://arxiv.org/abs/2602.00510",
-      "method": "HEAD"
-    },
-    {
-      "url": "https://arxiv.org/abs/2602.23540",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://arxiv.org/abs/2602.23540",
-      "method": "HEAD"
-    },
-    {
-      "url": "https://arxiv.org/abs/2604.00270",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://arxiv.org/abs/2604.00270",
       "method": "HEAD"
     },
     {
@@ -53,13 +32,6 @@
       "method": "HEAD"
     },
     {
-      "url": "https://arxiv.org/abs/2607.03261",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://arxiv.org/abs/2607.03261",
-      "method": "HEAD"
-    },
-    {
       "url": "https://arxiv.org/abs/2607.19767",
       "status": "reachable",
       "http_status": 200,
@@ -71,13 +43,6 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://arxiv.org/abs/2608.04434",
-      "method": "HEAD"
-    },
-    {
-      "url": "https://arxiv.org/abs/2608.22937",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://arxiv.org/abs/2608.22937",
       "method": "HEAD"
     },
     {
@@ -165,6 +130,69 @@
       "method": "HEAD"
     },
     {
+      "url": "https://arxiv.org/abs/2612.15553",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.15553",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15566",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.15566",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19037",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.19037",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22897",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.22897",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.23405",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.23405",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27211",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.27211",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31262",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.31262",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31575",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.31575",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.32981",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.32981",
+      "method": "HEAD"
+    },
+    {
       "url": "https://arxiv.org/html/2607.05915",
       "status": "reachable",
       "http_status": 200,
@@ -183,6 +211,20 @@
       "status": "access-controlled",
       "http_status": 403,
       "final_url": "https://onlinelibrary.wiley.com/doi/10.1002/cta.70260",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://doi.org/10.1002/jmse.70017",
+      "status": "access-controlled",
+      "http_status": 403,
+      "final_url": "https://asme.onlinelibrary.wiley.com/doi/10.1002/jmse.70017",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-032-37044-0_38",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://link.springer.com/10.1007/978-3-032-37044-0_38",
       "method": "HEAD"
     },
     {
@@ -512,6 +554,13 @@
       "status": "reachable",
       "http_status": 202,
       "final_url": "https://ieeexplore.ieee.org/document/11226997/",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://doi.org/10.1109/aicas69579.2026.11761687",
+      "status": "reachable",
+      "http_status": 202,
+      "final_url": "https://ieeexplore.ieee.org/document/11761687/",
       "method": "HEAD"
     },
     {
@@ -1635,6 +1684,13 @@
       "method": "HEAD"
     },
     {
+      "url": "https://doi.org/10.1109/paine71115.2026.11819973",
+      "status": "reachable",
+      "http_status": 202,
+      "final_url": "https://ieeexplore.ieee.org/document/11819973/",
+      "method": "HEAD"
+    },
+    {
       "url": "https://doi.org/10.1109/tcad.2018.2859220",
       "status": "reachable",
       "http_status": 202,
@@ -1786,6 +1842,20 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/14300/3117159/Optimization-of-high-speed-link-PCB-design-based-on-signal/10.1117/12.3117159.full",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://doi.org/10.1117/12.3134370",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/14500/3134370/Nondestructive-detection-of-counterfeit-printed-circuit-boards--the-role/10.1117/12.3134370.full",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://doi.org/10.1117/12.3135465",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/14552/3135465/Uncertainty-aware-selective-prediction-and-hierarchical-cooperation-for-ambiguous-PCB/10.1117/12.3135465.full",
       "method": "HEAD"
     },
     {
@@ -2209,6 +2279,13 @@
       "method": "HEAD"
     },
     {
+      "url": "https://doi.org/10.18653/2026.findings-emnlp.1370",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://aclanthology.org/2026.findings-emnlp.1370/",
+      "method": "HEAD"
+    },
+    {
       "url": "https://doi.org/10.2139/ssrn.4907861",
       "status": "access-controlled",
       "http_status": 403,
@@ -2356,6 +2433,20 @@
       "method": "HEAD"
     },
     {
+      "url": "https://doi.org/10.3390/met16121348",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.mdpi.com/2075-4701/16/12/1348",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://doi.org/10.3390/mi17121419",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.mdpi.com/2072-666X/17/12/1419",
+      "method": "HEAD"
+    },
+    {
       "url": "https://doi.org/10.3390/pr14020227",
       "status": "access-controlled",
       "http_status": 403,
@@ -2405,10 +2496,31 @@
       "method": "HEAD"
     },
     {
+      "url": "https://doi.org/10.54287/gujsa.1953596",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://dergipark.org.tr/en/pub/gujsa/article/1953596",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://doi.org/10.54365/adyumbd.2043975",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://dergipark.org.tr/en/pub/adyumbd/article/2043975",
+      "method": "HEAD"
+    },
+    {
       "url": "https://doi.org/10.5762/kais.2024.25.7.409",
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.dbpia.co.kr:443/journal/articleDetail?nodeId=NODE11858947",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://doi.org/10.58168/msp2026_423-426",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://bibl.vgltu.ru/en/nauka/publications/conference_article/6b1a8d43de1b49a46e03a822/practical-aspects-of-applying-design-rule-check-drc-in-modern-cad-systems-to-enhance-the-noise-immunity-of-multilayer-printed-circuit-boards/view",
       "method": "HEAD"
     },
     {
@@ -2503,6 +2615,13 @@
       "method": "HEAD"
     },
     {
+      "url": "https://github.com/arx-lab/deeppcb",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://github.com/arx-lab/deeppcb",
+      "method": "HEAD"
+    },
+    {
       "url": "https://github.com/chip-ai-agent/PCBRouteAgent",
       "status": "reachable",
       "http_status": 200,
@@ -2531,6 +2650,13 @@
       "method": "HEAD"
     },
     {
+      "url": "https://github.com/evolvent-ai/PrimePCB",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://github.com/evolvent-ai/PrimePCB",
+      "method": "HEAD"
+    },
+    {
       "url": "https://github.com/google-research/circuit_training",
       "status": "reachable",
       "http_status": 200,
@@ -2542,6 +2668,13 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://github.com/hustvl/circuitformer",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://github.com/idokira/TopoScope",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://github.com/idokira/TopoScope",
       "method": "HEAD"
     },
     {
@@ -2619,6 +2752,48 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://gitlab.com/vinraspa/kicad-pycbnew",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://huggingface.co/datasets/ArenaPhysica/EMVal",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://huggingface.co/datasets/ArenaPhysica/EMVal",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://huggingface.co/datasets/EvolventAI/PrimePCB",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://huggingface.co/datasets/EvolventAI/PrimePCB",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Hzou9/PCBSchemaGen-Benchmarks",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://huggingface.co/datasets/Hzou9/PCBSchemaGen-Benchmarks",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://neurips.cc/virtual/2026/poster/139034",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://neurips.cc/virtual/2026/loc/sydney/poster/139034",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://neurips.cc/virtual/2026/poster/149018",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://neurips.cc/virtual/2026/loc/atlanta/poster/149018",
+      "method": "HEAD"
+    },
+    {
+      "url": "https://neurips.cc/virtual/2026/poster/150854",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://neurips.cc/virtual/2026/loc/sydney/poster/150854",
       "method": "HEAD"
     },
     {

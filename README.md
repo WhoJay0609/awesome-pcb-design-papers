@@ -2,7 +2,7 @@
 
 > A source-checked, evidence-card catalog for PCB design automation and transferable EDA research.
 
-**Cutoff date:** 2026-11-26 · **PCB core:** 335 papers · **Related EDA:** 16 papers · **Topics:** 8
+**Cutoff date:** 2026-12-23 · **PCB core:** 354 papers · **Related EDA:** 16 papers · **Topics:** 8
 
 The repository follows the familiar Awesome-list layout. Each paper also has fields for code status, datasets or data sources, application scenario, problem addressed, final evaluation, baselines, and the evidence boundary.
 
@@ -33,19 +33,19 @@ To inspect a linked implementation or dataset, use the [open code and data view]
 
 | Topic | Primary papers | All tagged papers |
 |---|---:|---:|
-| [Placement and legalization](docs/topics/placement.md) | 38 | 46 |
-| [Routing and constraint handling](docs/topics/routing.md) | 95 | 115 |
-| [Schematic and design-chain automation](docs/topics/schematic-design.md) | 22 | 28 |
-| [SI, PI, and EMC](docs/topics/si-pi-emc.md) | 72 | 96 |
-| [Thermal and reliability co-design](docs/topics/thermal-reliability.md) | 30 | 48 |
-| [DFM and assembly optimization](docs/topics/dfm-manufacturing.md) | 16 | 49 |
-| [Testing and inspection](docs/topics/testing-inspection.md) | 24 | 59 |
-| [Benchmarks, datasets, and tools](docs/topics/benchmarks-tools.md) | 38 | 124 |
+| [Placement and legalization](docs/topics/placement.md) | 38 | 49 |
+| [Routing and constraint handling](docs/topics/routing.md) | 95 | 118 |
+| [Schematic and design-chain automation](docs/topics/schematic-design.md) | 23 | 32 |
+| [SI, PI, and EMC](docs/topics/si-pi-emc.md) | 75 | 100 |
+| [Thermal and reliability co-design](docs/topics/thermal-reliability.md) | 33 | 52 |
+| [DFM and assembly optimization](docs/topics/dfm-manufacturing.md) | 18 | 54 |
+| [Testing and inspection](docs/topics/testing-inspection.md) | 30 | 66 |
+| [Benchmarks, datasets, and tools](docs/topics/benchmarks-tools.md) | 42 | 130 |
 | [Related EDA references](docs/related-eda.md) | 16 | 16 |
 
 ## Selected recent PCB-core papers (2024-2026)
 
-The complete 2024-2026 PCB-core corpus contains 151 papers. This selected view applies the rule: from 2024 onward, up to two per primary topic, ranked by year, top-venue, evidence depth, and reusable artifacts.
+The complete 2024-2026 PCB-core corpus contains 170 papers. This selected view applies the rule: from 2024 onward, up to two per primary topic, ranked by year, top-venue, evidence depth, and reusable artifacts.
 
 | Year | Paper | Primary topic | Code | Data | Evidence |
 |---:|---|---|---|---|---|
@@ -60,11 +60,11 @@ The complete 2024-2026 PCB-core corpus contains 151 papers. This selected view a
 | 2026 | [PCB-Bench: Benchmarking LLMs for Printed Circuit Board Placement and Routing](https://openreview.net/forum?id=Q5QLu7XTWx) | Benchmarks, datasets, and tools | [open](https://github.com/digailab/PCB-Bench) | [open](https://github.com/digailab/PCB-Bench) | project-page |
 | 2026 | [Automation of PCB Autorouting via World-Model Reinforcement Learning and FreeRouting Integration](https://doi.org/10.1016/j.eswa.2026.131424) | Routing and constraint handling | [open](https://github.com/yinqimakeitfun/dreamer-Autorouting/tree/main) | reported | project-page |
 | 2026 | [Complete Flow for PCB Design Consideration and Power/Signal Integrity Analysis Based on Broadband Model of Parasitic Elements](https://doi.org/10.1002/cta.70260) | SI, PI, and EMC | not found | measurement testbench | full-text |
+| 2026 | [Efficient Panelization of Non-convex PCB Modules Based on a Nested Bi-level Optimization Method](https://arxiv.org/abs/2612.15566) | DFM and assembly optimization | not found | reported in abstract | full-text |
 | 2026 | [Thermal Analysis of Component Placement in High-Power Electronics and LED Boards](https://doi.org/10.1016/j.pedc.2026.100148) | Thermal and reliability co-design | not found | simulation cases | full-text |
 | 2026 | [A Lightweight Model for PCB Surface Defect Detection](https://doi.org/10.3390/electronics15163500) | Testing and inspection | not found | reported in abstract | abstract |
 | 2026 | [A multi-cognitive PCB defect detection model integrating Mamba](https://doi.org/10.1038/s41598-026-49734-2) | Testing and inspection | not found | reported in abstract | abstract |
-| 2026 | [AI-Driven PCB Assembly Defect Detection Using Hybrid Deep Learning Architectures](https://doi.org/10.5220/0013856700004052) | DFM and assembly optimization | not found | reported in abstract | abstract |
-| 2026 | [Intelligent Disassembly System for PCB Components Integrating Multimodal Large Language Model and Multi-Agent Framework](https://doi.org/10.3390/pr14020227) | DFM and assembly optimization | not found | not reported | abstract |
+| 2026 | [AI-Assisted Thermal Response Classification of PCB Materials for Energy-Efficient Femtosecond Laser Processing: A Simulation-Based Study](https://doi.org/10.54287/gujsa.1953596) | DFM and assembly optimization | not found | reported in abstract | abstract |
 
 ## Operational top-venue coverage
 
@@ -90,7 +90,7 @@ Keyword counts use a controlled regular-expression vocabulary over every title. 
 
 ![PCB topic distribution](assets/pcb_core_topic_distribution.svg)
 
-Top controlled keywords: `routing` (75), `placement` (44), `testing-inspection` (42), `optimization` (40), `manufacturing` (34), `reliability` (27), `thermal` (23), `signal-integrity` (20), `co-design` (20), `llm-agent` (18), `open-source` (15), `benchmark-dataset` (14).
+Top controlled keywords: `routing` (78), `placement` (47), `testing-inspection` (47), `optimization` (42), `manufacturing` (40), `reliability` (28), `thermal` (27), `co-design` (21), `llm-agent` (20), `signal-integrity` (20), `open-source` (18), `benchmark-dataset` (14).
 
 ## Data source and refresh
 

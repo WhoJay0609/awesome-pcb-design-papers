@@ -2,14 +2,14 @@
 
 [Back to README](../../README.md) · [Catalog table](#catalog) · [Paper cards](#paper-cards)
 
-38 papers are assigned to this primary topic; 46 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
+38 papers are assigned to this primary topic; 49 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
 
 ## Catalog
 
 | Year | Paper | Venue | Code | Evidence |
 |---:|---|---|---|---|
 | 2026 | [Automatic PCB Component Placement via GNN-Guided Similarity Retrieval Coupled with GAN-Based Completion](#automatic-pcb-component-placement-via-gnn-guided-similarity-retrieval-coupled-with-gan-based-completion) | 2026 International Conference on Electronics Packaging and Hybrid Bonding Symposium (ICEP-HBS) | not found | abstract |
-| 2026 | [Component Centric Placement Using Deep Reinforcement Learning](#component-centric-placement-using-deep-reinforcement-learning) | arXiv | not found | full-text |
+| 2026 | [Component Centric Placement Using Deep Reinforcement Learning](#component-centric-placement-using-deep-reinforcement-learning) | 2026 IEEE 8th International Conference on Artificial Intelligence Circuits and Systems (AICAS) | not found | full-text |
 | 2026 | [DRLPlace: A Deep Reinforcement Learning-based Irregular and High-Density Printed Circuit Board Placement Method](#drlplace-a-deep-reinforcement-learning-based-irregular-and-high-density-printed-circuit-board-placement-method) | 2026 31st Asia and South Pacific Design Automation Conference (ASP-DAC) · **ASP-DAC** | not reported | metadata-only |
 | 2026 | [HiePlace: Efficient Hierarchical PCB Placement](#hieplace-efficient-hierarchical-pcb-placement) | IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems | not found | abstract |
 | 2026 | [Influence of Boundary Conditions and Component Placement on Lifetime of PCB Assemblies under Vibration Loading: XGBoost and SGB Analysis with SHAP Interpretation](#influence-of-boundary-conditions-and-component-placement-on-lifetime-of-pcb-assemblies-under-vibration-loading-xgboost-and-sgb-analysis-with-shap-interpretation) | Journal of Electronic Packaging | not found | abstract |
@@ -18,7 +18,7 @@
 | 2026 | [Modern Automatic PCB Placement With Complex Constraints](#modern-automatic-pcb-placement-with-complex-constraints) | IEEE TCAD 45(5) | not found | abstract |
 | 2026 | [ModuPlace: LLM-Assisted Modular PCB Placement via Preference-Optimized Constraint Graph Generation](#moduplace-llm-assisted-modular-pcb-placement-via-preference-optimized-constraint-graph-generation) | 2026 63rd ACM/IEEE Design Automation Conference (DAC) · **DAC** | not found | full-text |
 | 2026 | [Multiobjective Hybrid Evolutionary Multitasking Algorithm for PCB Assembly Optimization in Beam-Head Placement Machines](#multiobjective-hybrid-evolutionary-multitasking-algorithm-for-pcb-assembly-optimization-in-beam-head-placement-machines) | IEEE Transactions on Industrial Informatics | not found | abstract |
-| 2026 | [OmniLayout: A Schematic-Coupled Multimodal Benchmark for Constraint-Aware Geometric Reasoning in PCB Layout](#omnilayout-a-schematic-coupled-multimodal-benchmark-for-constraint-aware-geometric-reasoning-in-pcb-layout) | arXiv | partial open | project-page |
+| 2026 | [OmniLayout: A Schematic-Coupled Multimodal Benchmark for Geometric Reasoning in PCB Layout](#omnilayout-a-schematic-coupled-multimodal-benchmark-for-geometric-reasoning-in-pcb-layout) | Findings of the Association for Computational Linguistics: EMNLP 2026 | partial open | project-page |
 | 2026 | [RAC: A Relational Agent Contract for Constraint-Governed Engineering Tasks](#rac-a-relational-agent-contract-for-constraint-governed-engineering-tasks) | arXiv preprint arXiv:2610.20935 | not found | abstract |
 | 2025 | [A deep reinforcement learning framework for optimized dummy pad placement in PCB electroplating](#a-deep-reinforcement-learning-framework-for-optimized-dummy-pad-placement-in-pcb-electroplating) | Expert systems with applications | not found | metadata-only |
 | 2025 | [An analytical approach and fine-tuning strategy for PCB placement optimization](#an-analytical-approach-and-fine-tuning-strategy-for-pcb-placement-optimization) | Integr. | not found | metadata-only |
@@ -63,7 +63,7 @@
 
 ### Component Centric Placement Using Deep Reinforcement Learning
 
-- **Metadata:** 2026 · arXiv · Kart Leong Lim · [paper](https://arxiv.org/abs/2602.23540)
+- **Metadata:** 2026 · 2026 IEEE 8th International Conference on Artificial Intelligence Circuits and Systems (AICAS) · Kart Leong Lim · [paper](https://doi.org/10.1109/aicas69579.2026.11761687)
 - **Scope and topics:** `pcb-core` · `placement`, `ai-eda`
 - **Code:** not_found: No code or data release was verified.
 - **Dataset or data source:** `private_or_unreleased`: 9+ real-world PCBs
@@ -71,7 +71,7 @@
 - **Problem addressed:** `reported`: Reduces the RL placement action space and uses priors to avoid ineffective exploration.
 - **Final evaluation:** `reported`: Tests wirelength and feasibility on 9+ real PCBs; the best method approaches manual placement. Metrics: Euclidean wirelength, feasibility, overlap, routing conflicts.
 - **Baselines:** `named`: DQN, Actor-Critic, simulated annealing
-- **Evidence boundary:** `full-text`; checked on 2026-08-11.
+- **Evidence boundary:** `full-text`; checked on 2026-12-23.
 
 ### DRLPlace: A Deep Reinforcement Learning-based Irregular and High-Density Printed Circuit Board Placement Method
 
@@ -169,9 +169,9 @@
 - **Baselines:** `reported_but_unnamed_in_abstract`: The abstract mentions a comparison but does not name the baseline.
 - **Evidence boundary:** `abstract`; checked on 2026-08-11.
 
-### OmniLayout: A Schematic-Coupled Multimodal Benchmark for Constraint-Aware Geometric Reasoning in PCB Layout
+### OmniLayout: A Schematic-Coupled Multimodal Benchmark for Geometric Reasoning in PCB Layout
 
-- **Metadata:** 2026 · arXiv · Taiting Lu, Kaiyuan Lin, Mingjia Wang, Haolin Ye, Runze Liu, Mahanth Gowda · [paper](https://arxiv.org/abs/2607.03261)
+- **Metadata:** 2026 · Findings of the Association for Computational Linguistics: EMNLP 2026 · Taiting Lu, Kaiyuan Lin, Mingjia Wang, Haolin Ye, Runze Liu, Yuxin Tian, Vahe Melkonyan, Haoyu Wang, et al. · [paper](https://doi.org/10.18653/2026.findings-emnlp.1370)
 - **Scope and topics:** `pcb-core` · `placement`, `routing`, `schematic-design`, `benchmarks-tools`, `ai-eda`
 - **Code:** [partial_open](https://www.omnieda.com/): The project page provides sample data and visualization code; release of the complete benchmark was not verified.
 - **Dataset or data source:** [partial_open](https://www.omnieda.com/): [OmniLayout](https://www.omnieda.com/)
@@ -179,7 +179,7 @@
 - **Problem addressed:** `reported`: Measures LMM ability to reason about PCB placement under real geometry, connectivity, and routing constraints.
 - **Final evaluation:** `reported`: Tests geometric legality, routability, functional correctness, and end-to-end pass rate. Metrics: overlap area, out-of-bound count, HPWL, net crossings, routed-net ratio, via count, pass rate.
 - **Baselines:** `named`: GPT-5.5, Qwen3.5, Qwen3.6, LLaMA 4 Maverick, Ministral 14B, Quilter, PCBAgent, SA-PCB, NS-Place, human reference
-- **Evidence boundary:** `project-page`; checked on 2026-08-11.
+- **Evidence boundary:** `project-page`; checked on 2026-12-23.
 
 ### RAC: A Relational Agent Contract for Constraint-Governed Engineering Tasks
 

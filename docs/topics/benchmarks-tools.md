@@ -2,18 +2,22 @@
 
 [Back to README](../../README.md) · [Catalog table](#catalog) · [Paper cards](#paper-cards)
 
-38 papers are assigned to this primary topic; 124 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
+42 papers are assigned to this primary topic; 130 PCB-core papers carry it as a primary or additional tag. Detailed fields come from `data/papers.json`; `not_reported` means that the accessible evidence does not state the field. Not reported does not mean absent.
 
 ## Catalog
 
 | Year | Paper | Venue | Code | Evidence |
 |---:|---|---|---|---|
 | 2026 | [A Graph-based Benchmark Dataset for Printed Circuit Netlist Partitioning](#a-graph-based-benchmark-dataset-for-printed-circuit-netlist-partitioning) | Scientific Data 13 | open | project-page |
+| 2026 | [DeepPCB: Can AI Models Function as Practical PCB Co-Designers?](#deeppcb-can-ai-models-function-as-practical-pcb-co-designers) | arXiv preprint arXiv:2612.22897 | open | abstract |
 | 2026 | [EMF Inspector: An Open-Source Physics-Based Electromagnetic Interference Estimation Tool for KiCad PCB Layouts](#emf-inspector-an-open-source-physics-based-electromagnetic-interference-estimation-tool-for-kicad-pcb-layouts) | engrXiv | announced/unverified | full-text |
 | 2026 | [kicad-pycbnew: A Python Framework for Automated, High-Precision PCB Design in Particle Detector Instrumentation](#kicad-pycbnew-a-python-framework-for-automated-high-precision-pcb-design-in-particle-detector-instrumentation) | arXiv preprint arXiv:2609.27522 | open | project-page |
 | 2026 | [PCB-Bench: Benchmarking LLMs for Printed Circuit Board Placement and Routing](#pcb-bench-benchmarking-llms-for-printed-circuit-board-placement-and-routing) | ICLR 2026 | open | project-page |
 | 2026 | [PCB-MC: Missing Component Analysis in Printed Circuit Boards](#pcb-mc-missing-component-analysis-in-printed-circuit-boards) | arXiv preprint arXiv:2609.39427 | announced/unverified | abstract |
+| 2026 | [PCBInnoBench: Benchmarking LLM Agents on Real-World PCB Design](#pcbinnobench-benchmarking-llm-agents-on-real-world-pcb-design) | NeurIPS 2026 | not found | abstract |
 | 2026 | [PCBWorld: A Benchmark Environment for Engine-Grounded PCB Design Automation](#pcbworld-a-benchmark-environment-for-engine-grounded-pcb-design-automation) | arXiv / KDD Workshop on Evaluation and Trustworthiness of Agentic AI | announced | full-text |
+| 2026 | [PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?](#primepcb-can-autonomous-agents-achieve-physical-design-closure-for-circuit-boards) | arXiv preprint arXiv:2612.31262 | open | abstract |
+| 2026 | [SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](#schetch-benchmarking-vlms-for-verifiable-pcb-schematic-reconstruction-from-images) | arXiv preprint arXiv:2612.19037 | not found | abstract |
 | 2025 | [Unified Pre-Processing Steps Reducing the PCB Design Space to Enable ML Applications for Signal and Power Integrity Analysis](#unified-pre-processing-steps-reducing-the-pcb-design-space-to-enable-ml-applications-for-signal-and-power-integrity-analysis) | IEEE SPI 2025 | not found | abstract |
 | 2024 | [A Dataset for Deep Learning Based Detection of Printed Circuit Board Surface Defect](#a-dataset-for-deep-learning-based-detection-of-printed-circuit-board-surface-defect) | Scientific Data 11 | not found | project-page |
 | 2024 | [Bandpass NGD Analysis of PCB Folded Li-Shape Trace](#bandpass-ngd-analysis-of-pcb-folded-li-shape-trace) | IEEE Transactions on Signal and Power Integrity | not found | abstract |
@@ -60,6 +64,18 @@
 - **Final evaluation:** `reported`: Evaluates 6 GNNs and 3 HGNNs. Metrics: accuracy, F1, precision, recall, runtime.
 - **Baselines:** `named`: GCN, ResGCN, JKNet, APPNP, GraphSAGE, GAT, HyperGCN, HyperResGCN, HyperJKNet
 - **Evidence boundary:** `project-page`; checked on 2026-08-11.
+
+### DeepPCB: Can AI Models Function as Practical PCB Co-Designers?
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2612.22897 · Loren Ashfield, Daniel Rupawalla · [paper](https://arxiv.org/abs/2612.22897)
+- **Scope and topics:** `pcb-core` · `benchmarks-tools`, `placement`, `routing`, `ai-eda`
+- **Code:** [open](https://github.com/arx-lab/deeppcb): The authors provide the implementation and evaluation tools in their public repository.
+- **Dataset or data source:** [open](https://github.com/arx-lab/deeppcb): [DeepPCB](https://github.com/arx-lab/deeppcb)
+- **Application scenario:** Evaluation of AI-generated layouts against electrical and thermal engineering requirements.
+- **Problem addressed:** `reported_in_abstract`: Measures placement and routing errors that can survive KiCad design-rule checks.
+- **Final evaluation:** `reported_in_abstract`: Six models generated 672 layouts. Of these, 652 passed connectivity and DRC checks, while 206 satisfied every applicable engineering criterion. Metrics: DRC pass rate, engineering pass rate.
+- **Baselines:** `reported_but_unnamed_in_abstract`: The abstract compares six models without naming them.
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
 
 ### EMF Inspector: An Open-Source Physics-Based Electromagnetic Interference Estimation Tool for KiCad PCB Layouts
 
@@ -109,6 +125,18 @@
 - **Baselines:** `reported_but_unnamed_in_abstract`: Evaluates a diverse set of supervised and unsupervised methods without naming individual models in the abstract.
 - **Evidence boundary:** `abstract`; checked on 2026-11-26.
 
+### PCBInnoBench: Benchmarking LLM Agents on Real-World PCB Design
+
+- **Metadata:** 2026 · NeurIPS 2026 · Fuyuan Xia, Jiaxin Hu, Kewei Yu, Zihan Zhang, Zheng wei, Hehan Liang, Xianyue Chen, Tongze Zhang, et al. · [paper](https://neurips.cc/virtual/2026/poster/139034)
+- **Scope and topics:** `pcb-core` · `benchmarks-tools`, `schematic-design`, `ai-eda`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `reported_in_abstract`: PCBInnoBench
+- **Application scenario:** Agent evaluation on KiCad board design and upgrade tasks.
+- **Problem addressed:** `reported_in_abstract`: Distinguishes the ability to discover engineering steps from the ability to execute edits across project files.
+- **Final evaluation:** `reported_in_abstract`: The strongest configuration passed 22.0% of tasks on the first attempt with an expert trajectory and 7.3% with only the task objective. Metrics: Pass@1.
+- **Baselines:** `named_in_abstract`: objective-only prompt
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
+
 ### PCBWorld: A Benchmark Environment for Engine-Grounded PCB Design Automation
 
 - **Metadata:** 2026 · arXiv / KDD Workshop on Evaluation and Trustworthiness of Agentic AI · Hyungseok Song, Junseok Park, Won-Seok Choi, Seohui Bae, Han-Seul Jeong, Youngjoon Park, Soonyoung Lee · [paper](https://arxiv.org/html/2607.05915)
@@ -120,6 +148,30 @@
 - **Final evaluation:** `reported`: Eight KiCad-engine metrics cover transfer from synthetic to real boards. Metrics: Clean Pass, routability, DRV count, wirelength, via count, runtime, parse-failure rate.
 - **Baselines:** `named`: Freerouting, OrthoRoute, KiCadRoutingTools, A2C, Sable, open-loop LLM
 - **Evidence boundary:** `full-text`; checked on 2026-08-11.
+
+### PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2612.31262 · Shangxu Ren, Qiguang Chen, Yao Lai, Jinhao Liu, Liangbo Lei, Ethan Qin, Carl Che, Fanqing Meng, et al. · [paper](https://arxiv.org/abs/2612.31262)
+- **Scope and topics:** `pcb-core` · `benchmarks-tools`, `placement`, `routing`, `ai-eda`
+- **Code:** [open](https://github.com/evolvent-ai/PrimePCB): The authors provide the implementation and evaluation tools in their public repository.
+- **Dataset or data source:** [open](https://huggingface.co/datasets/EvolventAI/PrimePCB): [PrimePCB](https://huggingface.co/datasets/EvolventAI/PrimePCB)
+- **Application scenario:** End-to-end placement and routing of open hardware boards by autonomous agents.
+- **Problem addressed:** `reported_in_abstract`: Tests whether a single layout satisfies manufacturing, electrical, enclosure and workmanship requirements together.
+- **Final evaluation:** `reported_in_abstract`: Across 16 systems, 17.2% of trials passed all checks. Among layouts passing manufacturing DRC, 44.1% failed physical checks. Metrics: trial success rate, task coverage, repeatable closure rate.
+- **Baselines:** `reported_but_unnamed_in_abstract`: The abstract compares 16 systems without listing their names.
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
+
+### SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images
+
+- **Metadata:** 2026 · arXiv preprint arXiv:2612.19037 · Qinpei Luo, Ruichun Ma, Xinyu Zhang, Lili Qiu · [paper](https://arxiv.org/abs/2612.19037)
+- **Scope and topics:** `pcb-core` · `benchmarks-tools`, `schematic-design`, `ai-eda`
+- **Code:** not_found: No public implementation was verified from the cited sources.
+- **Dataset or data source:** `reported_in_abstract`: SCHetch
+- **Application scenario:** Reconstruction of editable KiCad schematics from images.
+- **Problem addressed:** `reported_in_abstract`: Tests whether vision-language models can recover symbols, layout and electrical connectivity through executable Python.
+- **Final evaluation:** `reported_in_abstract`: The best of 13 models reached 51.9% mean netlist Jaccard in retrieval mode. The study also tests symbol retrieval, electrical rules and overlap. Metrics: netlist Jaccard, symbol retrieval, electrical rule compliance, layout overlap.
+- **Baselines:** `named_in_abstract`: GPT-6-Astra
+- **Evidence boundary:** `abstract`; checked on 2026-12-23.
 
 ### Unified Pre-Processing Steps Reducing the PCB Design Space to Enable ML Applications for Signal and Power Integrity Analysis
 
